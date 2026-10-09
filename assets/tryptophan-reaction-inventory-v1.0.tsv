@@ -1,0 +1,18 @@
+单元	反应与实现	参考基因/序列入口	当前状态	首轮计量建议
+TRP-SYN	微生物色氨酸合成	trp 合成路线，后续对接 KEGG 模块	生态辅助；项目映射待办	完整度与丰度分开，作为底物竞争背景
+TRP-UPT	蛋白/肽释放及色氨酸摄取	转运与蛋白水解常具有广谱性	C；仅作供给解释	按类别保留，特异性有证据者单列
+TRP-IND	Trp→吲哚	tnaA / K01667	标准反应明确；项目版本待核对	现有 KO 特征可立即审计
+TRP-IPYA	Trp→IPyA	芳香族氨基酸转氨酶候选	多底物共享；Dodd 中具体入口酶待定	辅助覆盖，避免单酶归入特定终产物
+TRP-ILA-BIF	IPyA→ILA，双歧杆菌实现	Laursen 的 type 4 ldh / 芳香族乳酸脱氢酶	E1/B	专一参考家族；普通 ldh 单独对照
+TRP-ILA-FLD	IPyA→ILA，还原簇实现	C. sporogenes FldH，CLOSPO_00316	E1/A	基因及完整还原簇各一层
+TRP-IA	ILA→IA，含辅酶 A 相关步骤	fldA/fldIBC；FldL 为候选相关组分	E1–E2/A，逐步证据有差异	操作性核心簇完整度 + 丰度
+TRP-IPA	IA→IPA 相关末端还原	acdA，CLOSPO_00312；EtfAB 相关组分	E1/A，底物共享	末端标志 + 上游簇支持；电子转移基因单列
+TRP-IAA-OFOR	IPyA→吲哚乙酰辅酶 A	I. bartlettii CLOBAR_02866–02867；B. hydrogenotrophica 若干位点	E1/A，2026 新证据	验证阳性参考的独立扩展特征
+TRP-IAA-END	吲哚乙酰辅酶 A→IAA	2026 研究提出下游实现，基因级闭环待补	E3/C	保留缺口；暂不命名“完整 IAA 路线”
+TRP-IAA-IAM	Trp→IAM→IAA	iaaM/iaaH；2024 L. reuteri ΔiaaM 研究入口	位点扰动有支持，完整反应资产 B/C	与 OFOR 实现分列；先核菌株与原生序列
+TRP-IAA-IPDC	IPyA→吲哚乙醛→IAA	ipdC、醛脱氢酶类候选	肠道菌株逐酶证据本轮待补	扩展覆盖表保留，正式模块待冻结
+TRP-IET	吲哚乙醛→色醇	醇脱氢酶相关候选	C，家族广谱	有反应特异性参考后纳入
+TRP-IALD	IAld 形成	Zelante/L. reuteri 机制研究入口	产物—宿主证据较强；形成酶资产待补	产物证据先整理，基因指标单独核验
+TRP-TAM	Trp→色胺	CLOSPO_02083；RUMGNA_01526	E1/A	验证的色氨酸脱羧酶参考家族
+TRP-SKA	IAA→粪臭素	O. scatoligenes A0A100YXA1；激活酶 A0A124EH39	E1/A	反应酶 + 激活条件/基因簇支持
+TRP-HOST	Kyn、5-HT、IS 及受体效应	宿主酶/受体与代谢物	独立解释层	临床/代谢组可用时验证，菌群矩阵保持来源清晰

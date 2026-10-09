@@ -1,0 +1,347 @@
+{
+  "search": [
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=3&term=gut%20microbial%20tryptophan%20metabolism%20indole%20propionic%20acid%20fldC%20Dodd%202017",
+      "response": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "0",
+          "retmax": "0",
+          "retstart": "0",
+          "idlist": [],
+          "translationset": [
+            {
+              "from": "gut",
+              "to": "\"Gut\"[Journal:__jid2985108R] OR \"gut\"[All Fields]"
+            },
+            {
+              "from": "microbial",
+              "to": "\"microbial\"[All Fields] OR \"microbially\"[All Fields] OR \"microbials\"[All Fields]"
+            },
+            {
+              "from": "tryptophan",
+              "to": "\"tryptophan\"[Supplementary Concept] OR \"tryptophan\"[All Fields] OR \"tryptophan\"[MeSH Terms] OR \"tryptophane\"[All Fields] OR \"tryptophan's\"[All Fields] OR \"tryptophanes\"[All Fields] OR \"tryptophans\"[All Fields]"
+            },
+            {
+              "from": "metabolism",
+              "to": "\"metabolic\"[All Fields] OR \"metabolical\"[All Fields] OR \"metabolically\"[All Fields] OR \"metabolics\"[All Fields] OR \"metabolism\"[MeSH Terms] OR \"metabolism\"[All Fields] OR \"metabolisms\"[All Fields] OR \"metabolism\"[Subheading] OR \"metabolities\"[All Fields] OR \"metabolization\"[All Fields] OR \"metabolize\"[All Fields] OR \"metabolized\"[All Fields] OR \"metabolizer\"[All Fields] OR \"metabolizers\"[All Fields] OR \"metabolizes\"[All Fields] OR \"metabolizing\"[All Fields]"
+            },
+            {
+              "from": "indole",
+              "to": "\"indol\"[All Fields] OR \"indolation\"[All Fields] OR \"indole\"[Supplementary Concept] OR \"indole\"[All Fields] OR \"indoles\"[Supplementary Concept] OR \"indoles\"[All Fields] OR \"indoles\"[MeSH Terms] OR \"indolic\"[All Fields] OR \"indolics\"[All Fields] OR \"indolization\"[All Fields] OR \"indols\"[All Fields]"
+            },
+            {
+              "from": "propionic acid",
+              "to": "\"propionic acid\"[Supplementary Concept] OR \"propionic acid\"[All Fields]"
+            }
+          ],
+          "querytranslation": "(\"gut\"[Journal] OR \"gut\"[All Fields]) AND (\"microbial\"[All Fields] OR \"microbially\"[All Fields] OR \"microbials\"[All Fields]) AND (\"tryptophan\"[Supplementary Concept] OR \"tryptophan\"[All Fields] OR \"tryptophan\"[MeSH Terms] OR \"tryptophane\"[All Fields] OR \"tryptophan s\"[All Fields] OR \"tryptophanes\"[All Fields] OR \"tryptophans\"[All Fields]) AND (\"metabolic\"[All Fields] OR \"metabolical\"[All Fields] OR \"metabolically\"[All Fields] OR \"metabolics\"[All Fields] OR \"metabolism\"[MeSH Terms] OR \"metabolism\"[All Fields] OR \"metabolisms\"[All Fields] OR \"metabolism\"[MeSH Subheading] OR \"metabolities\"[All Fields] OR \"metabolization\"[All Fields] OR \"metabolize\"[All Fields] OR \"metabolized\"[All Fields] OR \"metabolizer\"[All Fields] OR \"metabolizers\"[All Fields] OR \"metabolizes\"[All Fields] OR \"metabolizing\"[All Fields]) AND (\"indol\"[All Fields] OR \"indolation\"[All Fields] OR \"indole\"[Supplementary Concept] OR \"indole\"[All Fields] OR \"indoles\"[Supplementary Concept] OR \"indoles\"[All Fields] OR \"indoles\"[MeSH Terms] OR \"indolic\"[All Fields] OR \"indolics\"[All Fields] OR \"indolization\"[All Fields] OR \"indols\"[All Fields]) AND (\"propionic acid\"[Supplementary Concept] OR \"propionic acid\"[All Fields]) AND \"fldC\"[All Fields] AND \"Dodd\"[All Fields] AND \"2017\"[All Fields]",
+          "warninglist": {
+            "phrasesignored": [],
+            "quotedphrasesnotfound": [],
+            "outputmessages": [
+              "No items found."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=3&term=Lactobacillus%20reuteri%20tryptophan%20indole%20aldehyde%20aryl%20hydrocarbon%20receptor%20Zelante%202013",
+      "response": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "1",
+          "retmax": "1",
+          "retstart": "0",
+          "idlist": [
+            "23973224"
+          ],
+          "translationset": [
+            {
+              "from": "Lactobacillus reuteri",
+              "to": "\"limosilactobacillus reuteri\"[MeSH Terms] OR (\"limosilactobacillus\"[All Fields] AND \"reuteri\"[All Fields]) OR \"limosilactobacillus reuteri\"[All Fields] OR (\"lactobacillus\"[All Fields] AND \"reuteri\"[All Fields]) OR \"lactobacillus reuteri\"[All Fields]"
+            },
+            {
+              "from": "tryptophan",
+              "to": "\"tryptophan\"[Supplementary Concept] OR \"tryptophan\"[All Fields] OR \"tryptophan\"[MeSH Terms] OR \"tryptophane\"[All Fields] OR \"tryptophan's\"[All Fields] OR \"tryptophanes\"[All Fields] OR \"tryptophans\"[All Fields]"
+            },
+            {
+              "from": "indole",
+              "to": "\"indol\"[All Fields] OR \"indolation\"[All Fields] OR \"indole\"[Supplementary Concept] OR \"indole\"[All Fields] OR \"indoles\"[Supplementary Concept] OR \"indoles\"[All Fields] OR \"indoles\"[MeSH Terms] OR \"indolic\"[All Fields] OR \"indolics\"[All Fields] OR \"indolization\"[All Fields] OR \"indols\"[All Fields]"
+            },
+            {
+              "from": "aldehyde",
+              "to": "\"aldehydes\"[Supplementary Concept] OR \"aldehydes\"[All Fields] OR \"aldehyde\"[All Fields] OR \"aldehydes\"[MeSH Terms] OR \"aldehydic\"[All Fields]"
+            },
+            {
+              "from": "aryl hydrocarbon receptor",
+              "to": "\"receptors, aryl hydrocarbon\"[Supplementary Concept] OR \"receptors, aryl hydrocarbon\"[All Fields] OR \"aryl hydrocarbon receptor\"[All Fields] OR \"ahr protein, human\"[Supplementary Concept] OR \"ahr protein, human\"[All Fields] OR \"receptors, aryl hydrocarbon\"[MeSH Terms] OR (\"receptors\"[All Fields] AND \"aryl\"[All Fields] AND \"hydrocarbon\"[All Fields]) OR \"aryl hydrocarbon receptors\"[All Fields] OR (\"aryl\"[All Fields] AND \"hydrocarbon\"[All Fields] AND \"receptor\"[All Fields])"
+            }
+          ],
+          "querytranslation": "(\"limosilactobacillus reuteri\"[MeSH Terms] OR (\"limosilactobacillus\"[All Fields] AND \"reuteri\"[All Fields]) OR \"limosilactobacillus reuteri\"[All Fields] OR (\"lactobacillus\"[All Fields] AND \"reuteri\"[All Fields]) OR \"lactobacillus reuteri\"[All Fields]) AND (\"tryptophan\"[Supplementary Concept] OR \"tryptophan\"[All Fields] OR \"tryptophan\"[MeSH Terms] OR \"tryptophane\"[All Fields] OR \"tryptophan s\"[All Fields] OR \"tryptophanes\"[All Fields] OR \"tryptophans\"[All Fields]) AND (\"indol\"[All Fields] OR \"indolation\"[All Fields] OR \"indole\"[Supplementary Concept] OR \"indole\"[All Fields] OR \"indoles\"[Supplementary Concept] OR \"indoles\"[All Fields] OR \"indoles\"[MeSH Terms] OR \"indolic\"[All Fields] OR \"indolics\"[All Fields] OR \"indolization\"[All Fields] OR \"indols\"[All Fields]) AND (\"aldehydes\"[Supplementary Concept] OR \"aldehydes\"[All Fields] OR \"aldehyde\"[All Fields] OR \"aldehydes\"[MeSH Terms] OR \"aldehydic\"[All Fields]) AND (\"receptors aryl hydrocarbon\"[Supplementary Concept] OR \"receptors aryl hydrocarbon\"[All Fields] OR \"aryl hydrocarbon receptor\"[All Fields] OR \"ahr protein human\"[Supplementary Concept] OR \"ahr protein human\"[All Fields] OR \"receptors, aryl hydrocarbon\"[MeSH Terms] OR (\"receptors\"[All Fields] AND \"aryl\"[All Fields] AND \"hydrocarbon\"[All Fields]) OR \"aryl hydrocarbon receptors\"[All Fields] OR (\"aryl\"[All Fields] AND \"hydrocarbon\"[All Fields] AND \"receptor\"[All Fields])) AND \"Zelante\"[All Fields] AND \"2013\"[All Fields]"
+        }
+      }
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=3&term=microbial%20tryptophan%20metabolites%20liver%20disease%20indole%202020",
+      "response": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "2",
+          "retmax": "2",
+          "retstart": "0",
+          "idlist": [
+            "32911590",
+            "32526796"
+          ],
+          "translationset": [
+            {
+              "from": "microbial",
+              "to": "\"microbial\"[All Fields] OR \"microbially\"[All Fields] OR \"microbials\"[All Fields]"
+            },
+            {
+              "from": "tryptophan",
+              "to": "\"tryptophan\"[Supplementary Concept] OR \"tryptophan\"[All Fields] OR \"tryptophan\"[MeSH Terms] OR \"tryptophane\"[All Fields] OR \"tryptophan's\"[All Fields] OR \"tryptophanes\"[All Fields] OR \"tryptophans\"[All Fields]"
+            },
+            {
+              "from": "metabolites",
+              "to": "\"metabolite\"[All Fields] OR \"metabolite's\"[All Fields] OR \"metabolites\"[All Fields]"
+            },
+            {
+              "from": "liver disease",
+              "to": "\"liver diseases\"[MeSH Terms] OR (\"liver\"[All Fields] AND \"diseases\"[All Fields]) OR \"liver diseases\"[All Fields] OR (\"liver\"[All Fields] AND \"disease\"[All Fields]) OR \"liver disease\"[All Fields]"
+            },
+            {
+              "from": "indole",
+              "to": "\"indol\"[All Fields] OR \"indolation\"[All Fields] OR \"indole\"[Supplementary Concept] OR \"indole\"[All Fields] OR \"indoles\"[Supplementary Concept] OR \"indoles\"[All Fields] OR \"indoles\"[MeSH Terms] OR \"indolic\"[All Fields] OR \"indolics\"[All Fields] OR \"indolization\"[All Fields] OR \"indols\"[All Fields]"
+            }
+          ],
+          "querytranslation": "(\"microbial\"[All Fields] OR \"microbially\"[All Fields] OR \"microbials\"[All Fields]) AND (\"tryptophan\"[Supplementary Concept] OR \"tryptophan\"[All Fields] OR \"tryptophan\"[MeSH Terms] OR \"tryptophane\"[All Fields] OR \"tryptophan s\"[All Fields] OR \"tryptophanes\"[All Fields] OR \"tryptophans\"[All Fields]) AND (\"metabolite\"[All Fields] OR \"metabolite s\"[All Fields] OR \"metabolites\"[All Fields]) AND (\"liver diseases\"[MeSH Terms] OR (\"liver\"[All Fields] AND \"diseases\"[All Fields]) OR \"liver diseases\"[All Fields] OR (\"liver\"[All Fields] AND \"disease\"[All Fields]) OR \"liver disease\"[All Fields]) AND (\"indol\"[All Fields] OR \"indolation\"[All Fields] OR \"indole\"[Supplementary Concept] OR \"indole\"[All Fields] OR \"indoles\"[Supplementary Concept] OR \"indoles\"[All Fields] OR \"indoles\"[MeSH Terms] OR \"indolic\"[All Fields] OR \"indolics\"[All Fields] OR \"indolization\"[All Fields] OR \"indols\"[All Fields]) AND \"2020\"[All Fields]"
+        }
+      }
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=2&term=Dodd%5BAuthor%5D%20aromatic%20amino%20acid%20metabolites%202017",
+      "response": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "1",
+          "retmax": "1",
+          "retstart": "0",
+          "idlist": [
+            "29168502"
+          ],
+          "translationset": [
+            {
+              "from": "aromatic amino acid",
+              "to": "\"amino acids, aromatic\"[Supplementary Concept] OR \"amino acids, aromatic\"[All Fields] OR \"aromatic amino acid\"[All Fields] OR \"amino acids, aromatic\"[MeSH Terms] OR (\"amino\"[All Fields] AND \"acids\"[All Fields] AND \"aromatic\"[All Fields]) OR \"aromatic amino acids\"[All Fields] OR (\"aromatic\"[All Fields] AND \"amino\"[All Fields] AND \"acid\"[All Fields])"
+            },
+            {
+              "from": "metabolites",
+              "to": "\"metabolite\"[All Fields] OR \"metabolite's\"[All Fields] OR \"metabolites\"[All Fields]"
+            }
+          ],
+          "querytranslation": "Dodd[Author] AND ((\"amino acids aromatic\"[Supplementary Concept] OR \"amino acids aromatic\"[All Fields] OR \"aromatic amino acid\"[All Fields] OR \"amino acids, aromatic\"[MeSH Terms] OR (\"amino\"[All Fields] AND \"acids\"[All Fields] AND \"aromatic\"[All Fields]) OR \"aromatic amino acids\"[All Fields] OR (\"aromatic\"[All Fields] AND \"amino\"[All Fields] AND \"acid\"[All Fields])) AND (\"metabolite\"[All Fields] OR \"metabolite s\"[All Fields] OR \"metabolites\"[All Fields]) AND \"2017\"[All Fields])"
+        }
+      }
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=2&term=Card9%20tryptophan%20metabolism%202016",
+      "response": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "2",
+          "retmax": "2",
+          "retstart": "0",
+          "idlist": [
+            "27158904",
+            "26508008"
+          ],
+          "translationset": [
+            {
+              "from": "Card9",
+              "to": "\"card9 protein, human\"[Supplementary Concept] OR \"card9 protein, human\"[All Fields] OR \"card9\"[All Fields]"
+            },
+            {
+              "from": "tryptophan",
+              "to": "\"tryptophan\"[Supplementary Concept] OR \"tryptophan\"[All Fields] OR \"tryptophan\"[MeSH Terms] OR \"tryptophane\"[All Fields] OR \"tryptophan's\"[All Fields] OR \"tryptophanes\"[All Fields] OR \"tryptophans\"[All Fields]"
+            },
+            {
+              "from": "metabolism",
+              "to": "\"metabolic\"[All Fields] OR \"metabolical\"[All Fields] OR \"metabolically\"[All Fields] OR \"metabolics\"[All Fields] OR \"metabolism\"[MeSH Terms] OR \"metabolism\"[All Fields] OR \"metabolisms\"[All Fields] OR \"metabolism\"[Subheading] OR \"metabolities\"[All Fields] OR \"metabolization\"[All Fields] OR \"metabolize\"[All Fields] OR \"metabolized\"[All Fields] OR \"metabolizer\"[All Fields] OR \"metabolizers\"[All Fields] OR \"metabolizes\"[All Fields] OR \"metabolizing\"[All Fields]"
+            }
+          ],
+          "querytranslation": "(\"card9 protein human\"[Supplementary Concept] OR \"card9 protein human\"[All Fields] OR \"card9\"[All Fields]) AND (\"tryptophan\"[Supplementary Concept] OR \"tryptophan\"[All Fields] OR \"tryptophan\"[MeSH Terms] OR \"tryptophane\"[All Fields] OR \"tryptophan s\"[All Fields] OR \"tryptophanes\"[All Fields] OR \"tryptophans\"[All Fields]) AND (\"metabolic\"[All Fields] OR \"metabolical\"[All Fields] OR \"metabolically\"[All Fields] OR \"metabolics\"[All Fields] OR \"metabolism\"[MeSH Terms] OR \"metabolism\"[All Fields] OR \"metabolisms\"[All Fields] OR \"metabolism\"[MeSH Subheading] OR \"metabolities\"[All Fields] OR \"metabolization\"[All Fields] OR \"metabolize\"[All Fields] OR \"metabolized\"[All Fields] OR \"metabolizer\"[All Fields] OR \"metabolizers\"[All Fields] OR \"metabolizes\"[All Fields] OR \"metabolizing\"[All Fields]) AND \"2016\"[All Fields]"
+        }
+      }
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=2&term=tryptophan%20decarboxylase%20gut%20bacteria%202014",
+      "response": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "1",
+          "retmax": "1",
+          "retstart": "0",
+          "idlist": [
+            "25263219"
+          ],
+          "translationset": [
+            {
+              "from": "tryptophan decarboxylase",
+              "to": "\"aromatic-l-amino-acid decarboxylases\"[Supplementary Concept] OR \"aromatic-l-amino-acid decarboxylases\"[All Fields] OR \"tryptophan decarboxylase\"[All Fields] OR \"aromatic-l-amino-acid decarboxylases\"[MeSH Terms] OR (\"aromatic-l-amino-acid\"[All Fields] AND \"decarboxylases\"[All Fields]) OR (\"tryptophan\"[All Fields] AND \"decarboxylase\"[All Fields])"
+            },
+            {
+              "from": "gut",
+              "to": "\"Gut\"[Journal:__jid2985108R] OR \"gut\"[All Fields]"
+            },
+            {
+              "from": "bacteria",
+              "to": "\"bacteria's\"[All Fields] OR \"bacteriae\"[All Fields] OR \"bacterias\"[All Fields] OR \"microbiology\"[Subheading] OR \"microbiology\"[All Fields] OR \"bacteria\"[All Fields] OR \"bacteria\"[MeSH Terms]"
+            }
+          ],
+          "querytranslation": "(\"aromatic l amino acid decarboxylases\"[Supplementary Concept] OR \"aromatic l amino acid decarboxylases\"[All Fields] OR \"tryptophan decarboxylase\"[All Fields] OR \"aromatic l amino acid decarboxylases\"[MeSH Terms] OR (\"aromatic l amino acid\"[All Fields] AND \"decarboxylases\"[All Fields]) OR (\"tryptophan\"[All Fields] AND \"decarboxylase\"[All Fields])) AND (\"gut\"[Journal] OR \"gut\"[All Fields]) AND (\"bacteria s\"[All Fields] OR \"bacteriae\"[All Fields] OR \"bacterias\"[All Fields] OR \"microbiology\"[MeSH Subheading] OR \"microbiology\"[All Fields] OR \"bacteria\"[All Fields] OR \"bacteria\"[MeSH Terms]) AND \"2014\"[All Fields]"
+        }
+      }
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=2&term=Indole%20alleviates%20diet%20induced%20nonalcoholic%20fatty%20liver%20disease",
+      "response": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "27",
+          "retmax": "2",
+          "retstart": "0",
+          "idlist": [
+            "41968171",
+            "41373932"
+          ],
+          "translationset": [
+            {
+              "from": "Indole",
+              "to": "\"indol\"[All Fields] OR \"indolation\"[All Fields] OR \"indole\"[Supplementary Concept] OR \"indole\"[All Fields] OR \"indoles\"[Supplementary Concept] OR \"indoles\"[All Fields] OR \"indoles\"[MeSH Terms] OR \"indolic\"[All Fields] OR \"indolics\"[All Fields] OR \"indolization\"[All Fields] OR \"indols\"[All Fields]"
+            },
+            {
+              "from": "alleviates",
+              "to": "\"alleviate\"[All Fields] OR \"alleviated\"[All Fields] OR \"alleviates\"[All Fields] OR \"alleviating\"[All Fields] OR \"alleviation\"[All Fields] OR \"alleviations\"[All Fields] OR \"alleviative\"[All Fields]"
+            },
+            {
+              "from": "diet",
+              "to": "\"diet\"[MeSH Terms] OR \"diet\"[All Fields]"
+            },
+            {
+              "from": "induced",
+              "to": "\"induce\"[All Fields] OR \"induced\"[All Fields] OR \"inducer\"[All Fields] OR \"inducers\"[All Fields] OR \"induces\"[All Fields] OR \"inducibilities\"[All Fields] OR \"inducibility\"[All Fields] OR \"inducible\"[All Fields] OR \"inducing\"[All Fields]"
+            },
+            {
+              "from": "nonalcoholic fatty liver disease",
+              "to": "\"non-alcoholic fatty liver disease\"[MeSH Terms] OR (\"non-alcoholic\"[All Fields] AND \"fatty\"[All Fields] AND \"liver\"[All Fields] AND \"disease\"[All Fields]) OR \"non-alcoholic fatty liver disease\"[All Fields] OR (\"nonalcoholic\"[All Fields] AND \"fatty\"[All Fields] AND \"liver\"[All Fields] AND \"disease\"[All Fields]) OR \"nonalcoholic fatty liver disease\"[All Fields]"
+            }
+          ],
+          "querytranslation": "(\"indol\"[All Fields] OR \"indolation\"[All Fields] OR \"indole\"[Supplementary Concept] OR \"indole\"[All Fields] OR \"indoles\"[Supplementary Concept] OR \"indoles\"[All Fields] OR \"indoles\"[MeSH Terms] OR \"indolic\"[All Fields] OR \"indolics\"[All Fields] OR \"indolization\"[All Fields] OR \"indols\"[All Fields]) AND (\"alleviate\"[All Fields] OR \"alleviated\"[All Fields] OR \"alleviates\"[All Fields] OR \"alleviating\"[All Fields] OR \"alleviation\"[All Fields] OR \"alleviations\"[All Fields] OR \"alleviative\"[All Fields]) AND (\"diet\"[MeSH Terms] OR \"diet\"[All Fields]) AND (\"induce\"[All Fields] OR \"induced\"[All Fields] OR \"inducer\"[All Fields] OR \"inducers\"[All Fields] OR \"induces\"[All Fields] OR \"inducibilities\"[All Fields] OR \"inducibility\"[All Fields] OR \"inducible\"[All Fields] OR \"inducing\"[All Fields]) AND (\"non alcoholic fatty liver disease\"[MeSH Terms] OR (\"non alcoholic\"[All Fields] AND \"fatty\"[All Fields] AND \"liver\"[All Fields] AND \"disease\"[All Fields]) OR \"non alcoholic fatty liver disease\"[All Fields] OR (\"nonalcoholic\"[All Fields] AND \"fatty\"[All Fields] AND \"liver\"[All Fields] AND \"disease\"[All Fields]) OR \"nonalcoholic fatty liver disease\"[All Fields])"
+        }
+      }
+    }
+  ],
+  "records": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=29168502,27158904,25263219,23973224,32526796,32911590&retmode=xml",
+    "response": [
+      {
+        "title": "<ArticleTitle>A gut bacterial pathway metabolizes aromatic amino acids into nine circulating metabolites.</ArticleTitle>",
+        "abstract": [
+          "<AbstractText>The human gut microbiota produces dozens of metabolites that accumulate in the bloodstream, where they can have systemic effects on the host. Although these small molecules commonly reach concentrations similar to those achieved by pharmaceutical agents, remarkably little is known about the microbial metabolic pathways that produce them. Here we use a combination of genetics and metabolic profiling to characterize a pathway from the gut symbiont Clostridium sporogenes that generates aromatic amino acid metabolites. Our results reveal that this pathway produces twelve compounds, nine of which are known to accumulate in host serum. All three aromatic amino acids (tryptophan, phenylalanine and tyrosine) serve as substrates for the pathway, and it involves branching and alternative reductases for specific intermediates. By genetically manipulating C. sporogenes, we modulate serum levels of these metabolites in gnotobiotic mice, and show that in turn this affects intestinal permeability and systemic immunity. This work has the potential to provide the basis of a systematic effort to engineer the molecular output of the gut bacterial community.</AbstractText>"
+        ],
+        "ids": [
+          "<ArticleId IdType='pubmed'>29168502</ArticleId>",
+          "<ArticleId IdType='mid'>NIHMS946394</ArticleId>",
+          "<ArticleId IdType='pmc'>PMC5850949</ArticleId>",
+          "<ArticleId IdType='doi'>10.1038/nature24661</ArticleId>",
+          "<ArticleId IdType='pii'>nature24661</ArticleId>"
+        ]
+      },
+      {
+        "title": "<ArticleTitle>CARD9 impacts colitis by altering gut microbiota metabolism of tryptophan into aryl hydrocarbon receptor ligands.</ArticleTitle>",
+        "abstract": [
+          "<AbstractText>Complex interactions between the host and the gut microbiota govern intestinal homeostasis but remain poorly understood. Here we reveal a relationship between gut microbiota and caspase recruitment domain family member 9 (CARD9), a susceptibility gene for inflammatory bowel disease (IBD) that functions in the immune response against microorganisms. CARD9 promotes recovery from colitis by promoting interleukin (IL)-22 production, and Card9(-/-) mice are more susceptible to colitis. The microbiota is altered in Card9(-/-) mice, and transfer of the microbiota from Card9(-/-) to wild-type, germ-free recipients increases their susceptibility to colitis. The microbiota from Card9(-/-) mice fails to metabolize tryptophan into metabolites that act as aryl hydrocarbon receptor (AHR) ligands. Intestinal inflammation is attenuated after inoculation of mice with three Lactobacillus strains capable of metabolizing tryptophan or by treatment with an AHR agonist. Reduced production of AHR ligands is also observed in the microbiota from individuals with IBD, particularly in those with CARD9 risk alleles associated with IBD. Our findings reveal that host genes affect the composition and function of the gut microbiota, altering the production of microbial metabolites and intestinal inflammation.</AbstractText>"
+        ],
+        "ids": [
+          "<ArticleId IdType='pubmed'>27158904</ArticleId>",
+          "<ArticleId IdType='mid'>NIHMS825212</ArticleId>",
+          "<ArticleId IdType='pmc'>PMC5087285</ArticleId>",
+          "<ArticleId IdType='doi'>10.1038/nm.4102</ArticleId>",
+          "<ArticleId IdType='pii'>nm.4102</ArticleId>"
+        ]
+      },
+      {
+        "title": "<ArticleTitle>Discovery and characterization of gut microbiota decarboxylases that can produce the neurotransmitter tryptamine.</ArticleTitle>",
+        "abstract": [
+          "<AbstractText>Several recent studies describe the influence of the gut microbiota on host brain and behavior. However, the mechanisms responsible for microbiota-nervous system interactions are largely unknown. Using a combination of genetics, biochemistry, and crystallography, we identify and characterize two phylogenetically distinct enzymes found in the human microbiome that decarboxylate tryptophan to form the &#x3b2;-arylamine neurotransmitter tryptamine. Although this enzymatic activity is exceedingly rare among bacteria more broadly, analysis of the Human Microbiome Project data demonstrate that at least 10% of the human population harbors at least one bacterium encoding a tryptophan decarboxylase in their gut community. Our results uncover a previously unrecognized enzymatic activity that can give rise to host-modulatory compounds and suggests a potential direct mechanism by which gut microbiota can influence host physiology, including behavior.</AbstractText>"
+        ],
+        "ids": [
+          "<ArticleId IdType='pubmed'>25263219</ArticleId>",
+          "<ArticleId IdType='mid'>NIHMS642900</ArticleId>",
+          "<ArticleId IdType='pmc'>PMC4260654</ArticleId>",
+          "<ArticleId IdType='doi'>10.1016/j.chom.2014.09.001</ArticleId>",
+          "<ArticleId IdType='pii'>S1931-3128(14)00309-6</ArticleId>"
+        ]
+      },
+      {
+        "title": "<ArticleTitle>Tryptophan catabolites from microbiota engage aryl hydrocarbon receptor and balance mucosal reactivity via interleukin-22.</ArticleTitle>",
+        "abstract": [
+          "<AbstractText>Endogenous tryptophan (Trp) metabolites have an important role in mammalian gut immune homeostasis, yet the potential contribution of Trp metabolites from resident microbiota has never been addressed experimentally. Here, we describe a metabolic pathway whereby Trp metabolites from the microbiota balance mucosal reactivity in mice. Switching from sugar to Trp as an energy source (e.g., under conditions of unrestricted Trp availability), highly adaptive lactobacilli are expanded and produce an&#xa0;aryl hydrocarbon receptor (AhR) ligand-indole-3-aldehyde-that contributes to AhR-dependent Il22&#xa0;transcription. The resulting IL-22-dependent balanced mucosal response allows for survival of mixed microbial communities yet provides colonization resistance to the fungus Candida albicans and mucosal protection from inflammation. Thus, the microbiota-AhR axis might represent an important strategy pursued by coevolutive commensalism for fine tuning host mucosal reactivity contingent on Trp catabolism.</AbstractText>"
+        ],
+        "ids": [
+          "<ArticleId IdType='pubmed'>23973224</ArticleId>",
+          "<ArticleId IdType='doi'>10.1016/j.immuni.2013.08.003</ArticleId>",
+          "<ArticleId IdType='pii'>S1074-7613(13)00331-2</ArticleId>"
+        ]
+      },
+      {
+        "title": "<ArticleTitle>Dietary Fiber from Oat and Rye Brans Ameliorate Western Diet-Induced Body Weight Gain and Hepatic Inflammation by the Modulation of Short-Chain Fatty Acids, Bile Acids, and Tryptophan Metabolism.</ArticleTitle>",
+        "abstract": [
+          "<AbstractText Label='SCOPE'>Dietary fiber (DF) induces changes in gut microbiota function and thus modulates the gut environment. How this modulation is associated with metabolic pathways related to the gut is largely unclear. This study aims to investigate differences in metabolites produced by the gut microbiota and their interactions with host metabolism in response to supplementation with two bran fibers.</AbstractText>",
+          "<AbstractText Label='METHODS AND RESULTS'>Male C57BL/6N mice are fed a western diet (WD) for 17 weeks. Two groups of mice received a diet enriched with 10% w/w of either oat or rye bran, with each bran containing 50% DF. Microbial metabolites are assessed by measuring cecal short-chain fatty acids (SCFAs), ileal and fecal bile acids (BAs), and the expression of genes related to tryptophan (TRP) metabolism. Both brans lowered body weight gain and ameliorated WD-induced impaired glucose responses, hepatic inflammation, liver enzymes, and gut integrity markers associated with SCFA production, altered BA metabolism, and TRP diversion from the serotonin synthesis pathway to microbial indole production.</AbstractText>",
+          "<AbstractText Label='CONCLUSIONS'>Both brans develop a favorable environment in the gut by altering the composition of microbes and modulating produced metabolites. Changes induced in the gut environment by a fiber-enriched diet may explain the amelioration of metabolic disturbances related to WD.</AbstractText>"
+        ],
+        "ids": [
+          "<ArticleId IdType='pubmed'>32526796</ArticleId>",
+          "<ArticleId IdType='doi'>10.1002/mnfr.201900580</ArticleId>"
+        ]
+      },
+      {
+        "title": "<ArticleTitle>From intestinal dysbiosis to alcohol-associated liver disease.</ArticleTitle>",
+        "abstract": [
+          "<AbstractText>Alcohol-associated intestinal dysbiosis and bacterial overgrowth can lead to a dysregulation of tryptophan metabolism and lower production of indoles. Several of these indole derivatives are aryl hydrocarbon receptor ligands that, in turn, are involved in antimicrobial defense via induction of interleukin-22 (IL-22). IL-22 increases the expression of intestinal regenerating islet-derived 3 (Reg3) lectins, which maintain low bacterial colonization of the inner mucus layer and reduce bacterial translocation to the liver. Chronic alcohol consumption is associated with reduced intestinal expression of Reg3&#x3b2; and Reg3&#x3b3;, increased numbers of mucosa-associated bacteria and bacterial translocation. Translocated microbial products and viable bacteria reach the liver and activate the innate immune system. Release of inflammatory molecules promotes inflammation, contributes to hepatocyte death and results in a fibrotic response. This review summarizes the mechanisms by which chronic alcohol intake changes the gut microbiota and contributes to alcohol-associated liver disease by changing microbial-derived metabolites.</AbstractText>"
+        ],
+        "ids": [
+          "<ArticleId IdType='pubmed'>32911590</ArticleId>",
+          "<ArticleId IdType='pmc'>PMC7641547</ArticleId>",
+          "<ArticleId IdType='doi'>10.3350/cmh.2020.0086</ArticleId>",
+          "<ArticleId IdType='pii'>cmh.2020.0086</ArticleId>"
+        ]
+      }
+    ]
+  }
+}

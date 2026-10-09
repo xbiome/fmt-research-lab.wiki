@@ -1,0 +1,2939 @@
+{
+  "date": "2026-09-14",
+  "repository_tree": {
+    "sha": "3674262d5c76511cca5cff1231be4400753abf8d",
+    "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/3674262d5c76511cca5cff1231be4400753abf8d",
+    "tree": [
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d9a31972c1e5117c64b2b24667c0eb38c2ce57d8",
+        "size": 7336,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d9a31972c1e5117c64b2b24667c0eb38c2ce57d8"
+      },
+      {
+        "path": "bowtie_search_pipeline",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0fa2ca313e3dc3ca744707215fae97fb81795a83",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/0fa2ca313e3dc3ca744707215fae97fb81795a83"
+      },
+      {
+        "path": "bowtie_search_pipeline/config",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2e4e964acc78f5886ead1ae15b1b7934f7e584f4",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/2e4e964acc78f5886ead1ae15b1b7934f7e584f4"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/NCBI_accessions_metagenomics_samples.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "05842139fd412db4e9ea5b21accf779fd3fbdd9d",
+        "size": 21303,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/05842139fd412db4e9ea5b21accf779fd3fbdd9d"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/butyrate",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3e45b5ef76005df42691e3ad1a691f9efdc70ea3",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/3e45b5ef76005df42691e3ad1a691f9efdc70ea3"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/butyrate/0.5scoreFilter_nGenes_butyrate_HMMER_hits.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e5c242da8d88f4837c26b2636618c532186717c4",
+        "size": 125644,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/e5c242da8d88f4837c26b2636618c532186717c4"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/butyrate/butyrate_HMMER_hits_strains.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7d95942f96158ccf55e0244d38131d33c69bba77",
+        "size": 4575,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7d95942f96158ccf55e0244d38131d33c69bba77"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/butyrate/butyrate_gene_list.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a5bd0bcf24cf99e7493779d80dddbccfbb50c097",
+        "size": 115,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/a5bd0bcf24cf99e7493779d80dddbccfbb50c097"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/config.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "719301f1cbc5e1933e95649c2fc03cdbb12e1d25",
+        "size": 646,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/719301f1cbc5e1933e95649c2fc03cdbb12e1d25"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/housekeeping",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "64ee54e479899564b1cf3b6cdce3b320b70706e3",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/64ee54e479899564b1cf3b6cdce3b320b70706e3"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/housekeeping/0.5scoreFilter_nGenes_housekeeping_HMMER_hits.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c4d288e58b2e5b357d6bd1f10a403ef65273af8c",
+        "size": 105455,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c4d288e58b2e5b357d6bd1f10a403ef65273af8c"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/housekeeping/housekeeping_gene_list.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "95163658238418ea36d6cdcc8ac2bbbd476be8a3",
+        "size": 4,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/95163658238418ea36d6cdcc8ac2bbbd476be8a3"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/housekeeping/housekeeping_hit_strains.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "857d5f4e70d8195ac8f61349a4b1cefc44c29ca5",
+        "size": 26511,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/857d5f4e70d8195ac8f61349a4b1cefc44c29ca5"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/propionate",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "577382d95f8f65a0153bd99c994585657b6791d8",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/577382d95f8f65a0153bd99c994585657b6791d8"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/propionate/0.5scoreFilter_nGenes_propionate_HMMER_hits.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4bc4e5e60e3e4b819edb90e24a590ec3402c54d0",
+        "size": 106780,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/4bc4e5e60e3e4b819edb90e24a590ec3402c54d0"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/propionate/propionate_HMMER_hits_strains.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "75a4efdd8824813f2b0c6df72a247373b6338e50",
+        "size": 4463,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/75a4efdd8824813f2b0c6df72a247373b6338e50"
+      },
+      {
+        "path": "bowtie_search_pipeline/config/propionate/propionate_gene_list.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "620331975b76a020314514b3556eb78b9b9a9d11",
+        "size": 284,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/620331975b76a020314514b3556eb78b9b9a9d11"
+      },
+      {
+        "path": "bowtie_search_pipeline/data_processing",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "a24e588d432ab9db76a9489487fe775b20541537",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/a24e588d432ab9db76a9489487fe775b20541537"
+      },
+      {
+        "path": "bowtie_search_pipeline/data_processing/make_batch_scripts_for_pathway_abundance_calculation.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d3f087b73c1aff019aa61d9aa91542a85711296d",
+        "size": 937,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d3f087b73c1aff019aa61d9aa91542a85711296d"
+      },
+      {
+        "path": "bowtie_search_pipeline/data_processing/pathway_abundance_calculation_tuples.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8d0e8e83bfe2a2d2a7a2107d728b089332fb9b66",
+        "size": 4812,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/8d0e8e83bfe2a2d2a7a2107d728b089332fb9b66"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "786c66cada718147a63503cf63aaaf9285c9b8c1",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/786c66cada718147a63503cf63aaaf9285c9b8c1"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/envs",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "8348dc063e4d6169c7bab4a52eda7a9346db919f",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/8348dc063e4d6169c7bab4a52eda7a9346db919f"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/envs/prodigal.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "45e4e2a13fc81e409901a857a1cc807f663fae79",
+        "size": 288,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/45e4e2a13fc81e409901a857a1cc807f663fae79"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/envs/prodigal_forMacOS.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9965a48c4e14adbaca014d25237b1601871df3aa",
+        "size": 153,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/9965a48c4e14adbaca014d25237b1601871df3aa"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/out",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "62a63e3fbc9d1dcf43847fc499f5dea7c44ceb83",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/62a63e3fbc9d1dcf43847fc499f5dea7c44ceb83"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/out/gene_catalogue",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "f4c789d02a1c4958e767f54a8f8694a3e8ab6784",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/f4c789d02a1c4958e767f54a8f8694a3e8ab6784"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/out/gene_catalogue/butyrate_propionate_housekeeping_gene_catalogue.fa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d848e8355c1fb367edbb61c8912127f55cd28069",
+        "size": 1847454,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d848e8355c1fb367edbb61c8912127f55cd28069"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/out/pathway_abundance_calculation",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "13003dbe102e5494ffc490086d2433febce94a57",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/13003dbe102e5494ffc490086d2433febce94a57"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/out/pathway_abundance_calculation/butyrate_propionate_housekeeping_bowtie_hits_withGeneLengthCorr_noDupRows.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "aacefc584bd92946e4cd84e9f6c72d5fd7f4f4bc",
+        "size": 134,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/aacefc584bd92946e4cd84e9f6c72d5fd7f4f4bc"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/rules",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "6e8477f5ada361becdf7c44a41f0a82d25b4e85b",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/6e8477f5ada361becdf7c44a41f0a82d25b4e85b"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/rules/makeGeneCatalog.smk",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a4bf3cbe3ac1049111638ef059fd3f68c321a8bf",
+        "size": 1276,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/a4bf3cbe3ac1049111638ef059fd3f68c321a8bf"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/rules/runBowtie.smk",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7bdb0256b16dd573f7ea8b78cef7f2ba7a5db34a",
+        "size": 3180,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7bdb0256b16dd573f7ea8b78cef7f2ba7a5db34a"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/scripts",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "30f495dbc7a0707db9f303609d5e7a8191f8b05e",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/30f495dbc7a0707db9f303609d5e7a8191f8b05e"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/scripts/add_fasta_header.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "255ca444ea486e777eaa3f30c21457492dc20a27",
+        "size": 453,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/255ca444ea486e777eaa3f30c21457492dc20a27"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/scripts/append_strains_to_catalog.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "874f6584608763e8dc2095637134699215dc1f8a",
+        "size": 567,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/874f6584608763e8dc2095637134699215dc1f8a"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/scripts/edit_catalog_id.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c07b00b3c1c0840289f4dd2ebdbd92418bd694ee",
+        "size": 553,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c07b00b3c1c0840289f4dd2ebdbd92418bd694ee"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/scripts/gene_catalogue_seqlengths.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b78586d4da7261e09b2b65c891c1965ddb0520cb",
+        "size": 402,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/b78586d4da7261e09b2b65c891c1965ddb0520cb"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/scripts/make_gene_catalogue.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ab226f92b323e22200b99e523a25a976318f646c",
+        "size": 1996,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/ab226f92b323e22200b99e523a25a976318f646c"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/scripts/summarize_hits.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c042d2d0d41b9ed3eae1a5abb9f5a3e1ad933fbc",
+        "size": 575,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c042d2d0d41b9ed3eae1a5abb9f5a3e1ad933fbc"
+      },
+      {
+        "path": "bowtie_search_pipeline/workflow/scripts/write_hit_summary_csv.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1da06466a9999c666662ba18f670315786aaf10e",
+        "size": 639,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/1da06466a9999c666662ba18f670315786aaf10e"
+      },
+      {
+        "path": "hmmer_search_pipeline",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "4f52a2a2bb565e8b65ac056245915e72b62ac2e6",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/4f52a2a2bb565e8b65ac056245915e72b62ac2e6"
+      },
+      {
+        "path": "hmmer_search_pipeline/Snakefile",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6d89c654ccb4cbfce931613dd2843561a8ce28b1",
+        "size": 2362,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/6d89c654ccb4cbfce931613dd2843561a8ce28b1"
+      },
+      {
+        "path": "hmmer_search_pipeline/config",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "120f0bae119af43274ec83ffc1f07766f3b84e05",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/120f0bae119af43274ec83ffc1f07766f3b84e05"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/config.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d22a12c9d07b6c60da030d9b77b09ca42be67082",
+        "size": 598,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d22a12c9d07b6c60da030d9b77b09ca42be67082"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/geneLists",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2c02cf3244b4fd9bb2e36731c8fe402e6ecfb5da",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/2c02cf3244b4fd9bb2e36731c8fe402e6ecfb5da"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/geneLists/butyrate_gene_list.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a5bd0bcf24cf99e7493779d80dddbccfbb50c097",
+        "size": 115,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/a5bd0bcf24cf99e7493779d80dddbccfbb50c097"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/geneLists/housekeeping_gene_list.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "95163658238418ea36d6cdcc8ac2bbbd476be8a3",
+        "size": 4,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/95163658238418ea36d6cdcc8ac2bbbd476be8a3"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/geneLists/propionate_gene_list.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c2fbd387b24d291a876be0201f3f728858ecf070",
+        "size": 367,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c2fbd387b24d291a876be0201f3f728858ecf070"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "aa55ee9641b6308a4cacd59b285b7f3b8116ed8a",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/aa55ee9641b6308a4cacd59b285b7f3b8116ed8a"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "697c5a748346df1befac08cadca4b3686e0b2eb6",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/697c5a748346df1befac08cadca4b3686e0b2eb6"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/abfD.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e6cbd7b14d99681f3e73a717616dc985f0a563e4",
+        "size": 227936,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/e6cbd7b14d99681f3e73a717616dc985f0a563e4"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/abfH.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4214e2a58a48c086a9c8b51bc41ecab94ea50067",
+        "size": 173531,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/4214e2a58a48c086a9c8b51bc41ecab94ea50067"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/abfT.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f91c44653755f70401c21f5ef5e5ce557cbd4cfb",
+        "size": 202361,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/f91c44653755f70401c21f5ef5e5ce557cbd4cfb"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/atoA.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ef513b6893a9e9007e1e289654738fd2180e1481",
+        "size": 102850,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/ef513b6893a9e9007e1e289654738fd2180e1481"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/atoD.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "04c12fad829978802b07ad1e8fca06b4a496e43d",
+        "size": 101920,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/04c12fad829978802b07ad1e8fca06b4a496e43d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/bcd.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ba62b42f23acf84d1b630b482a8bc26f835cccea",
+        "size": 280015,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/ba62b42f23acf84d1b630b482a8bc26f835cccea"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/buk.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "81b4ca72b911b0232630034a7777ea3a33c6f239",
+        "size": 166554,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/81b4ca72b911b0232630034a7777ea3a33c6f239"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/but.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8f301cdd9eb43300d88ad924342a455006bbe8d6",
+        "size": 208403,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/8f301cdd9eb43300d88ad924342a455006bbe8d6"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/cro.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0c916fbe9d3494be4a99d964f2f4d6b4afde9607",
+        "size": 250256,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/0c916fbe9d3494be4a99d964f2f4d6b4afde9607"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/gcdA.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6e09ed07911f9a2124c2ff877860d8698e54229c",
+        "size": 273503,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/6e09ed07911f9a2124c2ff877860d8698e54229c"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/gcdB.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "de71d9e702f3909bae527e502917f9ac481c470a",
+        "size": 124238,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/de71d9e702f3909bae527e502917f9ac481c470a"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/gctA.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f6beb729e2e2d9681a08848010e5007905efdb4b",
+        "size": 149348,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/f6beb729e2e2d9681a08848010e5007905efdb4b"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/gctB.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "792a10e4be9dcf7088a6e161f56c02370ab7f64d",
+        "size": 124238,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/792a10e4be9dcf7088a6e161f56c02370ab7f64d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/hbd.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d494f235ae9c396a78988589ab06f4e3641aae91",
+        "size": 153070,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d494f235ae9c396a78988589ab06f4e3641aae91"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/hgdA.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0979f7a40572355b80939178100a114dc76be19d",
+        "size": 196313,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/0979f7a40572355b80939178100a114dc76be19d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/hgdB.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4a425266a63e93ae6978af83e1a7653cced26dcc",
+        "size": 180038,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/4a425266a63e93ae6978af83e1a7653cced26dcc"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/hgdC.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c0662cf8fe04d69d88157c2981a39ea63615c8ac",
+        "size": 123774,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c0662cf8fe04d69d88157c2981a39ea63615c8ac"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/kal.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "08ac7ec35407e7e07691daf22d07c8f540ba020f",
+        "size": 60534,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/08ac7ec35407e7e07691daf22d07c8f540ba020f"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/kamA.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "94cd7b377f3948ac1be9b5fd8736133a3c18c260",
+        "size": 196315,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/94cd7b377f3948ac1be9b5fd8736133a3c18c260"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/kamD.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e7af951ada9cb9cb5eb046d61aede750d2f0dbe8",
+        "size": 241885,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/e7af951ada9cb9cb5eb046d61aede750d2f0dbe8"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/kamE.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bfdc7f112b5c50f9255c6cefea03a41d069e5751",
+        "size": 122845,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/bfdc7f112b5c50f9255c6cefea03a41d069e5751"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/kce.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d9324b810e30f6654968b21f2f8c87012abd439e",
+        "size": 128424,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d9324b810e30f6654968b21f2f8c87012abd439e"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/kdd.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "23d35add849f6cacf062d87ba5537ccb25c2db64",
+        "size": 161439,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/23d35add849f6cacf062d87ba5537ccb25c2db64"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/ptb.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0f57e362d6b3b6f15746bf7cfd93273684858a88",
+        "size": 148418,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/0f57e362d6b3b6f15746bf7cfd93273684858a88"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/butyrate/thl.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2e506154aaf7bef1f8ab53e1843cb2578c13fa4d",
+        "size": 273969,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/2e506154aaf7bef1f8ab53e1843cb2578c13fa4d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/housekeeping",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "87c9f7a78dadd08dcd31dc372b5382490589ca06",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/87c9f7a78dadd08dcd31dc372b5382490589ca06"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/housekeeping/rplB.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "42c28f0ae24d6ae167cc044e3fe4d79fbd922a12",
+        "size": 134937,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/42c28f0ae24d6ae167cc044e3fe4d79fbd922a12"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d8da8c5786793fb4e0beb462a543d58174d02158",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/d8da8c5786793fb4e0beb462a543d58174d02158"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/Roseburia-inulivorans-pduCDE.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f2404bc52ba06e775875edff974e43b2bb7b9b77",
+        "size": 393032,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/f2404bc52ba06e775875edff974e43b2bb7b9b77"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/fucO.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "70f676c003b0eb4e47cf61302221f597eec0ceeb",
+        "size": 178646,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/70f676c003b0eb4e47cf61302221f597eec0ceeb"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/lcdA.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6d62fdf2f4d1c4072f3ca32151a33fb01cfc617d",
+        "size": 196780,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/6d62fdf2f4d1c4072f3ca32151a33fb01cfc617d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/lcdB.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9fa085e1b5202fb4572612cdf0c6d4b70e59658f",
+        "size": 173995,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/9fa085e1b5202fb4572612cdf0c6d4b70e59658f"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/lcdC.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2fc52f847a4df0a87d32f0eba008bf64a776909d",
+        "size": 120985,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/2fc52f847a4df0a87d32f0eba008bf64a776909d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/methylmalonyl-CoA-carboxyltransferase12S.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4348a64743e43e776b131fb799421e70fe69d93c",
+        "size": 225647,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/4348a64743e43e776b131fb799421e70fe69d93c"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/methylmalonyl-CoA-carboxyltransferase13S.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6d9838b5d7d5f48d2a6bd9f0386d106faf5ccbca",
+        "size": 57315,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/6d9838b5d7d5f48d2a6bd9f0386d106faf5ccbca"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/methylmalonyl-CoA-carboxyltransferase5S.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "85787f93a8b6fd049cb9b9d9c8efbdf19f9a59bc",
+        "size": 232620,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/85787f93a8b6fd049cb9b9d9c8efbdf19f9a59bc"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/methylmalonyl-CoA-decarboxylaseAlpha.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3ce1366e019a6ec9752b6406c8154e40bef3f8aa",
+        "size": 240988,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/3ce1366e019a6ec9752b6406c8154e40bef3f8aa"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/methylmalonyl-CoA-decarboxylaseBeta.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0353889245c760c32f5892cf07497eb627fdbe50",
+        "size": 189372,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/0353889245c760c32f5892cf07497eb627fdbe50"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/methylmalonyl-CoA-decarboxylaseGamma.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "790bce1dbfebcf80c8d5656f2e53bb79f558c6c4",
+        "size": 75913,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/790bce1dbfebcf80c8d5656f2e53bb79f558c6c4"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/methylmalonyl-CoA-epimerase.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d8b84f657958110e28a8ba131b719a23eb81ed49",
+        "size": 99619,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d8b84f657958110e28a8ba131b719a23eb81ed49"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/methylmalonyl-CoA-mutase.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "48410b49670d823bab5e3be00b2c2d45efee6212",
+        "size": 313980,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/48410b49670d823bab5e3be00b2c2d45efee6212"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/pct.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cb2e0ad0ee8e313d2bf05647abd7a60ada18c4da",
+        "size": 240954,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/cb2e0ad0ee8e313d2bf05647abd7a60ada18c4da"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/pduC.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d61a3ae12d97a845fab1f62d90b6bc79d58f5f06",
+        "size": 258626,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d61a3ae12d97a845fab1f62d90b6bc79d58f5f06"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/pduD.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3aebe8f8e70a14acbea08bebe0df6e89ba7f2d09",
+        "size": 105176,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/3aebe8f8e70a14acbea08bebe0df6e89ba7f2d09"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/pduE.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2457ffe65efa6ae26228dc90533dcaa74d50ec78",
+        "size": 81461,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/2457ffe65efa6ae26228dc90533dcaa74d50ec78"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/pduL.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "10a70422b620f1e3cc8d0f1926bc21b3b638706d",
+        "size": 98666,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/10a70422b620f1e3cc8d0f1926bc21b3b638706d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/pduP.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "727eae9a91d3d578402b5de2e20cfd8b1072c08d",
+        "size": 216311,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/727eae9a91d3d578402b5de2e20cfd8b1072c08d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/profileHMMs/propionate/pduW.HMM",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2167ec1c0a0c1bec33cf4482fe63b7bd5f8c0511",
+        "size": 188875,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/2167ec1c0a0c1bec33cf4482fe63b7bd5f8c0511"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "7af22f2fadad176dcb0f22e8c69917cbbc20ca91",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/7af22f2fadad176dcb0f22e8c69917cbbc20ca91"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0317b74732fafee510bea2c723da1a08377a9e32",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/0317b74732fafee510bea2c723da1a08377a9e32"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/abfD.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d7b3ed101b1e665496811ced25783e5bb11e4481",
+        "size": 665896,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d7b3ed101b1e665496811ced25783e5bb11e4481"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/abfH.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ff6d694f4bf8a44567114f96ba20f0bf4189400a",
+        "size": 497373,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/ff6d694f4bf8a44567114f96ba20f0bf4189400a"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/abfT.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4eee5fbc4f3fe5b7bda2ed27c897abb2f1163b22",
+        "size": 559502,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/4eee5fbc4f3fe5b7bda2ed27c897abb2f1163b22"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/atoA.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3aa131479ec9b8ebc10b8cea672f5b0648eeca41",
+        "size": 234714,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/3aa131479ec9b8ebc10b8cea672f5b0648eeca41"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/atoD.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7d58abd1d8c930913c7af08ca45722bf5f787e7a",
+        "size": 242319,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7d58abd1d8c930913c7af08ca45722bf5f787e7a"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/bcd.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "554e03dedcfbcd705f8e830cd7cc89e38ff4a1f2",
+        "size": 2405074,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/554e03dedcfbcd705f8e830cd7cc89e38ff4a1f2"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/buk.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "49a81cfb9b683ab312286a40a4dd6b979a8cf03f",
+        "size": 1914472,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/49a81cfb9b683ab312286a40a4dd6b979a8cf03f"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/but.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "33d12675f602f0c57f486a92c1a6e2a1459fdf7b",
+        "size": 339837,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/33d12675f602f0c57f486a92c1a6e2a1459fdf7b"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/cro.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d02b1a3aed245f02a2e0fd8e6b8ca9cd168f374d",
+        "size": 1773139,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d02b1a3aed245f02a2e0fd8e6b8ca9cd168f374d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/gcdA.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2462b3733cd611da630e0683574ded0ef26ce7fe",
+        "size": 6029,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/2462b3733cd611da630e0683574ded0ef26ce7fe"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/gcdB.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "62dae594cdcedf56885870dc2f2a88c47141b61b",
+        "size": 3149,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/62dae594cdcedf56885870dc2f2a88c47141b61b"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/gctA.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1a6217042628152ec752ee1bab34c69076d7aa1d",
+        "size": 3741,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/1a6217042628152ec752ee1bab34c69076d7aa1d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/gctB.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "62dae594cdcedf56885870dc2f2a88c47141b61b",
+        "size": 3149,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/62dae594cdcedf56885870dc2f2a88c47141b61b"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/hbd.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3b2ccf14b4437907df01ad61d24b3e3ef0551d55",
+        "size": 1415804,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/3b2ccf14b4437907df01ad61d24b3e3ef0551d55"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/hgdA.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c13b520a0c9fbca0f8c251358e01fc22eeb51d3f",
+        "size": 5127,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c13b520a0c9fbca0f8c251358e01fc22eeb51d3f"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/hgdB.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7c11a27fa6f895bd919e7327a8a7b9c877fb45ab",
+        "size": 4369,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7c11a27fa6f895bd919e7327a8a7b9c877fb45ab"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/hgdC.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5e793f71121f7367b9c962013bdbd62e588e3f97",
+        "size": 3581,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/5e793f71121f7367b9c962013bdbd62e588e3f97"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/kal.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e4e309222d2fdf5f02b3cb20f25192c360f7943b",
+        "size": 142916,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/e4e309222d2fdf5f02b3cb20f25192c360f7943b"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/kamA.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "87d81251b614c7fbe8d250e8fb78dcd0a6cea95e",
+        "size": 362506,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/87d81251b614c7fbe8d250e8fb78dcd0a6cea95e"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/kamD.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2beb718256444fcfe999c40e6d4811574859d2d1",
+        "size": 400781,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/2beb718256444fcfe999c40e6d4811574859d2d1"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/kamE.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "26f61953c9e3bd15cf4c41e5a6aa5eceb74eec61",
+        "size": 233389,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/26f61953c9e3bd15cf4c41e5a6aa5eceb74eec61"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/kce.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "daae9324b8892bf281bd5dc0813dedc2d2895c41",
+        "size": 346185,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/daae9324b8892bf281bd5dc0813dedc2d2895c41"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/kdd.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "93ce0d000e8587f72523852ddc16312e2da76b14",
+        "size": 315346,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/93ce0d000e8587f72523852ddc16312e2da76b14"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/ptb.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "72e6aff92d83b72eaeae76227566c5c198942810",
+        "size": 1337052,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/72e6aff92d83b72eaeae76227566c5c198942810"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/butyrate/thl.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6a9da84642990c36ba34176b1e7a30e99158928e",
+        "size": 2669100,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/6a9da84642990c36ba34176b1e7a30e99158928e"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/housekeeping",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c9067dc05abe6d326db066cbcfb4ec98376e3dc0",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/c9067dc05abe6d326db066cbcfb4ec98376e3dc0"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/housekeeping/rplB.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8f4f9705c0ccfd7b3529882dd09ccca5581c0004",
+        "size": 6094723,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/8f4f9705c0ccfd7b3529882dd09ccca5581c0004"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "4c153602d841b43a592f086de71a0644cc58b567",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/4c153602d841b43a592f086de71a0644cc58b567"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/Roseburia-inulivorans-pduCDE.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "af6190d630c758fd09ce7d8625ef03e5118db51b",
+        "size": 924,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/af6190d630c758fd09ce7d8625ef03e5118db51b"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/fucO.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "df3ff163a4a47b86da9252e8e3488a10357c312c",
+        "size": 1894924,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/df3ff163a4a47b86da9252e8e3488a10357c312c"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/lcdA.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "796e1c2876a17c625cfd37676e51246d334eb8e4",
+        "size": 66575,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/796e1c2876a17c625cfd37676e51246d334eb8e4"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/lcdB.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "111fbd5c10120a5e8c8b5197482725aa6b679585",
+        "size": 58869,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/111fbd5c10120a5e8c8b5197482725aa6b679585"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/lcdC.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a8a2bf3f766f1fae5bb05021c4c055323d7a4a5c",
+        "size": 74467,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/a8a2bf3f766f1fae5bb05021c4c055323d7a4a5c"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/methylmalonyl-CoA-carboxyltransferase12S.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ec14e09c00c028bf38d5836c256e4ca596a0e6a2",
+        "size": 466734,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/ec14e09c00c028bf38d5836c256e4ca596a0e6a2"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/methylmalonyl-CoA-carboxyltransferase13S.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7f5b071029d28cdf8e63206b777d6e4ac699cadf",
+        "size": 127027,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7f5b071029d28cdf8e63206b777d6e4ac699cadf"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/methylmalonyl-CoA-carboxyltransferase5S.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bdbdd70b6b613c3ff8b14357dea1af6ca1a92ba7",
+        "size": 347296,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/bdbdd70b6b613c3ff8b14357dea1af6ca1a92ba7"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/methylmalonyl-CoA-decarboxylaseAlpha.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8512a58f1495237ebcae1024e10b45e11031976a",
+        "size": 1521298,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/8512a58f1495237ebcae1024e10b45e11031976a"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/methylmalonyl-CoA-decarboxylaseBeta.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "466e64d5f810b31d21166a875ece0315621711b4",
+        "size": 1638860,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/466e64d5f810b31d21166a875ece0315621711b4"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/methylmalonyl-CoA-decarboxylaseGamma.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2315a6ee063a4821c25e5b5d5fe79e25b46457b9",
+        "size": 487973,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/2315a6ee063a4821c25e5b5d5fe79e25b46457b9"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/methylmalonyl-CoA-epimerase.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7c5a3c86e3e81a3c89cdaeb7786ce9cd36817618",
+        "size": 738369,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7c5a3c86e3e81a3c89cdaeb7786ce9cd36817618"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/methylmalonyl-CoA-mutase.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "06ffdc50022fade0bb692c27444bb8b766e751dc",
+        "size": 4065434,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/06ffdc50022fade0bb692c27444bb8b766e751dc"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/pct.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d6a8cca31eeefeda7ceb90cf41f414df97831e36",
+        "size": 195714,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/d6a8cca31eeefeda7ceb90cf41f414df97831e36"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/pduC.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8cd74de959a477add4959919108962bf068e0c60",
+        "size": 2682035,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/8cd74de959a477add4959919108962bf068e0c60"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/pduD.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0b46d8b4b8cd2d67860d3c0e7e4f4ee5edc15bfb",
+        "size": 1127281,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/0b46d8b4b8cd2d67860d3c0e7e4f4ee5edc15bfb"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/pduE.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "393e568c70217946117f3a95eea0506dc3391459",
+        "size": 881266,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/393e568c70217946117f3a95eea0506dc3391459"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/pduL.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "be8fb7b8eeff76cf5eb91e5a87020e80b09f3650",
+        "size": 1057213,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/be8fb7b8eeff76cf5eb91e5a87020e80b09f3650"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/pduP.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "54f4c13c75a7815b6510c0abb037285b23eed99a",
+        "size": 2256058,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/54f4c13c75a7815b6510c0abb037285b23eed99a"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneFiles/propionate/pduW.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "14351805e1dd3b3991dcf2bc3561e22cf9fba0fd",
+        "size": 1973640,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/14351805e1dd3b3991dcf2bc3561e22cf9fba0fd"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "994e401b69fcf803a19098cf78f75c516b0de05b",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/994e401b69fcf803a19098cf78f75c516b0de05b"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "0a1646750f4a433eb7dda115356da5777bc8eb47",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/0a1646750f4a433eb7dda115356da5777bc8eb47"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/abfD_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "64672c3e6520dee0bf1da2f8e44d0f6ebde6fcca",
+        "size": 875056,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/64672c3e6520dee0bf1da2f8e44d0f6ebde6fcca"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/abfH_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8ec26bbf19c2c0cedf21131d958f2fe14fdd0ea3",
+        "size": 596517,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/8ec26bbf19c2c0cedf21131d958f2fe14fdd0ea3"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/abfT_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9ce11c8907ef782f51f60088bbf1714d0becfe83",
+        "size": 763750,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/9ce11c8907ef782f51f60088bbf1714d0becfe83"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/atoA_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5189d1167016ae48ef9ec3ef52a4533e992ed15e",
+        "size": 272606,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/5189d1167016ae48ef9ec3ef52a4533e992ed15e"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/atoD_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7e1fba6646f33d280e2ff1611e5696d202d6a3d5",
+        "size": 374505,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7e1fba6646f33d280e2ff1611e5696d202d6a3d5"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/bcd_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "402d0b197ea3a83c9dc202fe16c1e539e8120753",
+        "size": 5419928,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/402d0b197ea3a83c9dc202fe16c1e539e8120753"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/buk_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "49f27f8d24f0c7f627358361309fb3e8f70334b8",
+        "size": 2744662,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/49f27f8d24f0c7f627358361309fb3e8f70334b8"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/but_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "863caed4b9448ed552d3157527ade6cd47fa6728",
+        "size": 410733,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/863caed4b9448ed552d3157527ade6cd47fa6728"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/cro_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "39afe2407d29c8e00fa55f760a514717542b35d2",
+        "size": 12327764,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/39afe2407d29c8e00fa55f760a514717542b35d2"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/gcdA_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b0aed4faa7605c4fc16d8f54b76a0f76750d4717",
+        "size": 6515,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/b0aed4faa7605c4fc16d8f54b76a0f76750d4717"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/gcdB_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "648985b43aff39d5b4c8cf5bd27f9d9f9a3ac564",
+        "size": 3234,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/648985b43aff39d5b4c8cf5bd27f9d9f9a3ac564"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/gctA_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "155583f19a2fd299e80a8ae60aa1efa87bc9abef",
+        "size": 4197,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/155583f19a2fd299e80a8ae60aa1efa87bc9abef"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/gctB_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "648985b43aff39d5b4c8cf5bd27f9d9f9a3ac564",
+        "size": 3234,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/648985b43aff39d5b4c8cf5bd27f9d9f9a3ac564"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/hbd_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "12291eae2b3a06cf293b7fba56ba17c5f0a85374",
+        "size": 3149020,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/12291eae2b3a06cf293b7fba56ba17c5f0a85374"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/hgdA_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "49702378bcb8fe9cc3f33cf825e7fa64a4a4d29d",
+        "size": 6150,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/49702378bcb8fe9cc3f33cf825e7fa64a4a4d29d"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/hgdB_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c9def65f91cb7f0f038f80c717e6028b5632bae9",
+        "size": 4483,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c9def65f91cb7f0f038f80c717e6028b5632bae9"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/hgdC_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "516fdeceb25bdddecbca88398c6a8aacb2737377",
+        "size": 3750,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/516fdeceb25bdddecbca88398c6a8aacb2737377"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/kal_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "254f4a93c63f5b8f97a3c856f5e669060d94b1bd",
+        "size": 189260,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/254f4a93c63f5b8f97a3c856f5e669060d94b1bd"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/kamA_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7ac0c9b5db7d29b6bca5d0dbf78e9bd9ccc7f947",
+        "size": 816808,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7ac0c9b5db7d29b6bca5d0dbf78e9bd9ccc7f947"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/kamD_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "72a22a8b0a5646f129ae8530ce0b8f387c38cae0",
+        "size": 526125,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/72a22a8b0a5646f129ae8530ce0b8f387c38cae0"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/kamE_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "97dff94947c49272060b464fcaa02f09c59ae719",
+        "size": 305333,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/97dff94947c49272060b464fcaa02f09c59ae719"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/kce_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1405e22483dae8034cf63b914274d9366a7c7589",
+        "size": 602507,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/1405e22483dae8034cf63b914274d9366a7c7589"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/kdd_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c727ad3b073146859b791f86bcae8a0eaae589d6",
+        "size": 486971,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c727ad3b073146859b791f86bcae8a0eaae589d6"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/ptb_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "af71213ce0efe0b2e450cde18fd7c2cbb16132ec",
+        "size": 2693218,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/af71213ce0efe0b2e450cde18fd7c2cbb16132ec"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/butyrate/thl_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "91d255f6ee3e524e3fbf3ae7c15ba97bf205ea09",
+        "size": 8144904,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/91d255f6ee3e524e3fbf3ae7c15ba97bf205ea09"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/housekeeping",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "2584245c02d79e3637c5e4f597b52bdc6a1736c1",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/2584245c02d79e3637c5e4f597b52bdc6a1736c1"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/housekeeping/rplB_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eddf6623ea5cb23de9d647b56fdf3faf6fdd8c29",
+        "size": 11453298,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/eddf6623ea5cb23de9d647b56fdf3faf6fdd8c29"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "535d8e65635c31679032e90392ee172e5860eb61",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/535d8e65635c31679032e90392ee172e5860eb61"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/Roseburia-inulivorans-pduCDE_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2b6f25344dd58a77a7ace117817bd0916ff3d659",
+        "size": 927,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/2b6f25344dd58a77a7ace117817bd0916ff3d659"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/fucO_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "663faf37a026a4d73e252870a2ad41d825cc72cc",
+        "size": 2402140,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/663faf37a026a4d73e252870a2ad41d825cc72cc"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/lcdA_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2d4d7a34fd3170c8422c6844bd2cdb192a878fa8",
+        "size": 70066,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/2d4d7a34fd3170c8422c6844bd2cdb192a878fa8"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/lcdB_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c8873f591f3e470e22748e7a2e006683a4191f9e",
+        "size": 65935,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c8873f591f3e470e22748e7a2e006683a4191f9e"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/lcdC_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "44bde8e1da9c00a6cdfbf7bb745875f7779ccef2",
+        "size": 95734,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/44bde8e1da9c00a6cdfbf7bb745875f7779ccef2"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/methylmalonyl-CoA-carboxyltransferase12S_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "50ad69a8224c52d36477fdcd7338f5dcbf417e51",
+        "size": 848372,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/50ad69a8224c52d36477fdcd7338f5dcbf417e51"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/methylmalonyl-CoA-carboxyltransferase13S_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9795813f3b33d1cd4781fa118b0746f46261d043",
+        "size": 169268,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/9795813f3b33d1cd4781fa118b0746f46261d043"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/methylmalonyl-CoA-carboxyltransferase5S_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "37f8735dea3276916944d362e6f9e2922151221e",
+        "size": 411129,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/37f8735dea3276916944d362e6f9e2922151221e"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/methylmalonyl-CoA-decarboxylaseAlpha_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4aa0813f2d858f2bf6ddd469fecfeb097579fd9f",
+        "size": 1934203,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/4aa0813f2d858f2bf6ddd469fecfeb097579fd9f"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/methylmalonyl-CoA-decarboxylaseBeta_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "49df13b74cef368cc4f99b6e701892fb32d89f57",
+        "size": 4057082,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/49df13b74cef368cc4f99b6e701892fb32d89f57"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/methylmalonyl-CoA-decarboxylaseGamma_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "192feca479704010913bbdde4c1a9b53bb1a9851",
+        "size": 1263211,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/192feca479704010913bbdde4c1a9b53bb1a9851"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/methylmalonyl-CoA-epimerase_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ec5d8ec769372d04d83e4cca6347b091faf36a3f",
+        "size": 2256432,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/ec5d8ec769372d04d83e4cca6347b091faf36a3f"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/methylmalonyl-CoA-mutase_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c7933445a9e0bd04bbf2b6883f6adb77c5f5f4fb",
+        "size": 11184527,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c7933445a9e0bd04bbf2b6883f6adb77c5f5f4fb"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/pct_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ef53e300bfe653ba1e058356774f1a78f26c0a49",
+        "size": 245740,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/ef53e300bfe653ba1e058356774f1a78f26c0a49"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/pduC_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "415e6702fa3be4bbbfcaf47bce3ba5511b6e8455",
+        "size": 2790637,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/415e6702fa3be4bbbfcaf47bce3ba5511b6e8455"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/pduD_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9fed551f403acbae8de945bbc311f887c002a60e",
+        "size": 1241049,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/9fed551f403acbae8de945bbc311f887c002a60e"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/pduE_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2f378e415c3b11a0dfe91c1ff7e538bb6ab2f778",
+        "size": 1052013,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/2f378e415c3b11a0dfe91c1ff7e538bb6ab2f778"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/pduL_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7e129c1d5fce64731170ab00678b3945e38acc15",
+        "size": 1285308,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7e129c1d5fce64731170ab00678b3945e38acc15"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/pduP_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "977d495defac247c7d7eeb37296b57994ae8796f",
+        "size": 3116106,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/977d495defac247c7d7eeb37296b57994ae8796f"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/referenceGeneMSA/propionate/pduW_msa.faa",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "38bf9df1320c8bd7744a618e0f697729e89a9a06",
+        "size": 2107920,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/38bf9df1320c8bd7744a618e0f697729e89a9a06"
+      },
+      {
+        "path": "hmmer_search_pipeline/config/strain_list.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3d4cf9541c376602c9f2c914b387acbb9044bb35",
+        "size": 26844,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/3d4cf9541c376602c9f2c914b387acbb9044bb35"
+      },
+      {
+        "path": "hmmer_search_pipeline/data_processing",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "25bf2b8e7ca91530a8d17490673864f5a9861ac3",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/25bf2b8e7ca91530a8d17490673864f5a9861ac3"
+      },
+      {
+        "path": "hmmer_search_pipeline/data_processing/filter_hmmer_results.Rmd",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b5a1284ac37704f8c2cab7a6ec3e2d6faf8a986c",
+        "size": 53732,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/b5a1284ac37704f8c2cab7a6ec3e2d6faf8a986c"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "c0fd8ebc98ebad32087e1d3ac3521b68cef5fa0c",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/c0fd8ebc98ebad32087e1d3ac3521b68cef5fa0c"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/envs",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "25c0ec28233e208a572680c6208e70d3be471038",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/25c0ec28233e208a572680c6208e70d3be471038"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/envs/edirect.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1703716e91a532735f2427625db37d2839afd5f3",
+        "size": 425,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/1703716e91a532735f2427625db37d2839afd5f3"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/envs/hmmer.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "392059aca00ce64fd292c16397d864e0d144ac20",
+        "size": 6900,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/392059aca00ce64fd292c16397d864e0d144ac20"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/envs/hmmer_forMacOS.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "39abfe101566a85b1e1229a0c0a3ff4825021a14",
+        "size": 193,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/39abfe101566a85b1e1229a0c0a3ff4825021a14"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/envs/mafft_forMacOS.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "18f4b721bca9c11c74d593c89558e0416eacdbc9",
+        "size": 384,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/18f4b721bca9c11c74d593c89558e0416eacdbc9"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/envs/prodigal.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "45e4e2a13fc81e409901a857a1cc807f663fae79",
+        "size": 288,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/45e4e2a13fc81e409901a857a1cc807f663fae79"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/envs/prodigal_forMacOS.yml",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9965a48c4e14adbaca014d25237b1601871df3aa",
+        "size": 153,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/9965a48c4e14adbaca014d25237b1601871df3aa"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "84587ba6592395b9ab485c5d2bb53064a8dff38e",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/84587ba6592395b9ab485c5d2bb53064a8dff38e"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out/summary",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "8e5d983bef574b52e51293dce2b6bd92ac5410b5",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/8e5d983bef574b52e51293dce2b6bd92ac5410b5"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out/summary/butyrate",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "01978a3de752946b0165c7bbe51367faccc921a2",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/01978a3de752946b0165c7bbe51367faccc921a2"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out/summary/butyrate/compiled_hits_butyrate.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "423146b05710c8e062e2537ef696af6a2f8eb991",
+        "size": 17273139,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/423146b05710c8e062e2537ef696af6a2f8eb991"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out/summary/butyrate/maxHitScoreDF_butyrate.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5aa9a37ce07247611ea20939b6702e370898fc7c",
+        "size": 1402008,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/5aa9a37ce07247611ea20939b6702e370898fc7c"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out/summary/housekeeping",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "534ef84cd3efc65802c0ebfed3f0d697a7e3c4a0",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/534ef84cd3efc65802c0ebfed3f0d697a7e3c4a0"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out/summary/housekeeping/compiled_hits_housekeeping.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1be11ab47c676be6e4ee6ade5e54b82f41b13a9d",
+        "size": 289063,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/1be11ab47c676be6e4ee6ade5e54b82f41b13a9d"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out/summary/housekeeping/maxHitScoreDF_housekeeping.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "856345d3baf70a29d1722ee706d9bd31d071f149",
+        "size": 102925,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/856345d3baf70a29d1722ee706d9bd31d071f149"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out/summary/propionate",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "a49ef4c231b1b9d9c37a0bc2dcf9cb0156bdaa5a",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/a49ef4c231b1b9d9c37a0bc2dcf9cb0156bdaa5a"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out/summary/propionate/compiled_hits_propionate.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cc974c9cc3c7f0e42a4b098a93974d6e09450628",
+        "size": 25002116,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/cc974c9cc3c7f0e42a4b098a93974d6e09450628"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/out/summary/propionate/maxHitScoreDF_propionate.csv",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "15b96ca0268c9da1995bebe533dd41782bbe128d",
+        "size": 1747125,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/15b96ca0268c9da1995bebe533dd41782bbe128d"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/rules",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3bd096409df8920fae8644b87b14a6751c51fe3c",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/3bd096409df8920fae8644b87b14a6751c51fe3c"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/rules/HMMER_search.smk",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9ec4aed23c4fb08ac726f0b6fa8357277f97eec7",
+        "size": 3826,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/9ec4aed23c4fb08ac726f0b6fa8357277f97eec7"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/scripts",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "af9a2202f8daaceb97ecdf6810c17fcc6616dcf5",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/af9a2202f8daaceb97ecdf6810c17fcc6616dcf5"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/scripts/add_carrot_to_IMG_fasta.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fcbf0a60e644dbade43cfdac262bbdcaaeb171a0",
+        "size": 358,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/fcbf0a60e644dbade43cfdac262bbdcaaeb171a0"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/scripts/compileHitInfo.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0b589132120a5a4d887b58f7f2c8a1fd16319f1d",
+        "size": 1272,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/0b589132120a5a4d887b58f7f2c8a1fd16319f1d"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/scripts/convertFASTA.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "68ef8904da0e166c8b661224b557f7b042f46140",
+        "size": 654,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/68ef8904da0e166c8b661224b557f7b042f46140"
+      },
+      {
+        "path": "hmmer_search_pipeline/workflow/scripts/parse_hmmer_domtable.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f109d2850562a0a96bfebea7f7e922f2f866a687",
+        "size": 3246,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/f109d2850562a0a96bfebea7f7e922f2f866a687"
+      },
+      {
+        "path": "img_search_pipeline",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "a674d4404e4e7ec6194d928b2298a0cdda9c8c0a",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/a674d4404e4e7ec6194d928b2298a0cdda9c8c0a"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_filter.Rmd",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ea9892434c68bce3a77bf9521b39a9f4c4bacd52",
+        "size": 37001,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/ea9892434c68bce3a77bf9521b39a9f4c4bacd52"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "913fbfb0332a92acb3c0c799184f5e5f6cea3ed4",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/913fbfb0332a92acb3c0c799184f5e5f6cea3ed4"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_acrC.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7d7de9a51fd9c6c9d8ac91fb868006f141d01bf6",
+        "size": 639,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7d7de9a51fd9c6c9d8ac91fb868006f141d01bf6"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_fucO.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c5bd360170f0b426788f36c3b1d95d6964315c0b",
+        "size": 1018791,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/c5bd360170f0b426788f36c3b1d95d6964315c0b"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_lcdA.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc15f519d65736d8fb341e96c8d3f14abf13d599",
+        "size": 21455,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/fc15f519d65736d8fb341e96c8d3f14abf13d599"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_lcdB.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a33a1fe8b20b396aeea2c37b6792954eb69b5517",
+        "size": 15744,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/a33a1fe8b20b396aeea2c37b6792954eb69b5517"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_lcdC.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1f20f62eef25254af36f7aa61436ce5287de6aa0",
+        "size": 570435,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/1f20f62eef25254af36f7aa61436ce5287de6aa0"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_pct.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "64557388e1a8a4e6fc7364c62624825026b555b0",
+        "size": 1594874,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/64557388e1a8a4e6fc7364c62624825026b555b0"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_pduC.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "180b940b397301cdfbb902bda1cba73afc097cbf",
+        "size": 658586,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/180b940b397301cdfbb902bda1cba73afc097cbf"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_pduD.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "195cf465be6629db527eb4b71ec7822f39ab77f8",
+        "size": 668299,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/195cf465be6629db527eb4b71ec7822f39ab77f8"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_pduE.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "89733c9d58bc9fe6cb40f94b4fec31266108e03a",
+        "size": 699322,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/89733c9d58bc9fe6cb40f94b4fec31266108e03a"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_pduL.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "09a856c81b6685c1dc5de597f0052289ec5add72",
+        "size": 550826,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/09a856c81b6685c1dc5de597f0052289ec5add72"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_pduP.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7f5c8ada77386249e6f8094883926f90f5768859",
+        "size": 784797,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/7f5c8ada77386249e6f8094883926f90f5768859"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomeAndGeneIDs_pduW.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6936ffe33a6f3da5197301e49eb35e6fede20949",
+        "size": 334045,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/6936ffe33a6f3da5197301e49eb35e6fede20949"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomesAndGenes_carboxyltransferase1-3S_KO_K17490.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eea154834e30e84de712e9262c1940c417d68912",
+        "size": 54223,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/eea154834e30e84de712e9262c1940c417d68912"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomesAndGenes_carboxyltransferase12S_KO_K17489.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "77e52827dbed763e8a48d8e1339a499e674f1be7",
+        "size": 136553,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/77e52827dbed763e8a48d8e1339a499e674f1be7"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomesAndGenes_carboxyltransferase5S_KO_K03416.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "10e1ab78283359076311f6b49b1479a864680d99",
+        "size": 62402,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/10e1ab78283359076311f6b49b1479a864680d99"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomesAndGenes_decarboxylaseAlpha_KO_K01604.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "493a46e48c5b2533f544b056d974618fc84dac92",
+        "size": 1402859,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/493a46e48c5b2533f544b056d974618fc84dac92"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomesAndGenes_decarboxylaseAny_EC_7-2-4-3.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cf6a0856d4d5658d5a70fd5d36b3b39bcd37e926",
+        "size": 1431093,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/cf6a0856d4d5658d5a70fd5d36b3b39bcd37e926"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomesAndGenes_decarboxylaseBeta_KO_K20509.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e43517df6fca4f9c23a7f332ad4471c0f6dbbe46",
+        "size": 2013469,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/e43517df6fca4f9c23a7f332ad4471c0f6dbbe46"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomesAndGenes_decarboxylaseDelta_KO_K23352.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1d608135ef05b415efb5022161279abb030c3f46",
+        "size": 255547,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/1d608135ef05b415efb5022161279abb030c3f46"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomesAndGenes_decarboxylaseGamma_KO_K23351.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "928ab2d1b33e04c4c74ea7c811d0281628badfe3",
+        "size": 649720,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/928ab2d1b33e04c4c74ea7c811d0281628badfe3"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomesAndGenes_epimerase_EC_5-1-99-1.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "65c087f1edb8232cadbde4c9f611bfd365041da4",
+        "size": 2832883,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/65c087f1edb8232cadbde4c9f611bfd365041da4"
+      },
+      {
+        "path": "img_search_pipeline/img_genome_with_gene_ids/genomesAndGenes_mutase_EC_5-4-99-2.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "56fbafcb2b07fed8691aa85d8b12332e9c0b4e01",
+        "size": 5307270,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/56fbafcb2b07fed8691aa85d8b12332e9c0b4e01"
+      },
+      {
+        "path": "img_search_pipeline/img_genomes",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d2929c21aa3c4f1aa696b8346dcc7bebd271f7e8",
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/trees/d2929c21aa3c4f1aa696b8346dcc7bebd271f7e8"
+      },
+      {
+        "path": "img_search_pipeline/img_genomes/butyrate_IMG_genomes.txt",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "42bde80673895f23fe7abeb3b8c6882fc826e9db",
+        "size": 82771373,
+        "url": "https://api.github.com/repos/RebbyAnne/Butyrate_Propionate_Comparative_Analysis/git/blobs/42bde80673895f23fe7abeb3b8c6882fc826e9db"
+      }
+    ],
+    "truncated": false
+  },
+  "fulltext_locators": [
+    {
+      "id": "PMC3994512",
+      "passages": [
+        {
+          "offset": 0,
+          "section": "TITLE",
+          "type": "front"
+        },
+        {
+          "offset": 93,
+          "section": "ABSTRACT",
+          "type": "abstract"
+        },
+        {
+          "offset": 2004,
+          "section": "ABSTRACT",
+          "type": "abstract"
+        },
+        {
+          "offset": 3852,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 6150,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 6848,
+          "section": "RESULTS",
+          "type": "title_2"
+        },
+        {
+          "offset": 6889,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 8082,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 9291,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 10892,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 13374,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 14509,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 15336,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 16364,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 16712,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 17166,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 19470,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 20017,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 20916,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 21963,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 22402,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 24396,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 25716,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 26400,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 28021,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 29108,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 31751,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 33295,
+          "section": "METHODS",
+          "type": "title_2"
+        },
+        {
+          "offset": 33328,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 34170,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 36310,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 37463,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 39249,
+          "section": "SUPPL",
+          "type": "footnote"
+        }
+      ]
+    },
+    {
+      "id": "PMC5715108",
+      "passages": [
+        {
+          "offset": 1116,
+          "section": "ABSTRACT",
+          "type": "abstract"
+        },
+        {
+          "offset": 4074,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 5343,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 6461,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 7552,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 11225,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 11620,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 13823,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 14576,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 15287,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 16034,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 16922,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 17555,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 19379,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 21769,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 24012,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 26588,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 27278,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 27653,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 28076,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 29670,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 30792,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 33230,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 34546,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 36600,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 38476,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 40579,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 41797,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 43639,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 44882,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 46726,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 48454,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 52270,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 55037,
+          "section": "METHODS",
+          "type": "title_2"
+        },
+        {
+          "offset": 55100,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 57778,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 58349,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 59248,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 60757,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 62463,
+          "section": "METHODS",
+          "type": "paragraph"
+        }
+      ]
+    },
+    {
+      "id": "PMC9704393",
+      "passages": [
+        {
+          "offset": 101,
+          "section": "ABSTRACT",
+          "type": "abstract"
+        },
+        {
+          "offset": 3637,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 5174,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 5986,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 6531,
+          "section": "RESULTS",
+          "type": "title_2"
+        },
+        {
+          "offset": 6642,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 7761,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 9637,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 10519,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 11376,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 12219,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 12974,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 14096,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 14458,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 15497,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 16592,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 17721,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 18957,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 19636,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 20045,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 21081,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 23066,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 25525,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 26022,
+          "section": "RESULTS",
+          "type": "title_2"
+        },
+        {
+          "offset": 26087,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 26565,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 27586,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 28370,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 29549,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 30415,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 32068,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 34098,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 35655,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 38025,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 44488,
+          "section": "METHODS",
+          "type": "title_2"
+        },
+        {
+          "offset": 44535,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 46527,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 47340,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 48530,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 49161,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 50046,
+          "section": "SUPPL",
+          "type": "title_1"
+        },
+        {
+          "offset": 50074,
+          "section": "SUPPL",
+          "type": "paragraph"
+        }
+      ]
+    },
+    {
+      "id": "PMC13134039",
+      "passages": [
+        {
+          "offset": 0,
+          "section": "TITLE",
+          "type": "front"
+        },
+        {
+          "offset": 150,
+          "section": "ABSTRACT",
+          "type": "abstract"
+        },
+        {
+          "offset": 4108,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 4530,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 4997,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 5927,
+          "section": "METHODS",
+          "type": "title_2"
+        },
+        {
+          "offset": 6014,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 6190,
+          "section": "METHODS",
+          "type": "title_3"
+        },
+        {
+          "offset": 6230,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 7398,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 7806,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 8627,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 9077,
+          "section": "METHODS",
+          "type": "title_3"
+        },
+        {
+          "offset": 9127,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 9624,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 10037,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 11227,
+          "section": "METHODS",
+          "type": "title_2"
+        },
+        {
+          "offset": 11269,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 11963,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 12552,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 13172,
+          "section": "RESULTS",
+          "type": "title_2"
+        },
+        {
+          "offset": 13199,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 13697,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 14778,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 15767,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 16697,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 17005,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 18036,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 19327,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 20399,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 21391,
+          "section": "RESULTS",
+          "type": "title_2"
+        },
+        {
+          "offset": 21440,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 21888,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 22593,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 24014,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 24707,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 25027,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 25381,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 26029,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 26372,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 26948,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 27929,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 28713,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 30124,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 31099,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 32013,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 32845,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 34152,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 35420,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 36312,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 37975,
+          "section": "SUPPL",
+          "type": "title_1"
+        },
+        {
+          "offset": 37993,
+          "section": "SUPPL",
+          "type": "paragraph"
+        }
+      ]
+    },
+    {
+      "id": "PMC8354657",
+      "passages": [
+        {
+          "offset": 0,
+          "section": "TITLE",
+          "type": "front"
+        },
+        {
+          "offset": 201,
+          "section": "ABSTRACT",
+          "type": "abstract"
+        },
+        {
+          "offset": 2874,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 4028,
+          "section": "INTRO",
+          "type": "paragraph"
+        },
+        {
+          "offset": 8632,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 13540,
+          "section": "TABLE",
+          "type": "table"
+        },
+        {
+          "offset": 15498,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 16822,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 18683,
+          "section": "RESULTS",
+          "type": "title_2"
+        },
+        {
+          "offset": 18788,
+          "section": "FIG",
+          "type": "fig_caption"
+        },
+        {
+          "offset": 19487,
+          "section": "RESULTS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 27065,
+          "section": "DISCUSS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 37029,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 37822,
+          "section": "METHODS",
+          "type": "paragraph"
+        },
+        {
+          "offset": 38600,
+          "section": "SUPPL",
+          "type": "title_1"
+        }
+      ]
+    }
+  ],
+  "scope": "Relevant full-text sections and repository inventory reviewed; pipelines not executed and supplementary sequences not exhaustively validated."
+}

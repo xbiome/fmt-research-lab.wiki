@@ -1,0 +1,3036 @@
+{
+  "date": "2026-09-14",
+  "scope": "Targeted molecular feature inventory, not a systematic review.",
+  "endpoints": [
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi",
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/{PMCID}/unicode"
+  ],
+  "searches": [
+    {
+      "query": "\"A metabolic pathway for bile acid dehydroxylation by the gut microbiome\"",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "14",
+          "retmax": "4",
+          "retstart": "0",
+          "idlist": [
+            "32555455",
+            "36699589",
+            "38836500",
+            "34665847"
+          ],
+          "translationset": [],
+          "querytranslation": "(\"metabolic networks and pathways\"[MeSH Terms] OR (\"metabolic\"[All Fields] AND \"networks\"[All Fields] AND \"pathways\"[All Fields]) OR \"metabolic networks and pathways\"[All Fields] OR (\"metabolic\"[All Fields] AND \"pathway\"[All Fields]) OR \"metabolic pathway\"[All Fields]) AND (\"bile acids and salts\"[Supplementary Concept] OR \"bile acids and salts\"[All Fields] OR \"bile acid\"[All Fields] OR \"bile acids and salts\"[MeSH Terms] OR (\"bile\"[All Fields] AND \"acids\"[All Fields] AND \"salts\"[All Fields]) OR (\"bile\"[All Fields] AND \"acid\"[All Fields])) AND (\"dehydroxylated\"[All Fields] OR \"dehydroxylation\"[All Fields] OR \"dehydroxylations\"[All Fields]) AND (\"gastrointestinal microbiome\"[MeSH Terms] OR (\"gastrointestinal\"[All Fields] AND \"microbiome\"[All Fields]) OR \"gastrointestinal microbiome\"[All Fields] OR (\"gut\"[All Fields] AND \"microbiome\"[All Fields]) OR \"gut microbiome\"[All Fields])",
+          "warninglist": {
+            "phrasesignored": [],
+            "quotedphrasesnotfound": [
+              "\"A metabolic pathway for bile acid dehydroxylation by the gut microbiome\""
+            ],
+            "outputmessages": []
+          }
+        }
+      }
+    },
+    {
+      "query": "\"Bile salt hydrolase\" AND (substrate OR specificity) NOT review[PT]",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "219",
+          "retmax": "4",
+          "retstart": "0",
+          "idlist": [
+            "36604114",
+            "38582300",
+            "38326608",
+            "41381461"
+          ],
+          "translationset": [
+            {
+              "from": "substrate",
+              "to": "\"substrate\"[All Fields] OR \"substrate's\"[All Fields] OR \"substrated\"[All Fields] OR \"substrates\"[All Fields]"
+            },
+            {
+              "from": "specificity",
+              "to": "\"sensitivity and specificity\"[MeSH Terms] OR (\"sensitivity\"[All Fields] AND \"specificity\"[All Fields]) OR \"sensitivity and specificity\"[All Fields] OR \"specificity\"[All Fields] OR \"specific\"[All Fields] OR \"specifically\"[All Fields] OR \"specification\"[All Fields] OR \"specifications\"[All Fields] OR \"specificities\"[All Fields] OR \"specifics\"[All Fields] OR \"specifities\"[All Fields] OR \"specifity\"[All Fields]"
+            }
+          ],
+          "querytranslation": "(\"Bile salt hydrolase\"[All Fields] AND (\"substrate\"[All Fields] OR \"substrate s\"[All Fields] OR \"substrated\"[All Fields] OR \"substrates\"[All Fields] OR (\"sensitivity and specificity\"[MeSH Terms] OR (\"sensitivity\"[All Fields] AND \"specificity\"[All Fields]) OR \"sensitivity and specificity\"[All Fields] OR \"specificity\"[All Fields] OR \"specific\"[All Fields] OR \"specifically\"[All Fields] OR \"specification\"[All Fields] OR \"specifications\"[All Fields] OR \"specificities\"[All Fields] OR \"specifics\"[All Fields] OR \"specifities\"[All Fields] OR \"specifity\"[All Fields]))) NOT \"review\"[Publication Type]"
+        }
+      }
+    },
+    {
+      "query": "\"bile acid\" AND (isoallo OR hydroxysteroid) AND (enzyme OR biosynthesis) NOT review[PT]",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "481",
+          "retmax": "4",
+          "retstart": "0",
+          "idlist": [
+            "34325466",
+            "38969093",
+            "35296854",
+            "39780051"
+          ],
+          "translationset": [
+            {
+              "from": "hydroxysteroid",
+              "to": "\"hydroxysteroids\"[Supplementary Concept] OR \"hydroxysteroids\"[All Fields] OR \"hydroxysteroid\"[All Fields] OR \"hydroxysteroids\"[MeSH Terms]"
+            },
+            {
+              "from": "enzyme",
+              "to": "\"enzyme's\"[All Fields] OR \"enzymes\"[Supplementary Concept] OR \"enzymes\"[All Fields] OR \"enzyme\"[All Fields] OR \"enzymes\"[MeSH Terms] OR \"enzymic\"[All Fields] OR \"enzymically\"[All Fields] OR \"enzymology\"[Subheading] OR \"enzymology\"[All Fields]"
+            },
+            {
+              "from": "biosynthesis",
+              "to": "\"biosynthesis\"[Subheading] OR \"biosynthesis\"[All Fields] OR \"metabolism\"[MeSH Terms] OR \"metabolism\"[All Fields]"
+            }
+          ],
+          "querytranslation": "(\"bile acid\"[All Fields] AND (\"isoallo\"[All Fields] OR (\"hydroxysteroids\"[Supplementary Concept] OR \"hydroxysteroids\"[All Fields] OR \"hydroxysteroid\"[All Fields] OR \"hydroxysteroids\"[MeSH Terms])) AND (\"enzyme s\"[All Fields] OR \"enzymes\"[Supplementary Concept] OR \"enzymes\"[All Fields] OR \"enzyme\"[All Fields] OR \"enzymes\"[MeSH Terms] OR \"enzymic\"[All Fields] OR \"enzymically\"[All Fields] OR \"enzymology\"[MeSH Subheading] OR \"enzymology\"[All Fields] OR (\"biosynthesis\"[MeSH Subheading] OR \"biosynthesis\"[All Fields] OR \"metabolism\"[MeSH Terms] OR \"metabolism\"[All Fields]))) NOT \"review\"[Publication Type]"
+        }
+      }
+    },
+    {
+      "query": "\"butyrate\" AND \"pathways\" AND (Vital OR genomics) NOT review[PT]",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "418",
+          "retmax": "4",
+          "retstart": "0",
+          "idlist": [
+            "23023125",
+            "41187761",
+            "34006565",
+            "40576244"
+          ],
+          "translationset": [
+            {
+              "from": "Vital",
+              "to": "\"vital\"[All Fields] OR \"vitally\"[All Fields] OR \"vitals\"[All Fields]"
+            },
+            {
+              "from": "genomics",
+              "to": "\"genome\"[MeSH Terms] OR \"genome\"[All Fields] OR \"genomes\"[All Fields] OR \"genome's\"[All Fields] OR \"genomically\"[All Fields] OR \"genomics\"[MeSH Terms] OR \"genomics\"[All Fields] OR \"genomic\"[All Fields]"
+            }
+          ],
+          "querytranslation": "(\"butyrate\"[All Fields] AND \"pathways\"[All Fields] AND (\"vital\"[All Fields] OR \"vitally\"[All Fields] OR \"vitals\"[All Fields] OR (\"genome\"[MeSH Terms] OR \"genome\"[All Fields] OR \"genomes\"[All Fields] OR \"genome s\"[All Fields] OR \"genomically\"[All Fields] OR \"genomics\"[MeSH Terms] OR \"genomics\"[All Fields] OR \"genomic\"[All Fields]))) NOT \"review\"[Publication Type]"
+        }
+      }
+    },
+    {
+      "query": "\"butyrate\" AND \"cross-feeding\" AND (lactate OR starch) NOT review[PT]",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "54",
+          "retmax": "4",
+          "retstart": "0",
+          "idlist": [
+            "38126785",
+            "28721502",
+            "33191780",
+            "26420851"
+          ],
+          "translationset": [
+            {
+              "from": "lactate",
+              "to": "\"lactat\"[All Fields] OR \"lactate's\"[All Fields] OR \"lactates\"[Supplementary Concept] OR \"lactates\"[All Fields] OR \"lactates\"[MeSH Terms] OR \"lactic acid\"[Supplementary Concept] OR \"lactic acid\"[All Fields] OR \"lactate\"[All Fields] OR \"lactic acid\"[MeSH Terms] OR (\"lactic\"[All Fields] AND \"acid\"[All Fields])"
+            },
+            {
+              "from": "starch",
+              "to": "\"starch\"[Supplementary Concept] OR \"starch\"[All Fields] OR \"starch\"[MeSH Terms] OR \"starches\"[All Fields]"
+            }
+          ],
+          "querytranslation": "(\"butyrate\"[All Fields] AND \"cross-feeding\"[All Fields] AND (\"lactat\"[All Fields] OR \"lactate s\"[All Fields] OR \"lactates\"[Supplementary Concept] OR \"lactates\"[All Fields] OR \"lactates\"[MeSH Terms] OR \"lactic acid\"[Supplementary Concept] OR \"lactic acid\"[All Fields] OR \"lactate\"[All Fields] OR \"lactic acid\"[MeSH Terms] OR (\"lactic\"[All Fields] AND \"acid\"[All Fields]) OR (\"starch\"[Supplementary Concept] OR \"starch\"[All Fields] OR \"starch\"[MeSH Terms] OR \"starches\"[All Fields]))) NOT \"review\"[Publication Type]"
+        }
+      }
+    },
+    {
+      "query": "\"Revealing the bacterial butyrate synthesis pathways\"",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "332",
+          "retmax": "3",
+          "retstart": "0",
+          "idlist": [
+            "36831324",
+            "36758522",
+            "24757212"
+          ],
+          "translationset": [],
+          "querytranslation": "(\"reveal\"[All Fields] OR \"revealed\"[All Fields] OR \"revealing\"[All Fields] OR \"reveals\"[All Fields]) AND (\"bacterial\"[All Fields] OR \"bacterially\"[All Fields] OR \"bacterials\"[All Fields]) AND (\"butyrates\"[Supplementary Concept] OR \"butyrates\"[All Fields] OR \"butyrate\"[All Fields] OR \"butyrates\"[MeSH Terms] OR \"butyric\"[All Fields]) AND (\"metabolism\"[MeSH Terms] OR \"metabolism\"[All Fields] OR \"synthesis\"[All Fields]) AND (\"pathway\"[All Fields] OR \"pathway s\"[All Fields] OR \"pathways\"[All Fields])",
+          "warninglist": {
+            "phrasesignored": [],
+            "quotedphrasesnotfound": [
+              "\"Revealing the bacterial butyrate synthesis pathways\""
+            ],
+            "outputmessages": []
+          }
+        }
+      }
+    },
+    {
+      "query": "\"butyrate kinase\" AND \"CoA\" AND \"Duncan\"",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "2",
+          "retmax": "2",
+          "retstart": "0",
+          "idlist": [
+            "12324374",
+            "15028695"
+          ],
+          "translationset": [],
+          "querytranslation": "\"butyrate kinase\"[All Fields] AND \"CoA\"[All Fields] AND \"Duncan\"[All Fields]"
+        }
+      }
+    },
+    {
+      "query": "\"bile salt hydrolase\" AND \"substrate specificity\"[Title]",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "11",
+          "retmax": "3",
+          "retstart": "0",
+          "idlist": [
+            "33526676",
+            "36450806",
+            "36963397"
+          ],
+          "translationset": [],
+          "querytranslation": "\"bile salt hydrolase\"[All Fields] AND \"substrate specificity\"[Title]"
+        }
+      }
+    },
+    {
+      "query": "\"7beta\" AND \"hydroxysteroid\" AND \"Ruminococcus\"",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "6",
+          "retmax": "3",
+          "retstart": "0",
+          "idlist": [
+            "38016669",
+            "23729502",
+            "41380873"
+          ],
+          "translationset": [],
+          "querytranslation": "\"7beta\"[All Fields] AND \"hydroxysteroid\"[All Fields] AND \"Ruminococcus\"[All Fields]"
+        }
+      }
+    },
+    {
+      "query": "\"lactate\" AND \"Anaerobutyricum\" AND (lct OR gene) NOT review[PT]",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "4",
+          "retmax": "3",
+          "retstart": "0",
+          "idlist": [
+            "33001550",
+            "35077342",
+            "41121394"
+          ],
+          "translationset": [
+            {
+              "from": "gene",
+              "to": "\"genes\"[MeSH Terms] OR \"genes\"[All Fields] OR \"gene\"[All Fields]"
+            }
+          ],
+          "querytranslation": "(\"lactate\"[All Fields] AND \"Anaerobutyricum\"[All Fields] AND (\"lct\"[All Fields] OR (\"genes\"[MeSH Terms] OR \"genes\"[All Fields] OR \"gene\"[All Fields]))) NOT \"review\"[Publication Type]"
+        }
+      }
+    },
+    {
+      "query": "\"Ruminococcus bromii\" AND \"keystone\"",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "12",
+          "retmax": "3",
+          "retstart": "0",
+          "idlist": [
+            "35917214",
+            "22343308",
+            "29159997"
+          ],
+          "translationset": [],
+          "querytranslation": "\"Ruminococcus bromii\"[All Fields] AND \"keystone\"[All Fields]"
+        }
+      }
+    },
+    {
+      "query": "\"butyrate\" AND \"ulcerative colitis\" AND \"butyryl\" NOT review[PT]",
+      "raw": {
+        "header": {
+          "type": "esearch",
+          "version": "0.3"
+        },
+        "esearchresult": {
+          "count": "15",
+          "retmax": "3",
+          "retstart": "0",
+          "idlist": [
+            "31094471",
+            "29373727",
+            "22731715"
+          ],
+          "translationset": [],
+          "querytranslation": "(\"butyrate\"[All Fields] AND \"ulcerative colitis\"[All Fields] AND \"butyryl\"[All Fields]) NOT \"review\"[Publication Type]"
+        }
+      }
+    }
+  ],
+  "parsed_pubmed_records": [
+    {
+      "pmid": "32555455",
+      "title": "A metabolic pathway for bile acid dehydroxylation by the gut microbiome.",
+      "abstract": "The gut microbiota synthesize hundreds of molecules, many of which influence host physiology. Among the most abundant metabolites are the secondary bile acids deoxycholic acid (DCA) and lithocholic acid (LCA), which accumulate at concentrations of around 500&#xa0;&#x3bc;M and are known to block the growth of Clostridium difficile1, promote hepatocellular carcinoma2 and modulate host metabolism via the G-protein-coupled receptor TGR5 (ref. 3). More broadly, DCA, LCA and their derivatives are major components of the recirculating pool of bile acids4; the size and composition of this pool are a target of therapies for primary biliary cholangitis and nonalcoholic steatohepatitis. Nonetheless, despite the clear impact of DCA and LCA on host physiology, an incomplete knowledge of their biosynthetic genes and a lack of genetic tools to enable modification of their native microbial producers limit our ability to modulate secondary bile acid levels in the host. Here we complete the pathway to DCA&#xa0;and&#xa0;LCA by assigning and characterizing enzymes for each of the steps in its reductive arm, revealing a strategy in which the A-B rings of the steroid core are transiently converted into an electron acceptor for two reductive steps carried out by Fe-S flavoenzymes. Using anaerobic in vitro reconstitution, we establish that a set of six enzymes is necessary and sufficient for the eight-step conversion of cholic acid to DCA. We then engineer the pathway into Clostridium sporogenes, conferring production of DCA and LCA on a nonproducing commensal and demonstrating that a microbiome-derived pathway can be expressed and controlled heterologously. These data establish a complete pathway to two central components of the bile acid pool.",
+      "ids": {
+        "pubmed": "32555455",
+        "mid": "NIHMS1578101",
+        "pmc": "PMC7319900",
+        "doi": "10.1038/s41586-020-2396-4",
+        "pii": "10.1038/s41586-020-2396-4"
+      }
+    },
+    {
+      "pmid": "36699589",
+      "title": "The 7-&#x3b1;-dehydroxylation pathway: An integral component of gut bacterial bile acid metabolism and potential therapeutic target.",
+      "abstract": "The gut microbiome plays a significant role in maintaining host metabolic health through the production of metabolites. Comprising one of the most abundant and diverse forms of gut metabolites, bile acids play a key role in blood glucose regulation, insulin sensitivity, obesity, and energy expenditure. A central pathway in gut bacterial bile acid metabolism is the production of secondary bile acids via 7-&#x251;-dehydroxylation. Despite the important role of 7-&#x251;-dehydroxylation in gut bacterial bile acid metabolism and the pathophysiology of metabolic disease, the regulation of this pathway is not completely understood. This review aims to outline our current understanding of 7-&#x251;-dehydroxylation and to identify key knowledge gaps that will be integral in further characterizing gut bacterial bile acid metabolism as a potential therapeutic target for treating metabolic dysregulation.",
+      "ids": {
+        "pubmed": "36699589",
+        "pmc": "PMC9868651",
+        "doi": "10.3389/fmicb.2022.1093420"
+      }
+    },
+    {
+      "pmid": "38836500",
+      "title": "Rumen microbiome-driven insight into bile acid metabolism and host metabolic regulation.",
+      "abstract": "Gut microbes play a crucial role in transforming primary bile acids (BAs) into secondary forms, which influence systemic metabolic processes. The rumen, a distinctive and critical microbial habitat in ruminants, boasts a diverse array of microbial species with multifaceted metabolic capabilities. There remains a gap in our understanding of BA metabolism within this ecosystem. Herein, through the analysis of 9371 metagenome-assembled genomes and 329 cultured organisms from the rumen, we identified two enzymes integral to BA metabolism: 3-dehydro-bile acid delta4,6-reductase (baiN) and the bile acid:Na&#x2009;+&#x2009;symporter family (BASS). Both in vitro and in vivo experiments were employed by introducing exogenous BAs. We revealed a transformation of BAs in rumen and found an enzyme cluster, including L-ribulose-5-phosphate 3-epimerase and dihydroorotate dehydrogenase. This cluster, distinct from the previously known BA-inducible operon responsible for 7&#x3b1;-dehydroxylation, suggests a previously unrecognized pathway potentially converting primary BAs into secondary BAs. Moreover, our in vivo experiments indicated that microbial BA administration in the rumen can modulate amino acid and lipid metabolism, with systemic impacts underscored by core secondary BAs and their metabolites. Our study provides insights into the rumen microbiome's role in BA metabolism, revealing a complex microbial pathway for BA biotransformation and its subsequent effect on host metabolic pathways, including those for glucose, amino acids, and lipids. This research not only advances our understanding of microbial BA metabolism but also underscores its wider implications for metabolic regulation, offering opportunities for improving animal and potentially human health.",
+      "ids": {
+        "pubmed": "38836500",
+        "pmc": "PMC11193847",
+        "doi": "10.1093/ismejo/wrae098",
+        "pii": "7687990"
+      }
+    },
+    {
+      "pmid": "34665847",
+      "title": "Bile acid-independent protection against Clostridioides difficile infection.",
+      "abstract": "Clostridioides difficile infections occur upon ecological / metabolic disruptions to the normal colonic microbiota, commonly due to broad-spectrum antibiotic use. Metabolism of bile acids through a 7&#x3b1;-dehydroxylation pathway found in select members of the healthy microbiota is regarded to be the protective mechanism by which C. difficile is excluded. These 7&#x3b1;-dehydroxylated secondary bile acids are highly toxic to C. difficile vegetative growth, and antibiotic treatment abolishes the bacteria that perform this metabolism. However, the data that supports the hypothesis that secondary bile acids protect against C. difficile infection is supported only by in vitro data and correlative studies. Here we show that bacteria that 7&#x3b1;-dehydroxylate primary bile acids protect against C. difficile infection in a bile acid-independent manner. We monoassociated germ-free, wildtype or Cyp8b1-/- (cholic acid-deficient) mutant mice and infected them with C. difficile spores. We show that 7&#x3b1;-dehydroxylation (i.e., secondary bile acid generation) is dispensable for protection against C. difficile infection and provide evidence that Stickland metabolism by these organisms consumes nutrients essential for C. difficile growth. Our findings indicate secondary bile acid production by the microbiome is a useful biomarker for a C. difficile-resistant environment but the microbiome protects against C. difficile infection in bile acid-independent mechanisms.",
+      "ids": {
+        "pubmed": "34665847",
+        "pmc": "PMC8555850",
+        "doi": "10.1371/journal.ppat.1010015",
+        "pii": "PPATHOGENS-D-21-01244"
+      }
+    },
+    {
+      "pmid": "36604114",
+      "title": "Gut commensal Parabacteroides distasonis alleviates inflammatory arthritis.",
+      "abstract": "Gut microbiota dysbiosis is closely linked to the pathogenesis of rheumatoid arthritis (RA). We aimed to identify potential probiotic gut microbes that can ameliorate the development of RA. Microbiota profiling in patients with RA and healthy individuals was investigated via 16S rDNA bacterial gene sequencing and shotgun metagenomics. Collagen-induced arthritic mice and TNF-&#x3b1; transgenic mice were used to evaluate the roles of the gut commensal Parabacteroides distasonis in RA. The effects of P. distasonis-derived microbial metabolites on the differentiation of CD4+ T cells and macrophage polarisation were also investigated. The relative abundance of P. distasonis in new-onset patients with RA and patients with RA with history of the disease was downregulated and this decrease was negatively correlated with Disease Activity Score-28 (DAS28). Oral treatment of arthritic mice with live P. distasonis (LPD) considerably ameliorated RA pathogenesis. LPD-derived lithocholic acid (LCA), deoxycholic acid (DCA), isolithocholic acid (isoLCA) and 3-oxolithocholic acid (3-oxoLCA) had similar and synergistic effects on the treatment of RA. In addition to directly inhibiting the differentiation of Th17 cells, 3-oxoLCA and isoLCA were identified as TGR5 agonists that promoted the M2 polarisation of macrophages. A specific synthetic inhibitor of bile salt hydrolase attenuated the antiarthritic effects of LPD by reducing the production of these four bile acids. The natural product ginsenoside Rg2 exhibited its anti-RA effects by promoting the growth of P. distasonis. P. distasonis and ginsenoside Rg2 might represent probiotic and prebiotic agents in the treatment of RA.",
+      "ids": {
+        "pubmed": "36604114",
+        "doi": "10.1136/gutjnl-2022-327756",
+        "pii": "gutjnl-2022-327756"
+      }
+    },
+    {
+      "pmid": "38582300",
+      "title": "Sedanolide alleviates DSS-induced colitis by modulating the intestinal FXR-SMPD3 pathway in mice.",
+      "abstract": "Inflammatory bowel disease (IBD) is a global disease with limited therapy. It is reported that sedanolide exerts anti-oxidative and anti-inflammatory effects as a natural phthalide, but its effects on IBD remain unclear. In this study, we investigated the impacts of sedanolide on dextran sodium sulfate (DSS)-induced colitis in mice. The mice were administered sedanolide or vehicle followed by DSS administration, after which colitis symptoms, inflammation levels, and intestinal barrier function were evaluated. Transcriptome analysis, 16S rRNA sequencing, and targeted metabolomics analysis of bile acids and lipids were performed. Sedanolide protected mice from DSS-induced colitis, suppressed the inflammation, restored the weakened epithelial barrier, and modified the gut microbiota by decreasing bile salt hydrolase (BSH)-expressing bacteria. The downregulation of BSH activity by sedanolide increased the ratio of conjugated/unconjugated bile acids (BAs), thereby inhibiting the intestinal farnesoid&#xa0;X&#xa0;receptor (FXR) pathway. The roles of the FXR pathway and gut microbiota were verified using an intestinal FXR-specific agonist (fexaramine) and germ-free mice, respectively. Furthermore, we identified the key effector ceramide, which is regulated by sphingomyelin phosphodiesterase 3 (SMPD3). The protective effects of ceramide (d18:1/16:0) against inflammation and the gut barrier were demonstrated in vitro using the human cell line Caco-2. Sedanolide could reshape the intestinal flora and influence BA composition, thus inhibiting the FXR-SMPD3 pathway to stimulate the synthesis of ceramide, which ultimately alleviated DSS-induced colitis in mice. Overall, our research revealed the protective effects of sedanolide against DSS-induced colitis in mice, which indicated that sedanolide may be a clinical treatment for colitis. Additionally, the key lipid ceramide (d18:1/16:0) was shown to mediate the protective effects of sedanolide, providing new insight into the associations between colitis and lipid metabolites.",
+      "ids": {
+        "pubmed": "38582300",
+        "pmc": "PMC11954817",
+        "doi": "10.1016/j.jare.2024.03.026",
+        "pii": "S2090-1232(24)00128-0"
+      }
+    },
+    {
+      "pmid": "38326608",
+      "title": "Bile salt hydrolase acyltransferase activity expands bile acid diversity.",
+      "abstract": "Bile acids (BAs) are steroid detergents in bile that contribute to the absorption of fats and fat-soluble vitamins while shaping the gut microbiome because of their antimicrobial properties1-4. Here we identify the enzyme responsible for a mechanism of BA metabolism by the gut microbiota involving amino acid conjugation to the acyl-site of BAs, thus producing a diverse suite of microbially conjugated bile acids (MCBAs). We show that this transformation is mediated by acyltransferase activity of bile salt hydrolase (bile salt hydrolase/transferase,&#xa0;BSH/T). Clostridium perfringens BSH/T rapidly performed acyl transfer when provided various amino acids and taurocholate, glycocholate or cholate, with an optimum at pH&#x2009;5.3. Amino acid conjugation by C. perfringens BSH/T was diverse, including all proteinaceous amino acids except proline and aspartate. MCBA production was widespread among gut bacteria, with strain-specific amino acid use. Species with similar BSH/T amino acid sequences had similar conjugation profiles and several bsh/t alleles correlated with increased conjugation diversity. Tertiary structure mapping of BSH/T followed by mutagenesis experiments showed that active site structure affects amino acid selectivity. These MCBA products had antimicrobial properties, where greater amino acid hydrophobicity showed greater antimicrobial activity. Inhibitory concentrations of MCBAs reached those measured natively in the mammalian gut. MCBAs fed to mice entered enterohepatic circulation, in which liver and gallbladder concentrations varied depending on the conjugated amino acid. Quantifying MCBAs in human faecal samples showed that they reach concentrations equal to or greater than secondary and primary BAs and were reduced after bariatric surgery, thus supporting MCBAs as a significant component of the BA pool that can be altered by changes in gastrointestinal physiology. In conclusion, the inherent acyltransferase activity of BSH/T greatly diversifies BA chemistry, creating a set of previously underappreciated metabolites with the potential to affect the microbiome and human health.",
+      "ids": {
+        "pubmed": "38326608",
+        "doi": "10.1038/s41586-024-07017-8",
+        "pii": "10.1038/s41586-024-07017-8"
+      }
+    },
+    {
+      "pmid": "41381461",
+      "title": "Schisantherin A interacts with gut bacteria to stimulate adipose tissue thermogenesis in obese mice via a TGR5&#x2012;p-CREB&#x2012;STAT6 signaling pathway.",
+      "abstract": "The global epidemic of obesity challenges the scientific and medical communities to find different treatments. Schisantherin A (Sin A), a natural compound isolated from Schisandra chinensis (Turcz.), reduces the abundance of bile salt hydrolase-producing gut bacteria in obese mice, leading to accumulation of specific conjugated bile acids (CBAs). These elevated CBAs activate a signaling axis containing Takeda G protein-coupled receptor 5, phosphorylated cAMP-responsive element binding protein 1, and signal transducer and activator of transcription 6 (TGR5-p-CREB-STAT6), wherein CREB directly binds to the STAT6 promoter. Sin A-induced STAT6 activation promoted M2-like macrophages polarization to secret slit guidance ligand 3 (SLIT3), which consequently stimulated norepinephrine release in sympathetic neurons and induced thermogenesis in adipose tissue. This study thus identifies a pathway by which Sin A interacts with gut bacteria to stimulate CBA-mediated beiging of white adipose tissue, highlighting a promising natural product-based strategy for obesity treatment.",
+      "ids": {
+        "pubmed": "41381461",
+        "pmc": "PMC12800289",
+        "doi": "10.1038/s41467-025-67172-y",
+        "pii": "10.1038/s41467-025-67172-y"
+      }
+    },
+    {
+      "pmid": "34325466",
+      "title": "Novel bile acid biosynthetic pathways are enriched in the microbiome of centenarians.",
+      "abstract": "Centenarians have a decreased susceptibility to ageing-associated illnesses, chronic inflammation and infectious diseases1-3. Here we show that centenarians have a distinct gut microbiome that is enriched in microorganisms that are capable of generating unique secondary bile acids, including various isoforms of lithocholic acid (LCA): iso-, 3-oxo-, allo-, 3-oxoallo- and isoallolithocholic acid. Among these bile acids, the biosynthetic pathway for isoalloLCA had not been described previously. By screening 68 bacterial isolates from the faecal microbiota of a centenarian, we identified Odoribacteraceae strains as effective producers of isoalloLCA both in vitro and in vivo. Furthermore, we found that the enzymes 5&#x3b1;-reductase (5AR) and 3&#x3b2;-hydroxysteroid dehydrogenase (3&#x3b2;-HSDH) were responsible for the production of isoalloLCA. IsoalloLCA exerted potent antimicrobial effects against Gram-positive (but not Gram-negative) multidrug-resistant pathogens, including Clostridioides difficile and Enterococcus faecium. These findings suggest that the metabolism of specific bile acids may be involved in reducing the risk of infection with pathobionts, thereby potentially contributing to the maintenance of intestinal homeostasis.",
+      "ids": {
+        "pubmed": "34325466",
+        "doi": "10.1038/s41586-021-03832-5",
+        "pii": "10.1038/s41586-021-03832-5"
+      }
+    },
+    {
+      "pmid": "38969093",
+      "title": "Ginsenoside Rh4 inhibits colorectal cancer via the modulation of gut microbiota-mediated bile acid metabolism.",
+      "abstract": "Dysbiosis of the gut microbiota is emerging as a pivotal factor in the pathogenesis of colorectal cancer (CRC). Ginsenoside Rh4 (Rh4) is an active compound isolated from ginseng with beneficial effects in modulating intestinal inflammation and gut microbiota dysbiosis, but how Rh4 regulates the gut microbiota to alleviate CRC remains underexplored. We investigated the impact of Rh4 on CRC and the mechanism of its action in inhibiting CRC via modulation of gut microbiota. We used the AOM/DSS model and employed transcriptomics, genomics and metabolomics techniques to explore the inhibitory impact of Rh4 on CRC. Furthermore, we employed experiments involving antibiotic treatment and fecal microbiota transplantation (FMT) to investigate the role of the gut microbiota. Finally, we elucidated the pivotal role of key functional bacteria and metabolites regulated by Rh4 in CRC. Our research findings indicated that Rh4 repaired intestinal barrier damage caused by CRC, alleviated intestinal inflammation, and inhibited the development of CRC. Additionally, Rh4 inhibited CRC in a gut microbiota-dependent manner. Rh4 increased the diversity of gut microbiota, enriched the probiotic Akkermansia muciniphila (A. muciniphila), and alleviated gut microbiota dysbiosis caused by CRC. Subsequently, Rh4 regulated A. muciniphila-mediated bile acid metabolism. A. muciniphila promoted the production of UDCA by enhancing the activity of 7&#x3b1;-hydroxysteroid dehydrogenase (7&#x3b1;-HSDH). UDCA further activated FXR, modulated the TLR4-NF-&#x3ba;B signaling pathway, thus inhibiting the development of CRC. Our results confirm that Rh4 inhibits CRC in a gut microbiota-dependent manner by modulating gut microbiota-mediated bile acid metabolism and promoting the production of UDCA, which further activates the FXR receptor and regulates the TLR4-NF-&#x3ba;B signaling pathway. Our results confirm that Rh4 has the potential to be used as a modulator of gut microbiota for preventing and treatment of CRC.",
+      "ids": {
+        "pubmed": "38969093",
+        "pmc": "PMC12147625",
+        "doi": "10.1016/j.jare.2024.06.028",
+        "pii": "S2090-1232(24)00265-0"
+      }
+    },
+    {
+      "pmid": "35296854",
+      "title": "Human gut bacteria produce &#x3a4;&#x397;17-modulating bile&#xa0;acid metabolites.",
+      "abstract": "The microbiota modulates gut immune homeostasis. Bacteria influence the development and function of host immune cells, including T helper cells expressing interleukin-17A (TH17 cells). We previously reported that the bile&#xa0;acid metabolite 3-oxolithocholic acid (3-oxoLCA) inhibits TH17 cell differentiation1. Although it was suggested that gut-residing bacteria produce 3-oxoLCA, the identity of such bacteria was unknown, and it was unclear whether 3-oxoLCA and other immunomodulatory bile acids are associated with inflammatory pathologies in humans. Here we identify human gut bacteria and corresponding enzymes that convert the secondary bile acid lithocholic acid into 3-oxoLCA as well as the abundant gut metabolite isolithocholic acid (isoLCA). Similar to 3-oxoLCA, isoLCA suppressed TH17 cell differentiation by inhibiting retinoic acid receptor-related orphan nuclear receptor-&#x3b3;t, a key TH17-cell-promoting transcription factor. The levels of both 3-oxoLCA and isoLCA and the 3&#x3b1;-hydroxysteroid dehydrogenase genes that are required for their biosynthesis were significantly reduced in patients with inflammatory bowel disease. Moreover, the levels of these bile acids were inversely correlated with the expression of TH17-cell-associated genes. Overall, our data suggest that bacterially produced bile acids inhibit TH17 cell function, an activity that may be relevant to the pathophysiology of inflammatory disorders such as inflammatory bowel disease.",
+      "ids": {
+        "pubmed": "35296854",
+        "mid": "NIHMS1800369",
+        "pmc": "PMC9132548",
+        "doi": "10.1038/s41586-022-04480-z",
+        "pii": "10.1038/s41586-022-04480-z"
+      }
+    },
+    {
+      "pmid": "39780051",
+      "title": "The microbiota-derived bile acid taurodeoxycholic acid improves hepatic cholesterol levels in mice with cancer cachexia.",
+      "abstract": "Alterations in bile acid profile and pathways contribute to hepatic inflammation in cancer cachexia, a syndrome worsening the prognosis of cancer patients. As the gut microbiota impinges on host metabolism through bile acids, the current study aimed to explore the functional contribution of gut microbial dysbiosis to bile acid dysmetabolism and associated disorders in cancer cachexia. Using three mouse models of cancer cachexia (the C26, MC38 and HCT116 models), we evidenced a reduction in the hepatic levels of several secondary bile acids, mainly taurodeoxycholic (TDCA). This reduction in hepatic TDCA occurred before the appearance of cachexia. Longitudinal analysis of the gut microbiota pinpointed an ASV, identified as Xylanibacter rodentium, as a bacterium potentially involved in the reduced production of TDCA. Coherently, stable isotope-based experiments highlighted a robust decrease in the microbial 7&#x3b1;-dehydroxylation (7&#x3b1;-DH) activity with no changes in the bile salt hydrolase (BSH) activity in cachectic mice. This approach also highlighted a reduced microbial 7&#x3b1;-hydroxysteroid dehydrogenase (7&#x3b1;-HSDH) and 12&#x3b1;-hydroxysteroid dehydrogenase (12&#x3b1;-HSDH) activities in these mice. The contribution of the lower production of TDCA to cancer cachexia was explored in vitro and in vivo. In vitro, TDCA prevented myotube atrophy, whereas in vivo hepatic whole transcriptome analysis revealed that TDCA administration to cachectic mice improved the unfolded protein response and cholesterol homeostasis pathways. Coherently, TDCA administration reversed hepatic cholesterol accumulation in these mice. Altogether, this work highlights the contribution of the gut microbiota to bile acid dysmetabolism and the therapeutic interest of the secondary bile acid TDCA for hepatic cholesterol homeostasis in the context of cancer cachexia. Such discovery may prove instrumental in the understanding of other metabolic diseases characterized by microbial dysbiosis. More broadly, our work demonstrates the interest and relevance of microbial activity measurements using stable isotopes, an approach currently underused in the microbiome field.",
+      "ids": {
+        "pubmed": "39780051",
+        "pmc": "PMC11730681",
+        "doi": "10.1080/19490976.2025.2449586"
+      }
+    },
+    {
+      "pmid": "23023125",
+      "title": "A metagenome-wide association study of gut microbiota in type 2 diabetes.",
+      "abstract": "Assessment and characterization of gut microbiota has become a major research area in human disease, including type 2 diabetes, the most prevalent endocrine disease worldwide. To carry out analysis on gut microbial content in patients with type 2 diabetes, we developed a protocol for a metagenome-wide association study (MGWAS) and undertook a two-stage MGWAS based on deep shotgun sequencing of the gut microbial DNA from 345 Chinese individuals. We identified and validated approximately 60,000 type-2-diabetes-associated markers and established the concept of a metagenomic linkage group, enabling taxonomic species-level analyses. MGWAS analysis showed that patients with type 2 diabetes were characterized by a moderate degree of gut microbial dysbiosis, a decrease in the abundance of some universal butyrate-producing bacteria and an increase in various opportunistic pathogens, as well as an enrichment of other microbial functions conferring sulphate reduction and oxidative stress resistance. An analysis of 23 additional individuals demonstrated that these gut microbial markers might be useful for classifying type 2 diabetes.",
+      "ids": {
+        "pubmed": "23023125",
+        "doi": "10.1038/nature11450",
+        "pii": "nature11450"
+      }
+    },
+    {
+      "pmid": "41187761",
+      "title": "Microbiota-derived butyrate promotes a FOXO1-induced stemness program and preserves CD8+ T cell immunity against melanoma.",
+      "abstract": "A range of microbiota species correlate with improved cancer outcomes in patients and confer protection in pre-clinical mouse models. Here, we examined how microbiota regulate CD8+ T cell immunity against melanoma. Spontaneous control of cutaneous melanoma in mice correlated with metabolic pathways required for microbial synthesis of short-chain fatty acids (SCFAs) shared between several microbiota species. Diet-induced enforcement of SCFA production by the gut microbiota reduced melanoma progression and enriched tumor-specific stem-like CD127+CD8+ T cells in the tumor-draining lymph node (tdLN). The SCFA butyrate induced a FOXO1-driven stemness program and directly promoted the differentiation of tumor-specific CD127+CD8+ T cells in the tdLN. Metabolic flux modeling predicted enhanced microbial production of butyrate in melanoma patients with complete therapeutic responses to immune checkpoint blockade (ICB), and butyrate induced transcriptional features of ICB responsiveness in CD8+ T cells. Our findings suggest a critical role for metabolite production shared across several microbiota species in the preservation of stem-like tumor-specific CD8+ T cells.",
+      "ids": {
+        "pubmed": "41187761",
+        "doi": "10.1016/j.immuni.2025.10.004",
+        "pii": "S1074-7613(25)00434-0"
+      }
+    },
+    {
+      "pmid": "34006565",
+      "title": "Metformin Affects Gut Microbiome Composition and Function and Circulating Short-Chain Fatty Acids: A Randomized Trial.",
+      "abstract": "To determine the longer-term effects of metformin treatment and behavioral weight loss on gut microbiota and short-chain fatty acids (SCFAs). We conducted a 3-parallel-arm, randomized trial. We enrolled overweight/obese adults who had been treated for solid tumors but had no ongoing cancer treatment and randomized them (n = 121) to either 1) metformin (up to 2,000 mg), 2) coach-directed behavioral weight loss, or 3) self-directed care (control) for 12 months. We collected stool and serum at baseline (n = 114), 6 months (n = 109), and 12 months (n = 105). From stool, we extracted microbial DNA and conducted amplicon and metagenomic sequencing. We measured SCFAs and other biochemical parameters from fasting serum. Of the 121 participants, 79% were female and 46% were Black, and the mean age was 60 years. Only metformin treatment significantly altered microbiota composition. Compared with control, metformin treatment increased amplicon sequence variants for Escherichia (confirmed as Escherichia coli by metagenomic sequencing) and Ruminococcus torques and decreased Intestinibacter bartlettii at both 6 and 12 months and decreased the genus Roseburia, including R. faecis and R. intestinalis, at 12 months. Effects were similar in comparison of the metformin group with the behavioral weight loss group. Metformin versus control also increased butyrate, acetate, and valerate at 6 months (but not at 12 months). Behavioral weight loss versus control did not significantly alter microbiota composition but did increase acetate at 6 months (but not at 12 months). Increases in acetate were associated with decreases in fasting insulin. Additional whole-genome metagenomic sequencing of a subset of the metformin group showed that metformin altered 62 metagenomic functional pathways, including an acetate-producing pathway and three pathways in glucose metabolism. Metformin, but not behavioral weight loss, impacted gut microbiota composition at 6 months and 12 months. Both metformin and behavioral weight loss altered circulating SCFAs at 6 months, including increasing acetate, which correlated with lower fasting insulin. Future research is needed to elucidate whether the gut microboime mediates or modifies metformin's health effects.",
+      "ids": {
+        "pubmed": "34006565",
+        "pmc": "PMC8323185",
+        "doi": "10.2337/dc20-2257",
+        "pii": "dc20-2257"
+      }
+    },
+    {
+      "pmid": "40576244",
+      "title": "Gut microbial metabolite butyrate suppresses hepatocellular carcinoma growth via CXCL11-dependent enhancement of natural killer cell infiltration.",
+      "abstract": "Gut microbiota-derived butyrate plays a vital role in attenuating hepatocellular carcinoma (HCC) in murine models. However, the precise molecular mechanisms by which butyrate exerts its effects are largely undefined. Plasma short-chain fatty acids (SCFAs) were quantitatively measured by using gas chromatography-mass spectrometry (GC-MS) to access their association with HCC prognosis. Tumor-infiltrating immune cells were characterized by flow cytometry. The interactions between butyrate and natural killer (NK) cells were studied using in vitro assays, including migration, cytotoxic degranulation, and co-culture experiments. In vivo validation was conducted through neutralization experiments. The molecular pathways regulated by butyrate were further investigated by employing RNA sequencing (RNA-seq), chromatin immunoprecipitation sequencing (ChIP-seq), and Assay for Transposase-Accessible Chromatin using sequencing (ATAC-seq). A positive correlation was observed between elevated plasma butyrate levels and improved prognosis in HCC patients. Notably, butyrate inhibited tumor progression by enhancing NK cell infiltration into tumor tissues. Mechanistically, butyrate stimulated cytokine secretion, notably significantly enhancing the production of the chemokine CXCL11, thereby facilitating NK cell infiltration. Gene Set Enrichment Analysis (GSEA) of hepatic tumor cell lines revealed that the chemokine signaling and NK cell-mediated cytotoxicity pathways were upregulated following butyrate stimulation. Furthermore, transcriptomic and epigenomic analyses showed that exposure to butyrate induced de novo chromatin accessibility and enhancer remodeling, regulated by STAT family transcription factors. Our study demonstrated that butyrate was able to enhance the expression of CXCL11. This is likely attributed to chromatin remodeling, and then promoting NK cell infiltration and exerting effective anti-tumor effects on HCC.",
+      "ids": {
+        "pubmed": "40576244",
+        "pmc": "PMC12218501",
+        "doi": "10.1080/19490976.2025.2519706"
+      }
+    },
+    {
+      "pmid": "38126785",
+      "title": "Lactate cross-feeding between Bifidobacterium species and Megasphaera indica contributes to butyrate formation in the human colonic environment.",
+      "abstract": "Butyrate, a physiologically active molecule, can be synthesized through metabolic interactions among colonic microorganisms. Previously, in a fermenting trial of human fecal microbiota, we observed that the butyrogenic effect positively correlated with the increasing Bifidobacterium population and an unidentified Megasphaera species. Therefore, we hypothesized that a cross-feeding phenomenon exists between Bifidobacterium and Megasphaera, where Megasphaera is the butyrate producer, and its growth relies on the metabolites generated by Bifidobacterium. To validate this hypothesis, three bacterial species (B. longum, B. pseudocatenulatum, and M. indica) were isolated from fecal cultures fermenting hydrolyzed xylan; pairwise cocultures were conducted between the Bifidobacterium and M. indica isolates; the microbial interactions were determined based on bacterial genome information, cell growth, substrate consumption, metabolite quantification, and metatranscriptomics. The results indicated that two Bifidobacterium isolates contained distinct gene clusters for xylan utilization and expressed varying substrate preferences. In contrast, M. indica alone scarcely grew on the xylose-based substrates. The growth of M. indica was significantly elevated by coculturing it with bifidobacteria, while the two Bifidobacterium species responded differently in the kinetics of cell growth and substrate consumption. Coculturing led to the depletion of lactate and increased the formation of butyrate. An RNA-seq analysis further revealed the upregulation of M. indica genes involved in the lactate utilization and butyrate formation pathways. We concluded that lactate generated by Bifidobacterium through catabolizing xylose fueled the growth of M. indica and triggered the synthesis of butyrate. Our findings demonstrated a novel cross-feeding mechanism to generate butyrate in the human colon.IMPORTANCEButyrate is an important short-chain fatty acid that is produced in the human colon through microbial fermentation. Although many butyrate-producing bacteria exhibit a limited capacity to degrade nondigestible food materials, butyrate can be formed through cross-feeding microbial metabolites, such as acetate or lactate. Previously, the literature has explicated the butyrate-forming links between Bifidobacterium and Faecalibacterium prausnitzii and between Bifidobacterium and Eubacterium rectale. In this study, we provided an alternative butyrate synthetic pathway through the interaction between Bifidobacterium and Megasphaera indica. M. indica is a species named in 2014 and is indigenous to the human intestinal tract. Scientific studies explaining the function of M. indica in the human colon are still limited. Our results show that M. indica proliferated based on the lactate generated by bifidobacteria and produced butyrate as its end metabolic product. The pathways identified here may contribute to understanding butyrate formation in the gut microbiota.",
+      "ids": {
+        "pubmed": "38126785",
+        "pmc": "PMC10807433",
+        "doi": "10.1128/aem.01019-23"
+      }
+    },
+    {
+      "pmid": "28721502",
+      "title": "Mucin Cross-Feeding of Infant Bifidobacteria and Eubacterium hallii.",
+      "abstract": "Mucus production is initiated before birth and provides mucin glycans to the infant gut microbiota. Bifidobacteria are the major bacterial group in the feces of vaginally delivered and breast milk-fed infants. Among the bifidobacteria, only Bifidobacterium bifidum is able to degrade mucin and to release monosaccharides which can be used by other gut microbes colonizing the infant gut. Eubacterium hallii is an early occurring commensal that produces butyrate and propionate from fermentation metabolites but that cannot degrade complex oligo- and polysaccharides. We aimed to demonstrate that mucin cross-feeding initiated by B. bifidum enables growth and metabolite formation of E. hallii leading to short-chain fatty acid (SCFA) formation. Growth and metabolite formation of co-cultures of B. bifidum, of Bifidobacterium breve or Bifidobacterium infantis, which use mucin-derived hexoses and fucose, and of E. hallii were determined. Growth of E. hallii in the presence of lactose and mucin monosaccharides was tested. In co-culture fermentations, the presence of B. bifidum enabled growth of the other strains. B. bifidum/B. infantis co-cultures yielded acetate, formate, and lactate while co-cultures of B. bifidum and E. hallii formed acetate, formate, and butyrate. In three-strain co-cultures, B. bifidum, E. hallii, and B. breve or B. infantis produced up to 16&#xa0;mM acetate, 5&#xa0;mM formate, and 4&#xa0;mM butyrate. The formation of propionate (approximately 1&#xa0;mM) indicated cross-feeding on fucose. Lactose, galactose, and GlcNAc were identified as substrates of E. hallii. This study shows that trophic interactions of bifidobacteria and E. hallii lead to the formation of acetate, butyrate, propionate, and formate, potentially contributing to intestinal SCFA formation with potential benefits for the host and for microbial colonization of the infant gut. The ratios of SCFA formed differed depending on the microbial species involved in mucin cross-feeding.",
+      "ids": {
+        "pubmed": "28721502",
+        "doi": "10.1007/s00248-017-1037-4",
+        "pii": "10.1007/s00248-017-1037-4"
+      }
+    },
+    {
+      "pmid": "33191780",
+      "title": "Cross-feeding between Bifidobacterium infantis and Anaerostipes caccae on lactose and human milk oligosaccharides.",
+      "abstract": "The establishment of the gut microbiota immediately after birth is a dynamic process that may impact lifelong health. At this important developmental stage in early life, human milk oligosaccharides (HMOs) serve as specific substrates to shape the gut microbiota of the nursling. The well-orchestrated transition is important as an aberrant microbial composition and bacterial-derived metabolites are associated with colicky symptoms and atopic diseases in infants. Here, we study the trophic interactions between an HMO-degrader, Bifidobacterium infantis and the butyrogenic Anaerostipes caccae using carbohydrate substrates that are relevant in the early life period including lactose and total human milk carbohydrates. Mono- and co-cultures of these bacterial species were grown at pH 6.5 in anaerobic bioreactors supplemented with lactose or total human milk carbohydrates. A. caccae was not able to grow on these substrates except when grown in co-culture with B. infantis, leading to growth and concomitant butyrate production. Two levels of cross-feeding were observed, in which A. caccae utilised the liberated monosaccharides as well as lactate and acetate produced by B. infantis. This microbial cross-feeding points towards the key ecological role of bifidobacteria in providing substrates for other important species that will colonise the infant gut. The progressive shift of the gut microbiota composition that contributes to the gradual production of butyrate could be important for host-microbial crosstalk and gut maturation.",
+      "ids": {
+        "pubmed": "33191780",
+        "doi": "10.3920/BM2020.0005"
+      }
+    },
+    {
+      "pmid": "26420851",
+      "title": "Enhanced butyrate formation by cross-feeding between Faecalibacterium prausnitzii and Bifidobacterium adolescentis.",
+      "abstract": "Cross-feeding is an important metabolic interaction mechanism of bacterial groups inhabiting the human colon and includes features such as the utilization of acetate by butyrate-producing bacteria as may occur between Bifidobacterium and Faecalibacterium genera. In this study, we assessed the utilization of different carbon sources (glucose, starch, inulin and fructooligosaccharides) by strains of both genera and selected the best suited combinations for evidencing this cross-feeding phenomenon. Co-cultures of Bifidobacterium adolescentis L2-32 with Faecalibacterium prausnitzii S3/L3 with fructooligosaccharides as carbon source, as well as with F. prausnitzii A2-165 in starch, were carried out and the production of short-chain fatty acids was determined. In both co-cultures, acetate levels decreased between 8 and 24 h of incubation and were lower than in the corresponding B. adolescentis monocultures. In contrast, butyrate concentrations were higher in co-cultures as compared to the respective F. prausnitzii monocultures, indicating enhanced formation of butyrate by F. prausnitzii in the presence of the bifidobacteria. Variations in the levels of acetate and butyrate were more pronounced in the co-culture with fructooligosaccharides than with starch. Our results provide a clear demonstration of cross-feeding between B. adolescentis and F. prausnitzii.",
+      "ids": {
+        "pubmed": "26420851",
+        "doi": "10.1093/femsle/fnv176",
+        "pii": "fnv176"
+      }
+    },
+    {
+      "pmid": "36831324",
+      "title": "Mechanisms of Blood-Brain Barrier Protection by Microbiota-Derived Short-Chain Fatty Acids.",
+      "abstract": "Impairment of the blood-brain barrier (BBB) integrity is implicated in the numerous neurological disorders associated with neuroinflammation, neurodegeneration and aging. It is now evident that short-chain fatty acids (SCFAs), mainly acetate, butyrate and propionate, produced by anaerobic bacterial fermentation of the dietary fiber in the intestine, have a key role in the communication between the gastrointestinal tract and nervous system and are critically important for the preservation of the BBB integrity under different pathological conditions. The effect of SCFAs on the improvement of the compromised BBB is mainly based on the decrease in paracellular permeability via restoration of junctional complex proteins affecting their transcription, intercellular localization or proteolytic degradation. This review is focused on the revealed and putative underlying mechanisms of the direct and indirect effects of SCFAs on the improvement of the barrier function of brain endothelial cells. We consider G-protein-coupled receptor-mediated effects of SCFAs, SCFAs-stimulated acetylation of histone and non-histone proteins via inhibition of histone deacetylases, and crosstalk of these signaling pathways with transcriptional factors NF-&#x3ba;B and Nrf2 as mainstream mechanisms of SCFA's effect on the preservation of the BBB integrity.",
+      "ids": {
+        "pubmed": "36831324",
+        "pmc": "PMC9954192",
+        "doi": "10.3390/cells12040657",
+        "pii": "cells12040657"
+      }
+    },
+    {
+      "pmid": "36758522",
+      "title": "Deficient butyrate-producing capacity in the gut microbiome is associated with bacterial network disturbances and fatigue symptoms in ME/CFS.",
+      "abstract": "Myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) is characterized by unexplained debilitating fatigue, cognitive dysfunction, gastrointestinal disturbances, and orthostatic intolerance. Here, we report a multi-omic analysis of a geographically diverse cohort of 106 cases and 91 healthy controls that revealed differences in gut microbiome diversity, abundances, functional pathways, and interactions. Faecalibacterium prausnitzii and Eubacterium rectale, which are both recognized as abundant, health-promoting butyrate producers in the human gut, were reduced in ME/CFS. Functional metagenomics, qPCR, and metabolomics of fecal short-chain fatty acids confirmed a deficient microbial capacity for butyrate synthesis. Microbiome-based machine learning classifier models were robust to geographic variation and generalizable in a validation cohort. The abundance of Faecalibacterium prausnitzii was inversely associated with fatigue severity. These findings demonstrate the functional nature of gut dysbiosis and the underlying microbial network disturbance in ME/CFS, providing possible targets for disease classification and therapeutic trials.",
+      "ids": {
+        "pubmed": "36758522",
+        "mid": "NIHMS1884352",
+        "pmc": "PMC10183837",
+        "doi": "10.1016/j.chom.2023.01.004",
+        "pii": "S1931-3128(23)00029-X"
+      }
+    },
+    {
+      "pmid": "24757212",
+      "title": "Revealing the bacterial butyrate synthesis pathways by analyzing (meta)genomic data.",
+      "abstract": "Butyrate-producing bacteria have recently gained attention, since they are important for a healthy colon and when altered contribute to emerging diseases, such as ulcerative colitis and type II diabetes. This guild is polyphyletic and cannot be accurately detected by 16S rRNA gene sequencing. Consequently, approaches targeting the terminal genes of the main butyrate-producing pathway have been developed. However, since additional pathways exist and alternative, newly recognized enzymes catalyzing the terminal reaction have been described, previous investigations are often incomplete. We undertook a broad analysis of butyrate-producing pathways and individual genes by screening 3,184 sequenced bacterial genomes from the Integrated Microbial Genome database. Genomes of 225 bacteria with a potential to produce butyrate were identified, including many previously unknown candidates. The majority of candidates belong to distinct families within the Firmicutes, but members of nine other phyla, especially from Actinobacteria, Bacteroidetes, Fusobacteria, Proteobacteria, Spirochaetes, and Thermotogae, were also identified as potential butyrate producers. The established gene catalogue (3,055 entries) was used to screen for butyrate synthesis pathways in 15 metagenomes derived from stool samples of healthy individuals provided by the HMP (Human Microbiome Project) consortium. A high percentage of total genomes exhibited a butyrate-producing pathway (mean, 19.1%; range, 3.2% to 39.4%), where the acetyl-coenzyme A (CoA) pathway was the most prevalent (mean, 79.7% of all pathways), followed by the lysine pathway (mean, 11.2%). Diversity analysis for the acetyl-CoA pathway showed that the same few firmicute groups associated with several Lachnospiraceae and Ruminococcaceae were dominating in most individuals, whereas the other pathways were associated primarily with Bacteroidetes. IMPORTANCE Microbiome research has revealed new, important roles of our gut microbiota for maintaining health, but an understanding of effects of specific microbial functions on the host is in its infancy, partly because in-depth functional microbial analyses are rare and publicly available databases are often incomplete/misannotated. In this study, we focused on production of butyrate, the main energy source for colonocytes, which plays a critical role in health and disease. We have provided a complete database of genes from major known butyrate-producing pathways, using in-depth genomic analysis of publicly available genomes, filling an important gap to accurately assess the butyrate-producing potential of complex microbial communities from \"-omics\"-derived data. Furthermore, a reference data set containing the abundance and diversity of butyrate synthesis pathways from the healthy gut microbiota was established through a metagenomics-based assessment. This study will help in understanding the role of butyrate producers in health and disease and may assist the development of treatments for functional dysbiosis.",
+      "ids": {
+        "pubmed": "24757212",
+        "pmc": "PMC3994512",
+        "doi": "10.1128/mBio.00889-14",
+        "pii": "mBio.00889-14"
+      }
+    },
+    {
+      "pmid": "12324374",
+      "title": "Acetate utilization and butyryl coenzyme A (CoA):acetate-CoA transferase in butyrate-producing bacteria from the human large intestine.",
+      "abstract": "Seven strains of Roseburia sp., Faecalibacterium prausnitzii, and Coprococcus sp. from the human gut that produce high levels of butyric acid in vitro were studied with respect to key butyrate pathway enzymes and fermentation patterns. Strains of Roseburia sp. and F. prausnitzii possessed butyryl coenzyme A (CoA):acetate-CoA transferase and acetate kinase activities, but butyrate kinase activity was not detectable either in growing or in stationary-phase cultures. Although unable to use acetate as a sole source of energy, these strains showed net utilization of acetate during growth on glucose. In contrast, Coprococcus sp. strain L2-50 is a net producer of acetate and possessed detectable butyrate kinase, acetate kinase, and butyryl-CoA:acetate-CoA transferase activities. These results demonstrate that different functionally distinct groups of butyrate-producing bacteria are present in the human large intestine.",
+      "ids": {
+        "pubmed": "12324374",
+        "pmc": "PMC126392",
+        "doi": "10.1128/AEM.68.10.5186-5190.2002"
+      }
+    },
+    {
+      "pmid": "15028695",
+      "title": "Restricted distribution of the butyrate kinase pathway among butyrate-producing bacteria from the human colon.",
+      "abstract": "The final steps in butyrate synthesis by anaerobic bacteria can occur via butyrate kinase and phosphotransbutyrylase or via butyryl-coenzyme A (CoA):acetate CoA-transferase. Degenerate PCR and enzymatic assays were used to assess the presence of butyrate kinase among 38 anaerobic butyrate-producing bacterial isolates from human feces that represent three different clostridial clusters (IV, XIVa, and XVI). Only four strains were found to possess detectable butyrate kinase activity. These were also the only strains to give PCR products (verifiable by sequencing) with degenerate primer pairs designed within the butyrate kinase gene or between the linked butyrate kinase/phosphotransbutyrylase genes. Further analysis of the butyrate kinase/phosphotransbutyrylase genes of one isolate, L2-50, revealed similar organization to that described previously from different groups of clostridia, along with differences in flanking sequences and phylogenetic relationships. Butyryl-CoA:acetate CoA-transferase activity was detected in all 38 strains examined, suggesting that it, rather than butyrate kinase, provides the dominant route for butyrate formation in the human colonic ecosystem that contains a constantly high concentration of acetate.",
+      "ids": {
+        "pubmed": "15028695",
+        "pmc": "PMC374397",
+        "doi": "10.1128/JB.186.7.2099-2106.2004"
+      }
+    },
+    {
+      "pmid": "33526676",
+      "title": "Lactobacillus bile salt hydrolase substrate specificity governs bacterial fitness and host colonization.",
+      "abstract": "Primary bile acids (BAs) are a collection of host-synthesized metabolites that shape physiology and metabolism. BAs transit the gastrointestinal tract and are subjected to a variety of chemical transformations encoded by indigenous bacteria. The resulting microbiota-derived BA pool is a mediator of host-microbiota interactions. Bacterial bile salt hydrolases (BSHs) cleave the conjugated glycine or taurine from BAs, an essential upstream step for the production of deconjugated and secondary BAs. Probiotic lactobacilli harbor a considerable number and diversity of BSHs; however, their contribution to Lactobacillus fitness and colonization remains poorly understood. Here, we define and compare the functions of multiple BSHs encoded by Lactobacillus acidophilus and Lactobacillus gasseri Our genetic and biochemical characterization of lactobacilli BSHs lend to a model of Lactobacillus adaptation to the gut. These findings deviate from previous notions that BSHs generally promote colonization and detoxify bile. Rather, we show that BSH enzymatic preferences and the intrinsic chemical features of various BAs determine the toxicity of these molecules during Lactobacillus growth. BSHs were able to alter the Lactobacillus transcriptome in a BA-dependent manner. Finally, BSHs were able to dictate differences in bacterial competition in vitro and in vivo, defining their impact on BSH-encoding bacteria within the greater gastrointestinal tract ecosystem. This work emphasizes the importance of considering the enzymatic preferences of BSHs alongside the conjugated/deconjugated BA-bacterial interaction. These results deepen our understanding of the BA-microbiome axis and provide a framework to engineer lactobacilli with improved bile resistance and use probiotics as BA-altering therapeutics.",
+      "ids": {
+        "pubmed": "33526676",
+        "pmc": "PMC8017965",
+        "doi": "10.1073/pnas.2017709118",
+        "pii": "2017709118"
+      }
+    },
+    {
+      "pmid": "36450806",
+      "title": "Clostridioides difficile bile salt hydrolase activity has substrate specificity and affects biofilm formation.",
+      "abstract": "The Clostridioides difficile pathogen is responsible for nosocomial infections. Germination is an essential step for the establishment of C. difficile infection (CDI) because toxins that are secreted by vegetative cells are responsible for the symptoms of CDI. Germination can be stimulated by the combinatorial actions of certain amino acids and either conjugated or deconjugated cholic acid-derived bile salts. During synthesis in the liver, cholic acid- and chenodeoxycholic acid-class bile salts are conjugated with either taurine or glycine at the C24 carboxyl. During GI transit, these conjugated bile salts are deconjugated by microbes that express bile salt hydrolases (BSHs). Here, we surprisingly find that several C. difficile strains have BSH activity. We observed this activity in both C. difficile vegetative cells and in spores and that the observed BSH activity was specific to taurine-derived bile salts. Additionally, we find that this BSH activity can produce cholate for metabolic conversion to deoxycholate by C. scindens. The C. scindens-produced deoxycholate signals to C. difficile to initiate biofilm formation. Our results show that C. difficile BSH activity has the potential to influence the interactions between microbes, and this could extend to the GI setting.",
+      "ids": {
+        "pubmed": "36450806",
+        "pmc": "PMC9712596",
+        "doi": "10.1038/s41522-022-00358-0",
+        "pii": "10.1038/s41522-022-00358-0"
+      }
+    },
+    {
+      "pmid": "36963397",
+      "title": "Characterization of the mechanism of bile salt hydrolase substrate specificity by experimental and computational analyses.",
+      "abstract": "Bile salt hydrolases (BSHs) are currently being investigated as target enzymes for metabolic regulators in humans and as growth promoters in farm animals. Understanding structural features underlying substrate specificity is necessary for inhibitor design. Here, we used a multidisciplinary workflow including mass spectrometry, mutagenesis, molecular dynamic simulations, machine learning, and crystallography to demonstrate substrate specificity in Lactobacillus salivarius BSH, the most abundant enzyme in human and farm animal intestines. We show the preference of substrates with a taurine head and a dehydroxylated sterol ring for hydrolysis. A regression model that correlates the relative rates of hydrolysis of various substrates in various enzyme mutants with the residue-substrate interaction energies guided the identification of structural determinants of substrate binding and specificity. In addition, we found T208 from another BSH protomer regulating the hydrolysis. The designed workflow can be used for fast and comprehensive characterization of enzymes with a broad range of substrates.",
+      "ids": {
+        "pubmed": "36963397",
+        "doi": "10.1016/j.str.2023.02.014",
+        "pii": "S0969-2126(23)00076-X"
+      }
+    },
+    {
+      "pmid": "38016669",
+      "title": "Machine-Learning-Guided Engineering of an NADH-Dependent 7&#x3b2;-Hydroxysteroid Dehydrogenase for Economic Synthesis of Ursodeoxycholic Acid.",
+      "abstract": "Enzymatic synthesis of ursodeoxycholic acid (UDCA) catalyzed by an NADH-dependent 7&#x3b2;-hydroxysteroid dehydrogenase (7&#x3b2;-HSDH) is more economic compared with an NADPH-dependent 7&#x3b2;-HSDH when considering the much higher cost of NADP+/NADPH than that of NAD+/NADH. However, the poor catalytic performance of NADH-dependent 7&#x3b2;-HSDH significantly limits its practical applications. Herein, machine-learning-guided protein engineering was performed on an NADH-dependent Rt7&#x3b2;-HSDHM0 from Ruminococcus torques. We combined random forest, Gaussian Na&#xef;ve Bayes classifier, and Gaussian process regression with limited experimental data, resulting in the best variant Rt7&#x3b2;-HSDHM3 (R40I/R41K/F94Y/S196A/Y253F) with improvements in specific activity and half-life (40 &#xb0;C) by 4.1-fold and 8.3-fold, respectively. The preparative biotransformation using a \"two stage in one pot\" sequential process coupled with Rt7&#x3b2;-HSDHM3 exhibited a space-time yield (STY) of 192 g L-1 d-1, which is so far the highest productivity for the biosynthesis of UDCA from chenodeoxycholic acid (CDCA) with NAD+ as a cofactor. More importantly, the cost of raw materials for the enzymatic production of UDCA employing Rt7&#x3b2;-HSDHM3 decreased by 22% in contrast to that of Rt7&#x3b2;-HSDHM0, indicating the tremendous potential of the variant Rt7&#x3b2;-HSDHM3 for more efficient and economic production of UDCA.",
+      "ids": {
+        "pubmed": "38016669",
+        "doi": "10.1021/acs.jafc.3c06339"
+      }
+    },
+    {
+      "pmid": "23729502",
+      "title": "Contribution of the 7&#x3b2;-hydroxysteroid dehydrogenase from Ruminococcus gnavus N53 to ursodeoxycholic acid formation in the human colon.",
+      "abstract": "Bile acid composition in the colon is determined by bile acid flow in the intestines, the population of bile acid-converting bacteria, and the properties of the responsible bacterial enzymes. Ursodeoxycholic acid (UDCA) is regarded as a chemopreventive beneficial bile acid due to its low hydrophobicity. However, it is a minor constituent of human bile acids. Here, we characterized an UDCA-producing bacterium, N53, isolated from human feces. 16S rDNA sequence analysis identified this isolate as Ruminococcus gnavus, a novel UDCA-producer. The forward reaction that produces UDCA from 7-oxo-lithocholic acid was observed to have a growth-dependent conversion rate of 90-100% after culture in GAM broth containing 1 mM 7-oxo-lithocholic acid, while the reverse reaction was undetectable. The gene encoding 7&#x3b2;-hydroxysteroid dehydrogenase (7&#x3b2;-HSDH), which facilitates the UDCA-producing reaction, was cloned and overexpressed in Escherichia coli. Characterization of the purified 7&#x3b2;-HSDH revealed that the kcat/Km value was about 55-fold higher for the forward reaction than for the reverse reaction, indicating that the enzyme favors the UDCA-producing reaction. As R. gnavus is a common, core bacterium of the human gut microbiota, these results suggest that this bacterium plays a pivotal role in UDCA formation in the colon.",
+      "ids": {
+        "pubmed": "23729502",
+        "pmc": "PMC3793610",
+        "doi": "10.1194/jlr.M039834",
+        "pii": "S0022-2275(20)35057-4"
+      }
+    },
+    {
+      "pmid": "41380873",
+      "title": "Efficient production of ursodeoxycholic acid via a deep eutectic solvent-enabled 7&#x3b1;- and 7&#x3b2;-hydroxysteroid dehydrogenase cascade system with enhanced solubility of 7-keto-lithocholic acid.",
+      "abstract": "7&#x3b1;-Hydroxysteroid dehydrogenase (7&#x3b1;-HSDH) and 7&#x3b2;-hydroxysteroid dehydrogenase (7&#x3b2;-HSDH) are biological macromolecules capable of catalyzing the biosynthesis of ursodeoxycholic acid (UDCA) from chenodeoxycholic acid (CDCA) through a stereoselective oxidation-reduction cascade. This study introduces a deep eutectic solvent (DES)-assisted, high-level UDCA production system based on a one-pot enzymatic cascade. The system employs 7&#x3b1;-HSDH from Escherichia coli and 7&#x3b2;-HSDH from Ruminococcus gnavus as the core biocatalysts, supplemented with lactate dehydrogenase (LDH) from Lactobacillus delbrueckii and glucose dehydrogenase (GDH) from Pseudomonas sp. RIT288 for NADH and NADPH regeneration, respectively. However, UDCA biosynthesis via this enzymatic cascade in conventional aqueous buffer is limited by the poor solubility of the reaction intermediate, 7-keto-lithocholic acid (7-keto-LCA), and by pH fluctuations that reduce enzymatic efficiency. To overcome these limitations and improve the biocatalytic performance of the HSDHs, a DES composed of betaine and propylene glycol (B1P3DES) was integrated into the enzymatic cascade system. With the addition of 20&#xa0;% DES, the solubility of 7-keto-LCA improved significantly, and the buffer capacity was enhanced, mitigating pH fluctuations and leading to improved UDCA production. Under optimized conditions with pH control, a 94&#xa0;% bioconversion rate was achieved, compared to 60&#xa0;% in aqueous buffer. Additionally, high-level UDCA production was demonstrated, with a 92&#xa0;% conversion rate and a final titer of 46&#xa0;g/L from 50&#xa0;g/L CDCA. These findings highlight the potential of DES to enhance enzymatic cascade bioprocesses involving insoluble substrates or intermediates, offering a robust and scalable platform for the efficient biosynthesis of UDCA.",
+      "ids": {
+        "pubmed": "41380873",
+        "doi": "10.1016/j.ijbiomac.2025.149510",
+        "pii": "S0141-8130(25)10067-6"
+      }
+    },
+    {
+      "pmid": "33001550",
+      "title": "Unravelling lactate-acetate and sugar conversion into butyrate by intestinal Anaerobutyricum and Anaerostipes species by comparative proteogenomics.",
+      "abstract": "The d- and l-forms of lactate are important fermentation metabolites produced by intestinal bacteria but are found to negatively affect mucosal barrier function and human health. Both enantiomers of lactate can be converted with acetate into the presumed beneficial butyrate by a phylogenetically related group of anaerobes, including Anaerobutyricum and Anaerostipes spp. This is a low energy yielding process with a partially unknown pathway in Anaerobutyricum and Anaerostipes spp. and hence, we sought to address this via a comparative genomics, proteomics and physiology approach. We compared growth of Anaerobutyricum soehngenii on lactate with that on sucrose and sorbitol. Comparative proteomics revealed complete pathway of butyrate formation from sucrose, sorbitol and lactate. Notably, a gene cluster, lctABCDEF was abundantly expressed when grown on lactate. This gene cluster encodes a lactate dehydrogenase (lctD), electron transport proteins A and B (lctCB), nickel-dependent racemase (lctE), lactate permease (lctF) and short-chain acyl-CoA dehydrogenase (lctG). Investigation of available genomes of intestinal bacteria revealed this new gene cluster to be highly conserved in only Anaerobutyricum and Anaerostipes spp. Present study demonstrates that A. soehngenii and several related Anaerobutyricum and Anaerostipes spp. are highly adapted for a lifestyle involving lactate plus acetate utilization in the human intestinal tract.",
+      "ids": {
+        "pubmed": "33001550",
+        "pmc": "PMC7702098",
+        "doi": "10.1111/1462-2920.15269"
+      }
+    },
+    {
+      "pmid": "35077342",
+      "title": "Distribution, organization and expression of genes concerned with anaerobic lactate utilization in human intestinal bacteria.",
+      "abstract": "Lactate accumulation in the human gut is linked to a range of deleterious health impacts. However, lactate is consumed and converted to the beneficial short-chain fatty acids butyrate and propionate by indigenous lactate-utilizing bacteria. To better understand the underlying genetic basis for lactate utilization, transcriptomic analyses were performed for two prominent lactate-utilizing species from the human gut,  Anaerobutyricum soehngenii  and  Coprococcus catus , during growth on lactate, hexose sugar or hexose plus lactate. In  A. soehngenii  L2-7 six genes of the lactate utilization (lct) cluster, including NAD-independent d-lactate dehydrogenase (d-iLDH), were co-ordinately upregulated during growth on equimolar d- and l-lactate (dl-lactate). Upregulated genes included an acyl-CoA dehydrogenase related to butyryl-CoA dehydrogenase, which may play a role in transferring reducing equivalents between reduction of crotonyl-CoA and oxidation of lactate. Genes upregulated in  C. catus  GD/7 included a six-gene cluster (lap) encoding propionyl CoA-transferase, a putative lactoyl-CoA epimerase, lactoyl-CoA dehydratase and lactate permease, and two unlinked acyl-CoA dehydrogenase genes that are candidates for acryloyl-CoA reductase. A d-iLDH homologue in  C. catus  is encoded by a separate, partial lct, gene cluster, but not upregulated on lactate. While  C. catus  converts three mols of dl-lactate via the acrylate pathway to two mols propionate and one mol acetate, some of the acetate can be re-used with additional lactate to produce butyrate. A key regulatory difference is that while glucose partially repressed lct cluster expression in  A. soehngenii , there was no repression of lactate-utilization genes by fructose in the non-glucose utilizer  C. catus . This suggests that these species could occupy different ecological niches for lactate utilization in the gut, which may be important factors to consider when developing lactate-utilizing bacteria as novel candidate probiotics.",
+      "ids": {
+        "pubmed": "35077342",
+        "pmc": "PMC8914356",
+        "doi": "10.1099/mgen.0.000739"
+      }
+    },
+    {
+      "pmid": "41121394",
+      "title": "Megasphaera contributes to lactate-driven valerate production in the human gut.",
+      "abstract": "The human gut microbiota produces short-chain carboxylic acids (SCCA) through fermentation of undigested carbohydrates, and through chain elongation, a process that can be modulated through diet. Valerate is frequently recovered from human fecal samples, but little is known about dietary components, microbial contributors, and cross-feeding interactions that drive human intestinal valerate formation. We combined co-culture studies and in vitro human fecal microbiota batch fermentations (n&#x2009;=&#x2009;20) with the analysis of a free-living cohort of obese and overweight women (n&#x2009;=&#x2009;49) that monitored and modified (fermented) dairy consumption, to study the role of dairy-derived lactose and lactate in intestinal microbial formation of valerate. While the valerate producer Megasphaera elsdenii was not able to use lactose in single culture, valerate was formed (6.2&#x2009;&#xb1;&#x2009;1.3&#xa0;mM) in co-culture with the lactose-utilizing and lactate-producing food microbe Streptococcus thermophilus. In vitro, valerate was produced by fecal microbiota of most donors (15/20) in control medium. Lactose addition significantly (p&#x2009;&lt;&#x2009;0.05) increased valerate formation of fecal microbiota that harbored Megasphaera at levels&#x2009;&#x2265;&#x2009;5 log cells/mL (n&#x2009;=&#x2009;4), while valerate formation was lower when Megasphaera was less abundant&#xa0;or not detected (n&#x2009;=&#x2009;15). The addition of M. elsdenii to batch fermentations increased valerate production in 80% of samples and correlation analysis showed a positive correlation (p&#x2009;&lt;&#x2009;0.001) between relative abundance of Megasphaera and valerate levels. In vivo, 30% of study participants harbored Megasphaera based on 16S rRNA gene amplicon sequencing and species-specific qPCR. Diet supplementation with drained yogurt (skyr) led to higher fecal microbial diversity (p&#x2009;&lt;&#x2009;0.05) and relative abundance of Streptococcaceae. Participants that harbored Megasphaera and consumed skyr daily had significantly (p&#x2009;&lt;&#x2009;0.05) higher fecal valerate levels at week 6 compared to controls. In addition, fecal levels of lactate were higher in the skyr compared to the control group at 12&#xa0;weeks. Linear discriminant analysis suggested co-occurrence of Megasphaera with the lactate-producer Lactobacillus and competition with other lactate utilizers such as the Anaerobutyricum hallii group. This study brings forward new mechanistic understanding on the intestinal microbial formation of the SCCA valerate. Our findings identified Megasphaera as an infrequently occurring and low abundant keystone taxon contributing to lactose/lactate-driven valerate production in overweight/obese women. Our results highlight that the presence of Megasphaera affects the fermentative response to daily consumption of fermented dairy. Video Abstract.",
+      "ids": {
+        "pubmed": "41121394",
+        "pmc": "PMC12538753",
+        "doi": "10.1186/s40168-025-02207-6",
+        "pii": "10.1186/s40168-025-02207-6"
+      }
+    },
+    {
+      "pmid": "35917214",
+      "title": "The abundance of Ruminococcus bromii is associated with faecal butyrate levels and atopic dermatitis in infancy.",
+      "abstract": "Impaired microbial development and decreased levels of short chain fatty acids, particularly butyrate, is suggested to have a role in the development of atopic dermatitis (AD). Faecal microbiota composition, abundance of selected bacterial groups and fermentation metabolites were compared at 90, 180 and 360 days of life between 27 children who developed AD by age one (AD group), and 39 controls (non-AD group) among the CARE (Childhood AlleRgy, nutrition and Environment) study cohort. Diversity within the Firmicutes and Bacteroidetes phylum in the faecal microbiota was lower in the AD group compared to the non-AD group. Longitudinal analysis showed multiple amplicon sequence variants (ASV) within the same bacterial family to be differentially abundant. Namely, Ruminococcus bromii, a keystone primary starch degrader, and Akkermansia muciniphila, a mucin-utilizer, had lower abundance among the AD group. Children with AD were less likely to have high levels of faecal butyrate at 360 days compared to those without AD (11.5% vs 34.2%). At 360 days, children with high abundance of R. bromii had higher level of butyrate as well as lower proportion of children with AD compared to children with low abundance of R. bromii (11.1-12.5% vs 44.4-52.5%), which was independent of the abundance of the major butyrate producers. Our results suggested that R. bromii and other primary degraders might play an important role in the differences in microbial cross-feeding and metabolite formation between children with and without AD, which may influence the risk of developing the disease.",
+      "ids": {
+        "pubmed": "35917214",
+        "pmc": "PMC10087690",
+        "doi": "10.1111/all.15440"
+      }
+    },
+    {
+      "pmid": "22343308",
+      "title": "Ruminococcus bromii is a keystone species for the degradation of resistant starch in the human colon.",
+      "abstract": "The release of energy from particulate substrates such as dietary fiber and resistant starch (RS) in the human colon may depend on the presence of specialist primary degraders (or 'keystone species') within the microbial community. We have explored the roles of four dominant amylolytic bacteria found in the human colon in the degradation and utilization of resistant starches. Eubacterium rectale and Bacteroides thetaiotaomicron showed limited ability to utilize RS2- and RS3-resistant starches by comparison with Bifidobacterium adolescentis and Ruminococcus bromii. In co-culture, however, R. bromii proved unique in stimulating RS2 and RS3 utilization by the other three bacterial species, even in a medium that does not permit growth of R. bromii itself. Having previously demonstrated low RS3 fermentation in vivo in two individuals with undetectable populations of R. bromii-related bacteria, we show here that supplementation of mixed fecal bacteria from one of these volunteers with R. bromii, but not with the other three species, greatly enhanced the extent of RS3 fermentation in vitro. This argues strongly that R. bromii has a pivotal role in fermentation of RS3 in the human large intestine, and that variation in the occurrence of this species and its close relatives may be a primary cause of variable energy recovery from this important component of the diet. This work also indicates that R. bromii possesses an exceptional ability to colonize and degrade starch particles when compared with previously studied amylolytic bacteria from the human colon.",
+      "ids": {
+        "pubmed": "22343308",
+        "pmc": "PMC3400402",
+        "doi": "10.1038/ismej.2012.4",
+        "pii": "ismej20124"
+      }
+    },
+    {
+      "pmid": "29159997",
+      "title": "Sporulation capability and amylosome conservation among diverse human colonic and rumen isolates of the keystone starch-degrader Ruminococcus bromii.",
+      "abstract": "Ruminococcus bromii is a dominant member of the human colonic microbiota that plays a 'keystone' role in degrading dietary resistant starch. Recent evidence from one strain has uncovered a unique cell surface 'amylosome' complex that organizes starch-degrading enzymes. New genome analysis presented here reveals further features of this complex and shows remarkable conservation of amylosome components between human colonic strains from three different continents and a R. bromii strain from the rumen of Australian cattle. These R. bromii strains encode a narrow spectrum of carbohydrate active enzymes (CAZymes) that reflect extreme specialization in starch utilization. Starch hydrolysis products are taken up mainly as oligosaccharides, with only one strain able to grow on glucose. The human strains, but not the rumen strain, also possess transporters that allow growth on galactose and fructose. R. bromii strains possess a full complement of sporulation and spore germination genes and we demonstrate the ability to form spores that survive exposure to air. Spore formation is likely to be a critical factor in the ecology of this nutritionally highly specialized bacterium, which was previously regarded as 'non-sporing', helping to explain its widespread occurrence in the gut microbiota through the ability to transmit between hosts.",
+      "ids": {
+        "pubmed": "29159997",
+        "pmc": "PMC5814915",
+        "doi": "10.1111/1462-2920.14000"
+      }
+    },
+    {
+      "pmid": "31094471",
+      "title": "Markers of dysbiosis in patients with ulcerative colitis and Crohn's disease.",
+      "abstract": "The aim of the study was to study the taxonomic and functional composition of the gut microbiota in ulcerative colitis (UC) and Crohn's disease (CD) patients to identify key markers of dysbiosis in IBD. Fecal samples obtained from 95 IBD patients (78 UC and 17 CD) as well as 96 healthy volunteers were used for whole-genome sequencing carried out on the SOLiD 5500 W platform. Taxonomic profiling was performed by aligning the reeds, not maped on hg19, on MetaPhlAn2 reference database. Reeds were mapped using the HUNAnN2 algorithm to the ChocoPhlAn database to assess the representation of microbial metabolic pathways. Short-chain fatty acids (SCFA) level were measured in fecal samples by gas-liquid chromatographic analysis. Changes in IBD patients gut microbiota were characterized by an increase in the representation of Proteobacteria and Bacteroidetes phyla bacteria and decrease in the number of Firmicutes phylum bacteria and Euryarchaeota phylum archaea; a decrease in the alpha-diversity index, relative representation of butyrate-producing, hydrogen-utilizing bacteria, and Methanobrevibacter smithii; increase in the relative representation of Ruminococcus gnavus in UC and CD patients and Akkermansia muciniphila in CD patients. Reduction of Butyryl-CoA: acetate CoA transferase gene relative representation in CD patients, decrease of absolute content of SCFA total number as well as particular SCFAs and main SCFAs ratio in IBD patients may indicate inhibition of functional activity and number of anaerobic microflora and/or an change in SCFA utilization by colonocytes. the revealed changes can be considered as typical signs of dysbiosis in IBD patients and can be used as potential targets for IBD patients personalized treatment development.",
+      "ids": {
+        "pubmed": "31094471",
+        "doi": "10.26442/00403660.2019.04.000211"
+      }
+    },
+    {
+      "pmid": "29373727",
+      "title": "Determinants of Reduced Genetic Capacity for Butyrate Synthesis by the Gut Microbiome in Crohn's Disease and Ulcerative Colitis.",
+      "abstract": "Alterations in short chain fatty acid metabolism, particularly butyrate, have been reported in inflammatory bowel disease, but results have been conflicting because of small study numbers and failure to distinguish disease type, activity or other variables such as diet. We performed a comparative assessment of the capacity of the microbiota for butyrate synthesis, by quantifying butyryl-CoA:acetate CoA-transferase [BCoAT] gene content in stool from patients with Crohn's disease [CD; n = 71], ulcerative colitis [UC; n = 58] and controls [n = 75], and determined whether it was related to active vs inactive inflammation, microbial diversity, and composition and/or dietary habits. BCoAT gene content was quantified by quantitative polymerase chain reaction [qPCR]. Disease activity was assessed clinically and faecal calprotectin concentration measured. Microbial composition was determined by sequencing 16S rRNA gene. Dietary data were collected using an established food frequency questionnaire. Reduced butyrate-synthetic capacity was found in patients with active and inactive CD [p &lt; 0.001 and p &lt; 0.01, respectively], but only in active UC [p &lt; 0.05]. In CD, low BCoAT gene content was associated with ileal location, stenotic behaviour, increased inflammation, lower microbial diversity, greater microbiota compositional change, and decreased butyrogenic taxa. Reduced BCoAT gene content in patients with CD was linked with a different regimen characterised by lower dietary fibre. Reduced butyrate-synthetic capacity of the microbiota is more evident in CD than UC and may relate to reduced fibre intake. The results suggest that simple replacement of butyrate per se may be therapeutically inadequate, whereas manipulation of microbial synthesis, perhaps by dietary means, may be more appropriate.",
+      "ids": {
+        "pubmed": "29373727",
+        "doi": "10.1093/ecco-jcc/jjx137",
+        "pii": "4405893"
+      }
+    },
+    {
+      "pmid": "22731715",
+      "title": "Microbial butyrate and its role for barrier function in the gastrointestinal tract.",
+      "abstract": "Butyrate production in the large intestine and ruminant forestomach depends on bacterial butyryl-CoA/acetate-CoA transferase activity and is highest when fermentable fiber and nonstructural carbohydrates are balanced. Gastrointestinal epithelia seem to use butyrate and butyrate-induced endocrine signals to adapt proliferation, apoptosis, and differentiation to the growth of the bacterial community. Butyrate has a potential clinical application in the treatment of inflammatory bowel disease (IBD; ulcerative colitis). Via inhibited release of tumor necrosis factor &#x3b1; and interleukin 13 and inhibition of histone deacetylase, butyrate may contribute to the restoration of the tight junction barrier in IBD by affecting the expression of claudin-2, occludin, cingulin, and zonula occludens poteins (ZO-1, ZO-2). Further evaluation of the molecular events that link butyrate to an improved tight junction structure will allow for the elucidation of the cofactors affecting the reliability of butyrate as a clinical treatment tool.",
+      "ids": {
+        "pubmed": "22731715",
+        "doi": "10.1111/j.1749-6632.2012.06553.x"
+      }
+    },
+    {
+      "pmid": "31925905",
+      "title": "Modulation of bile acid profile by gut microbiota in chronic hepatitis B.",
+      "abstract": "Chronic hepatitis B (CHB) is a global epidemic disease that may progress to fibrosis, cirrhosis and hepatocellular carcinoma. The role of the liver-bile acid-microbiota axis in CHB remains unclear. The aims of this study are to elucidate the alteration of the gut microbiota and its functions in bile acid homeostasis in CHB patients with different degrees of fibrosis. In the present study, we evaluated serum and faecal bile acid profiles in healthy controls and CHB patients with biopsy-proven diagnosis: patients had stage 0-1 fibrosis were classified as mild CHB and patients had stage 2-4 fibrosis were classified as moderate/advanced CHB. The levels of serum total bile acids (BAs) and primary BAs were increased in CHB patients with moderate/advanced fibrosis, whereas faecal total and secondary BAs levels were significantly lower. Analyses of gut microbiota exhibited a trend of decreased abundance in bacteria genera responsible for BA metabolism in CHB patients with moderate/advanced fibrosis. CHB is associated with altered bile acid pool which is linked with the dysregulated gut microbiota. The higher level of FGF-19 may act in a negative feedback loop for maintaining the bile acid homeostasis.",
+      "ids": {
+        "pubmed": "31925905",
+        "pmc": "PMC7028859",
+        "doi": "10.1111/jcmm.14951"
+      }
+    },
+    {
+      "pmid": "38092311",
+      "title": "Antagonism Between Gut Ruminococcus gnavus and Akkermansia muciniphila Modulates the Progression of Chronic Hepatitis B.",
+      "abstract": "A long immune-tolerant (IT) phase lasting for decades and delayed HBeAg seroconversion (HBe-SC) in patients with chronic hepatitis B (CHB) increase the risk of liver diseases. Early entry into the immune-active (IA) phase and HBe-SC confers a favorable clinical outcome with an unknown mechanism. We aimed to identify factor(s)&#xa0;triggering IA entry and HBe-SC in the natural history of CHB. To study the relevance of gut microbiota evolution in the risk of CHB activity, fecal samples were collected from CHB patients (n&#xa0;= 102) in different disease phases. A hepatitis B virus (HBV)-hydrodynamic injection (HDI) mouse model was therefore established in several mouse strains and germ-free mice, and multiplatform metabolomic and bacteriologic assays were performed. Ruminococcus gnavus was the most abundant species in CHB patients in the IT phase, whereas Akkermansia muciniphila was predominantly enriched in IA patients and associated with alanine aminotransferase flares, HBeAg loss, and early HBe-SC. HBV-HDI mouse models recapitulated this human finding. Increased cholesterol-to-bile acids (BAs) metabolism was found in IT patients because R gnavus encodes bile salt hydrolase to deconjugate primary BAs and augment BAs total pool for facilitating HBV persistence and prolonging the IT course. A muciniphila counteracted this activity through the direct removal of cholesterol. The secretome metabolites of A muciniphila, which contained small molecules structurally similar to apigenin, lovastatin, ribavirin, etc., inhibited the growth and the function of R gnavus to allow HBV elimination. R gnavus and A muciniphila play opposite roles in HBV infection. A muciniphila metabolites, which benefit the elimination of HBV, may contribute to future anti-HBV strategies.",
+      "ids": {
+        "pubmed": "38092311",
+        "pmc": "PMC10821531",
+        "doi": "10.1016/j.jcmgh.2023.12.003",
+        "pii": "S2352-345X(23)00216-3"
+      }
+    },
+    {
+      "pmid": "39869245",
+      "title": "Gut microbes associated with functional cure of chronic hepatitis B.",
+      "abstract": "Hepatitis B virus (HBV) is prevalent worldwide and is difficult to eradicate. Current treatment strategies for chronic hepatitis B ultimately seek to achieve functional cure (FC); however, the factors contributing to FC remain unclear. We aimed to investigate the gut microbiota profiles of patients with chronic hepatitis B who achieved FC. Among 105 HBeAg-negative patients with chronic hepatitis B, 70 were enrolled, after excluding patients with cirrhosis or hepatocellular carcinoma and those receiving nucleoside analogs. The gut microbiota of patients who achieved FC was assessed and compared with that of patients with high-titer of HBV DNA (HBV DNA&#x2009;&#x2265;&#x2009;3.3 log IU/mL) or low-titer of HBV DNA (HBV DNA&#x2009;&lt;&#x2009;3.3 log IU/mL). Furthermore, we used cell culture-generated HBV (HBVcc) as a model for HBV infection to evaluate the effects of short-chain fatty acids (SCFAs) produced by the identified bacteria. There was no difference in the alpha or beta diversity of the gut microbiota between the FC group and the other groups. However, compared with the other groups, the FC group presented a greater relative abundance of bacteria that produce SCFAs, especially butyrate. In vitro studies demonstrated that 1.0&#xa0;mM butyrate reduces HBsAg production in HBVcc-infected cells. Furthermore, butyrate administration was most effective at the post-HBV infection stage. Our findings suggest that butyrate-producing bacteria contribute to FC in HBeAg-negative patients with chronic hepatitis B through butyrate-mediated inhibition of HBV production.",
+      "ids": {
+        "pubmed": "39869245",
+        "pmc": "PMC12137416",
+        "doi": "10.1007/s12072-025-10776-9",
+        "pii": "10.1007/s12072-025-10776-9"
+      }
+    },
+    {
+      "pmid": "32101703",
+      "title": "Dysbiosis-Induced Secondary Bile Acid Deficiency Promotes Intestinal Inflammation.",
+      "abstract": "Secondary bile acids (SBAs) are derived from primary bile acids (PBAs) in a process reliant on biosynthetic capabilities possessed by few microbes. To evaluate the role of BAs in intestinal inflammation, we performed metabolomic, microbiome, metagenomic, and transcriptomic profiling of stool from ileal pouches (surgically created resevoirs) in colectomy-treated patients with ulcerative colitis (UC) versus controls (familial adenomatous polyposis [FAP]). We show that relative to FAP, UC pouches have reduced levels of lithocholic acid and deoxycholic acid (normally the most abundant gut SBAs), genes required to convert PBAs to SBAs, and Ruminococcaceae (one of few taxa known to include SBA-producing bacteria). In three murine colitis models, SBA supplementation reduces intestinal inflammation. This anti-inflammatory effect is in part dependent on the TGR5 bile acid receptor. These data suggest that dysbiosis induces SBA deficiency in inflammatory-prone UC patients, which promotes a pro-inflammatory state within the intestine that may be treated by SBA restoration.",
+      "ids": {
+        "pubmed": "32101703",
+        "mid": "NIHMS1568778",
+        "pmc": "PMC8172352",
+        "doi": "10.1016/j.chom.2020.01.021",
+        "pii": "S1931-3128(20)30062-7"
+      }
+    },
+    {
+      "pmid": "38479384",
+      "title": "Bile acids modified by the intestinal microbiota promote colorectal cancer growth by suppressing CD8+ T&#xa0;cell effector functions.",
+      "abstract": "Concentrations of the secondary bile acid, deoxycholic acid (DCA), are aberrantly elevated in colorectal cancer (CRC) patients, but the consequences remain poorly understood. Here, we screened a library of gut microbiota-derived metabolites and identified DCA as a negative regulator for CD8+ T&#xa0;cell effector function. Mechanistically, DCA suppressed CD8+ T&#xa0;cell responses by targeting plasma membrane Ca2+ ATPase (PMCA) to inhibit Ca2+-nuclear factor of activated T cells (NFAT)2 signaling. In CRC patients, CD8+ T&#xa0;cell effector function negatively correlated with both DCA concentration and expression of a bacterial DCA biosynthetic gene. Bacteria harboring DCA biosynthetic genes suppressed CD8+ T&#xa0;cells effector function and promoted tumor growth in mice. This effect was abolished by disrupting bile acid metabolism via bile acid chelation, genetic ablation of bacterial DCA biosynthetic pathway, or specific bacteriophage. Our study demonstrated causation between microbial DCA metabolism and anti-tumor CD8+ T&#xa0;cell response in CRC, suggesting potential directions for anti-tumor therapy.",
+      "ids": {
+        "pubmed": "38479384",
+        "doi": "10.1016/j.immuni.2024.02.014",
+        "pii": "S1074-7613(24)00090-6"
+      }
+    }
+  ],
+  "included_sources": [
+    {
+      "id": "P01",
+      "pmid": "32555455",
+      "read_scope": "全文：Fig. 2–4、体外重构与工程菌段落；PMC7319900。"
+    },
+    {
+      "id": "P02",
+      "pmid": "33526676",
+      "read_scope": "摘要：遗传与生化表征及底物偏好。"
+    },
+    {
+      "id": "P03",
+      "pmid": "35296854",
+      "read_scope": "全文：Fig. 3、Extended Data Fig. 4、9；Methods 的 HSDH homolog mapping；PMC9132548。"
+    },
+    {
+      "id": "P04",
+      "pmid": "23729502",
+      "read_scope": "摘要：R. gnavus N53 分离、7β-HSDH 克隆及纯化酶。"
+    },
+    {
+      "id": "P05",
+      "pmid": "41380873",
+      "read_scope": "摘要：双酶工业级联，仅支持反应可实现，不支持原位疾病功能。"
+    },
+    {
+      "id": "P06",
+      "pmid": "34325466",
+      "read_scope": "摘要：分离株筛选、5α-还原酶与3β-HSDH。"
+    },
+    {
+      "id": "P07",
+      "pmid": "24757212",
+      "read_scope": "全文：Fig. 1–2、Results 各路线及 Discussion/结果的过估提醒；PMC3994512。"
+    },
+    {
+      "id": "P08",
+      "pmid": "12324374",
+      "read_scope": "摘要：培养株乙酸利用与末端酶活。"
+    },
+    {
+      "id": "P09",
+      "pmid": "22343308",
+      "read_scope": "摘要：抗性淀粉培养、共培养及粪菌补充实验。"
+    },
+    {
+      "id": "P10",
+      "pmid": "29159997",
+      "read_scope": "摘要：淀粉降解复合体与比较基因组。"
+    },
+    {
+      "id": "P11",
+      "pmid": "33001550",
+      "read_scope": "摘要：乳酸利用的培养与蛋白组；基因命名与 P12 存在差异。"
+    },
+    {
+      "id": "P12",
+      "pmid": "35077342",
+      "read_scope": "全文：Table 2、Results 的lct分布与Discussion的未确定机制；PMC8914356。"
+    },
+    {
+      "id": "P13",
+      "pmid": "15028695",
+      "read_scope": "摘要：38株菌末端酶活与基因检测。"
+    },
+    {
+      "id": "P14",
+      "pmid": "32101703",
+      "read_scope": "摘要：储袋研究及小鼠实验。"
+    },
+    {
+      "id": "P15",
+      "pmid": "31925905",
+      "read_scope": "摘要：CHB纤维化分层与胆汁酸谱。"
+    },
+    {
+      "id": "P16",
+      "pmid": "38092311",
+      "read_scope": "摘要：CHB分期、人群与实验模型；未全文评估全部因果链。"
+    },
+    {
+      "id": "P17",
+      "pmid": "29373727",
+      "read_scope": "摘要：CD/UC末端转移酶基因与疾病活动/饮食。"
+    },
+    {
+      "id": "P18",
+      "pmid": "38479384",
+      "read_scope": "摘要：CRC相关DCA免疫作用及途径干预。"
+    },
+    {
+      "id": "P19",
+      "pmid": "38326608",
+      "read_scope": "摘要：BSH酰基转移活性、氨基酸选择性。"
+    },
+    {
+      "id": "P20",
+      "pmid": "39869245",
+      "read_scope": "摘要：CHB功能性治愈关联与体外丁酸。"
+    },
+    {
+      "id": "P21",
+      "pmid": "26420851",
+      "read_scope": "摘要：双歧杆菌与F. prausnitzii共培养。"
+    }
+  ],
+  "fulltext_locators": [
+    {
+      "pmcid": "PMC7319900",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7319900/",
+      "passages": [
+        {
+          "offset": 1682,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 2733,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 4161,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 4875,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 5389,
+          "section": "INTRO",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 5440,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 6638,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 7776,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 9139,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 9410,
+          "section": "INTRO",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 9453,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 10284,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 11531,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 12014,
+          "section": "INTRO",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 12055,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 12806,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 13781,
+          "section": "INTRO",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 13827,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 14791,
+          "section": "INTRO",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 14832,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 15183,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 16165,
+          "section": "METHODS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 16173,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 16227,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 17624,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 17650,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 18860,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 18901,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 20346,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 20372,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 20772,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 20810,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 21285,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 21684,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 21712,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 23404,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 23450,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 26456,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 26515,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 28868,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 28910,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 29504,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 29555,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 30162,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 30181,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 30802,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 30820,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 31442,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 31509,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 32760,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 33574,
+          "section": "METHODS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 33588,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F5"
+        },
+        {
+          "offset": 33675,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F5"
+        },
+        {
+          "offset": 33743,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F6"
+        },
+        {
+          "offset": 33785,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F6"
+        },
+        {
+          "offset": 34770,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 34791,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 35518,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F8"
+        },
+        {
+          "offset": 35557,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F8"
+        },
+        {
+          "offset": 36090,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 36144,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 36282,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F10"
+        },
+        {
+          "offset": 36362,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F10"
+        },
+        {
+          "offset": 36698,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F11"
+        },
+        {
+          "offset": 36738,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F11"
+        },
+        {
+          "offset": 37240,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F12"
+        },
+        {
+          "offset": 37295,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F12"
+        },
+        {
+          "offset": 42487,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F1"
+        },
+        {
+          "offset": 42543,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F1"
+        },
+        {
+          "offset": 42888,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F2"
+        },
+        {
+          "offset": 42955,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F2"
+        },
+        {
+          "offset": 43816,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F3"
+        },
+        {
+          "offset": 43891,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F3"
+        },
+        {
+          "offset": 45622,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F4"
+        },
+        {
+          "offset": 45678,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F4"
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC3994512",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3994512/",
+      "passages": [
+        {
+          "offset": 3128,
+          "section": "INTRO",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 3141,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 3852,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 6150,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 6840,
+          "section": "RESULTS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 6848,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 6889,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 8082,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "fig1"
+        },
+        {
+          "offset": 9291,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "fig2"
+        },
+        {
+          "offset": 10853,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 10892,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 13374,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 14509,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 15336,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 16364,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 16712,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 17142,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 17166,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 19470,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "fig3"
+        },
+        {
+          "offset": 20017,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 20894,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 20916,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 21963,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "fig4"
+        },
+        {
+          "offset": 22402,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 24396,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "fig5"
+        },
+        {
+          "offset": 25716,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 26389,
+          "section": "DISCUSS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 26400,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 28021,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 29108,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 31751,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 33273,
+          "section": "METHODS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 33295,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 33328,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 34170,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 36280,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 36310,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 37463,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC9132548",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9132548/",
+      "passages": [
+        {
+          "offset": 1481,
+          "section": "INTRO",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 1494,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 1889,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 2755,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 3308,
+          "section": "RESULTS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 3316,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 3355,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 4000,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 5213,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 5240,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 6227,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 6867,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 7723,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 8616,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 9473,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 9507,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 10574,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 11032,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 11872,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 13434,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 14250,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 14291,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 14827,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 15591,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 16336,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 17145,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 18007,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 18038,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 18722,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 19348,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 20653,
+          "section": "DISCUSS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 20664,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 22514,
+          "section": "METHODS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 22522,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 22527,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 26478,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 26520,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 26746,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 26786,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 27523,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 27547,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 28748,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 28763,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 30354,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 30380,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 31377,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 31394,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 33096,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 33116,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 33313,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 33361,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 36459,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 36476,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 37147,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 37160,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 37694,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 37750,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 38324,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 38373,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 39998,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 40017,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 40730,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 40801,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 41861,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 41911,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 42336,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 42376,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 42409,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 43932,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 43961,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 44530,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 44593,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 46114,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 46176,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 47397,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 47460,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 47474,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 47930,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 48598,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 49858,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 49906,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 50765,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 50949,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 51380,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 51587,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 52115,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 52500,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 52583,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 53563,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 54166,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 55291,
+          "section": "METHODS",
+          "type": "title_3",
+          "id": null
+        },
+        {
+          "offset": 55372,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 55983,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 56880,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 56985,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 58710,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 58754,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 59576,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 59594,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 59709,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 59727,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 60102,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 60120,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 60569,
+          "section": "METHODS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 60583,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F5"
+        },
+        {
+          "offset": 60660,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F5"
+        },
+        {
+          "offset": 60974,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F5"
+        },
+        {
+          "offset": 61936,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F5"
+        },
+        {
+          "offset": 62321,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F5"
+        },
+        {
+          "offset": 62408,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F5"
+        },
+        {
+          "offset": 62590,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F6"
+        },
+        {
+          "offset": 62692,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F6"
+        },
+        {
+          "offset": 63052,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F6"
+        },
+        {
+          "offset": 63304,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F6"
+        },
+        {
+          "offset": 63492,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 63589,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 63994,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 64434,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 64638,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 65068,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 65559,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 66059,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 66222,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 66440,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 67021,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 67361,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F8"
+        },
+        {
+          "offset": 67417,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F8"
+        },
+        {
+          "offset": 67938,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F8"
+        },
+        {
+          "offset": 68722,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F8"
+        },
+        {
+          "offset": 69598,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F8"
+        },
+        {
+          "offset": 70070,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F8"
+        },
+        {
+          "offset": 70676,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F8"
+        },
+        {
+          "offset": 71155,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 71216,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 71403,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 71661,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 72051,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 72466,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 72838,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 73179,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 73590,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 74461,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 74993,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F10"
+        },
+        {
+          "offset": 75048,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F10"
+        },
+        {
+          "offset": 75566,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F11"
+        },
+        {
+          "offset": 75620,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F11"
+        },
+        {
+          "offset": 76224,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F12"
+        },
+        {
+          "offset": 76310,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F12"
+        },
+        {
+          "offset": 77039,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F13"
+        },
+        {
+          "offset": 77141,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F13"
+        },
+        {
+          "offset": 78813,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F14"
+        },
+        {
+          "offset": 78961,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F14"
+        },
+        {
+          "offset": 85095,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F1"
+        },
+        {
+          "offset": 85165,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F1"
+        },
+        {
+          "offset": 85407,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F1"
+        },
+        {
+          "offset": 85794,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F1"
+        },
+        {
+          "offset": 86353,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F2"
+        },
+        {
+          "offset": 86434,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F2"
+        },
+        {
+          "offset": 86814,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F2"
+        },
+        {
+          "offset": 87296,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F2"
+        },
+        {
+          "offset": 87411,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F3"
+        },
+        {
+          "offset": 87495,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F3"
+        },
+        {
+          "offset": 87578,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F3"
+        },
+        {
+          "offset": 87963,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F3"
+        },
+        {
+          "offset": 88454,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F3"
+        },
+        {
+          "offset": 88806,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F3"
+        },
+        {
+          "offset": 89269,
+          "section": "FIG",
+          "type": "fig_title_caption",
+          "id": "F4"
+        },
+        {
+          "offset": 89384,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F4"
+        },
+        {
+          "offset": 89578,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F4"
+        },
+        {
+          "offset": 89994,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F4"
+        },
+        {
+          "offset": 90321,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F4"
+        },
+        {
+          "offset": 90509,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F4"
+        },
+        {
+          "offset": 90829,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F4"
+        },
+        {
+          "offset": 91413,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F4"
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC8914356",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8914356/",
+      "passages": [
+        {
+          "offset": 2802,
+          "section": "TABLE",
+          "type": "table_caption",
+          "id": "T1"
+        },
+        {
+          "offset": 3086,
+          "section": "TABLE",
+          "type": "table",
+          "id": "T1"
+        },
+        {
+          "offset": 5229,
+          "section": "INTRO",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 5242,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 6101,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 7024,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 7860,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 9366,
+          "section": "INTRO",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 10290,
+          "section": "METHODS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 10298,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 10353,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 11275,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 11324,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 11965,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 12013,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 13943,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 14019,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 15243,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 16668,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 16706,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 19144,
+          "section": "METHODS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 19204,
+          "section": "METHODS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 20003,
+          "section": "RESULTS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 20011,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 20057,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 21724,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F1"
+        },
+        {
+          "offset": 22791,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 22846,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 24289,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F2"
+        },
+        {
+          "offset": 24657,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 25195,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 26142,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F3"
+        },
+        {
+          "offset": 26618,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 27896,
+          "section": "TABLE",
+          "type": "table_caption",
+          "id": "T2"
+        },
+        {
+          "offset": 28466,
+          "section": "TABLE",
+          "type": "table",
+          "id": "T2"
+        },
+        {
+          "offset": 30670,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 32122,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 32217,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 33123,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F4"
+        },
+        {
+          "offset": 33834,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 34495,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 35427,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 36768,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F5"
+        },
+        {
+          "offset": 37512,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 37556,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 38508,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F6"
+        },
+        {
+          "offset": 39563,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 39971,
+          "section": "RESULTS",
+          "type": "title_2",
+          "id": null
+        },
+        {
+          "offset": 40021,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 41456,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F7"
+        },
+        {
+          "offset": 42443,
+          "section": "TABLE",
+          "type": "table_caption",
+          "id": "T3"
+        },
+        {
+          "offset": 43005,
+          "section": "TABLE",
+          "type": "table",
+          "id": "T3"
+        },
+        {
+          "offset": 43470,
+          "section": "RESULTS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 43997,
+          "section": "DISCUSS",
+          "type": "title_1",
+          "id": null
+        },
+        {
+          "offset": 44008,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 45419,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 46660,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F8"
+        },
+        {
+          "offset": 47297,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 48206,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 48921,
+          "section": "FIG",
+          "type": "fig_caption",
+          "id": "F9"
+        },
+        {
+          "offset": 49672,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 50691,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 51442,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        },
+        {
+          "offset": 52023,
+          "section": "DISCUSS",
+          "type": "paragraph",
+          "id": null
+        }
+      ]
+    }
+  ]
+}

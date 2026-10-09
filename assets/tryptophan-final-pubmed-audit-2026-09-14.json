@@ -1,0 +1,102 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=29902441,32665271,37891427,30448775,42136735,42301606,41863789&retmode=xml",
+  "response": [
+    {
+      "title": "<ArticleTitle>Gut Microbiota-Produced Tryptamine Activates an Epithelial G-Protein-Coupled Receptor to Increase Colonic Secretion.</ArticleTitle>",
+      "abstract": [
+        "<AbstractText>Tryptamine, a tryptophan-derived monoamine similar to 5-hydroxytryptamine (5-HT), is produced by gut bacteria and is abundant in human and rodent feces. However, the physiologic effect of tryptamine in the gastrointestinal (GI) tract remains unknown. Here, we show that the biological effects of tryptamine are mediated through the 5-HT<sub>4</sub> receptor (5-HT<sub>4</sub>R), a G-protein-coupled receptor (GPCR) uniquely expressed in the colonic epithelium. Tryptamine increases both ionic flux across the colonic epithelium and fluid secretion in colonoids from germ-free (GF) and humanized (ex-GF colonized with human stool) mice, consistent with increased intestinal secretion. The secretory effect of tryptamine is dependent on 5-HT<sub>4</sub>R activation and is blocked by 5-HT<sub>4</sub>R antagonist and absent in 5-HT<sub>4</sub>R<sup>-/-</sup> mice. GF mice colonized by Bacteroides thetaiotaomicron engineered to produce tryptamine exhibit accelerated GI transit. Our study demonstrates an aspect of host physiology under control of a bacterial metabolite that can be exploited as a therapeutic modality. VIDEO ABSTRACT.</AbstractText>"
+      ],
+      "ids": [
+        "<ArticleId IdType='pubmed'>29902441</ArticleId>",
+        "<ArticleId IdType='mid'>NIHMS973179</ArticleId>",
+        "<ArticleId IdType='pmc'>PMC6055526</ArticleId>",
+        "<ArticleId IdType='doi'>10.1016/j.chom.2018.05.004</ArticleId>",
+        "<ArticleId IdType='pii'>S1931-3128(18)30258-0</ArticleId>"
+      ]
+    },
+    {
+      "title": "<ArticleTitle>Vitamin Biosynthesis by Human Gut Butyrate-Producing Bacteria and Cross-Feeding in Synthetic Microbial Communities.</ArticleTitle>",
+      "abstract": [
+        "<AbstractText>We investigated the requirement of 15 human butyrate-producing gut bacterial strains for eight B vitamins and the proteinogenic amino acids by a combination of genome sequence analysis and <i>in vitro</i> growth experiments. The <i>Ruminococcaceae</i> species <i>Faecalibacterium prausnitzii</i> and <i>Subdoligranulum variabile</i> were auxotrophic for most of the vitamins and the amino acid tryptophan. Within the <i>Lachnospiraceae</i>, most species were prototrophic for all amino acids and several vitamins, but biotin auxotrophy was widespread. In addition, most of the strains belonging to <i>Eubacterium rectale</i> and <i>Roseburia</i> spp., but few of the other <i>Lachnospiraceae</i> strains, were auxotrophic for thiamine and folate. Synthetic coculture experiments of five thiamine or folate auxotrophic strains with different prototrophic bacteria in the absence and presence of different vitamin concentrations were carried out. This demonstrated that cross-feeding between bacteria does take place and revealed differences in cross-feeding efficiency between prototrophic strains. Vitamin-independent growth stimulation in coculture compared to monococulture was also observed, in particular for <i>F. prausnitzii</i> A2-165, suggesting that it benefits from the provision of other growth factors from community members. The presence of multiple vitamin auxotrophies in the most abundant butyrate-producing <i>Firmicutes</i> species found in the healthy human colon indicates that these bacteria depend upon vitamins supplied from the diet or via cross-feeding from other members of the microbial community.<b>IMPORTANCE</b> Microbes in the intestinal tract have a strong influence on human health. Their fermentation of dietary nondigestible carbohydrates leads to the formation of health-promoting short-chain fatty acids, including butyrate, which is the main fuel for the colonic wall and has anticarcinogenic and anti-inflammatory properties. A good understanding of the growth requirements of butyrate-producing bacteria is important for the development of efficient strategies to promote these microbes in the gut, especially in cases where their abundance is altered. The demonstration of the inability of several dominant butyrate producers to grow in the absence of certain vitamins confirms the results of previous <i>in silico</i> analyses. Furthermore, establishing that strains prototrophic for thiamine or folate (butyrate producers and non-butyrate producers) were able to stimulate growth and affect the composition of auxotrophic synthetic communities suggests that the provision of prototrophic bacteria that are efficient cross feeders may stimulate butyrate-producing bacteria under certain <i>in vivo</i> conditions.</AbstractText>"
+      ],
+      "ids": [
+        "<ArticleId IdType='pubmed'>32665271</ArticleId>",
+        "<ArticleId IdType='pmc'>PMC7360928</ArticleId>",
+        "<ArticleId IdType='doi'>10.1128/mBio.00886-20</ArticleId>",
+        "<ArticleId IdType='pii'>mBio.00886-20</ArticleId>"
+      ]
+    },
+    {
+      "title": "<ArticleTitle>Amino acid auxotrophies in human gut bacteria are linked to higher microbiome diversity and long-term stability.</ArticleTitle>",
+      "abstract": [
+        "<AbstractText>Amino acid auxotrophies are prevalent among bacteria. They can govern ecological dynamics in microbial communities and indicate metabolic cross-feeding interactions among coexisting genotypes. Despite the ecological importance of auxotrophies, their distribution and impact on the diversity and function of the human gut microbiome remain poorly understood. This study performed the first systematic analysis of the distribution of amino acid auxotrophies in the human gut microbiome using a combined metabolomic, metagenomic, and metabolic modeling approach. Results showed that amino acid auxotrophies are ubiquitous in the colon microbiome, with tryptophan auxotrophy being the most common. Auxotrophy frequencies were higher for those amino acids that are also essential to the human host. Moreover, a higher overall abundance of auxotrophies was associated with greater microbiome diversity and stability, and the distribution of auxotrophs was found to be related to the human host's metabolome, including trimethylamine oxide, small aromatic acids, and secondary bile acids. Thus, our results suggest that amino acid auxotrophies are important factors contributing to microbiome ecology and host-microbiome metabolic interactions.</AbstractText>"
+      ],
+      "ids": [
+        "<ArticleId IdType='pubmed'>37891427</ArticleId>",
+        "<ArticleId IdType='pmc'>PMC10689445</ArticleId>",
+        "<ArticleId IdType='doi'>10.1038/s41396-023-01537-3</ArticleId>",
+        "<ArticleId IdType='pii'>10.1038/s41396-023-01537-3</ArticleId>"
+      ]
+    },
+    {
+      "title": "<ArticleTitle>Bacteria engineered to produce IL-22 in intestine induce expression of REG3G to reduce ethanol-induced liver disease in mice.</ArticleTitle>",
+      "abstract": [
+        "<AbstractText Label='OBJECTIVE'>Antimicrobial C-type lectin regenerating islet-derived 3 gamma (REG3G) is suppressed in the small intestine during chronic ethanol feeding. Our aim was to determine the mechanism that underlies REG3G suppression during experimental alcoholic liver disease.</AbstractText>",
+        "<AbstractText Label='DESIGN'>Interleukin 22 (IL-22) regulates expression of REG3G. Therefore, we investigated the role of IL-22 in mice subjected to chronic-binge ethanol feeding (NIAAA model).</AbstractText>",
+        "<AbstractText Label='RESULTS'>In a mouse model of alcoholic liver disease, we found that type 3 innate lymphoid cells produce lower levels of IL-22. Reduced IL-22 production was the result of ethanol-induced dysbiosis and lower intestinal levels of indole-3-acetic acid (IAA), a microbiota-derived ligand of the aryl hydrocarbon receptor (AHR), which regulates expression of IL-22. Importantly, faecal levels of IAA were also found to be lower in patients with alcoholic hepatitis compared with healthy controls. Supplementation to restore intestinal levels of IAA protected mice from ethanol-induced steatohepatitis by inducing intestinal expression of IL-22 and REG3G, which prevented translocation of bacteria to liver. We engineered <i>Lactobacillus reuteri</i> to produce IL-22 (<i>L. reuteri</i>/IL-22) and fed them to mice along with the ethanol diet; these mice had reduced liver damage, inflammation and bacterial translocation to the liver compared with mice fed an isogenic control strain and upregulated expression of REG3G in intestine. However, <i>L. reuteri</i>/IL-22 did not reduce ethanol-induced liver disease in <i>Reg3g<sup>-/-</sup></i> mice.</AbstractText>",
+        "<AbstractText Label='CONCLUSION'>Ethanol-associated dysbiosis reduces levels of IAA and activation of the AHR to decrease expression of IL-22 in the intestine, leading to reduced expression of REG3G; this results in bacterial translocation to the liver and steatohepatitis. Bacteria engineered to produce IL-22 induce expression of REG3G to reduce ethanol-induced steatohepatitis.</AbstractText>"
+      ],
+      "ids": [
+        "<ArticleId IdType='pubmed'>30448775</ArticleId>",
+        "<ArticleId IdType='mid'>EMS80585</ArticleId>",
+        "<ArticleId IdType='pmc'>PMC6387784</ArticleId>",
+        "<ArticleId IdType='doi'>10.1136/gutjnl-2018-317232</ArticleId>",
+        "<ArticleId IdType='pii'>gutjnl-2018-317232</ArticleId>"
+      ]
+    },
+    {
+      "title": "<ArticleTitle>Integrated metabolomics analysis identifies distinct amino acid signatures in chronic hepatitis B patients with metabolic dysfunction-associated steatotic liver disease.</ArticleTitle>",
+      "abstract": [
+        "<AbstractText Label='BACKGROUND' NlmCategory='UNASSIGNED'>Chronic hepatitis B (CHB) and metabolic dysfunction-associated steatotic liver disease (MASLD) frequently coexist and synergistically accelerate progression to end-stage liver disease. However, the metabolic differences distinguishing CHB alone from CHB with MASLD remain poorly defined.</AbstractText>",
+        "<AbstractText Label='METHODS' NlmCategory='UNASSIGNED'>Serum samples from 47 CHB patients with or without MASLD were analyzed as a discovery set using widely targeted metabolomics. An independent validation set of 94 samples was subsequently examined with targeted metabolomics.</AbstractText>",
+        "<AbstractText Label='RESULTS' NlmCategory='UNASSIGNED'>CHB patients with MASLD showed marked alterations in amino acid metabolism compared to those with CHB alone. Analysis revealed 206 significantly altered metabolites, among which amino acids represented the largest altered subgroup. Targeted quantification validated nine amino acids significantly upregulated in CHB-MASLD patients: leucine, tryptophan, phenylalanine, tyrosine, glutamic acid, alanine, histidine, lysine, and 2-aminoadipate. These 9 differential amino metabolites (9-DAM) robustly discriminated CHB with MASLD from CHB alone, achieving AUCs of 0.889 and 0.918 in the discovery and validation sets, respectively. The 9-DAM panel consistently outperformed controlled attenuation parameters (CAP) and correlated positively with CAP and liver stiffness measurements.</AbstractText>",
+        "<AbstractText Label='CONCLUSIONS' NlmCategory='UNASSIGNED'>CHB patients with MASLD exhibit a distinct disruption of circulating amino acid metabolism, reflecting unique metabolomic signatures. These findings highlight promising biomarkers and the pathophysiological significance of this comorbidity.</AbstractText>"
+      ],
+      "ids": [
+        "<ArticleId IdType='pubmed'>42136735</ArticleId>",
+        "<ArticleId IdType='pmc'>PMC13167716</ArticleId>",
+        "<ArticleId IdType='doi'>10.3389/fcimb.2026.1783221</ArticleId>"
+      ]
+    },
+    {
+      "title": "<ArticleTitle>Characterization of multi-stage metabolic alterations in hepatitis B virus-related acute-on-chronic liver failure using high-coverage metabolomics.</ArticleTitle>",
+      "abstract": [
+        "<AbstractText Label='INTRODUCTION' NlmCategory='BACKGROUND'>Hepatitis B virus-related acute-on-chronic liver failure (HBV-ACLF) is a serious condition characterized by acute liver decompensation and multiple organ failure, which leads to high short-term mortality rates.</AbstractText>",
+        "<AbstractText Label='OBJECTIVES' NlmCategory='OBJECTIVE'>This study aims to understand the metabolic changes across different stages-normal, chronic hepatitis B (CHB), and HBV-ACLF-to provide important insights into disease progression and potential diagnostic markers.</AbstractText>",
+        "<AbstractText Label='METHODS' NlmCategory='METHODS'>This retrospective study analyzed serum samples from 125 HBV-ACLF patients (49 at ACLF-1, 47 at ACLF-2, and 29 at ACLF-3) classified according to the COSSH criteria, along with 34 patients with CHB and 32 healthy controls (HCs). High-sensitivity untargeted metabolomic profiling was performed using chemical isotope labeling (CIL) techniques.</AbstractText>",
+        "<AbstractText Label='RESULTS' NlmCategory='RESULTS'>A total of 2053 amine/phenol-containing metabolites were detected. Significant metabolic alterations were identified, including 32 positively identified metabolites exhibiting persistent changes initiating at the CHB stage. This number increased to 91 in ACLF-1, decreased to 51 in ACLF-2, and further decreased to 38 in ACLF-3. Specifically, we observed increased levels of &#x3b3;-glutamyl dipeptides and metabolites from the tryptophan-kynurenine pathway, while levels of metabolites from the tryptophan-serotonin pathway decreased. Additionally, metabolic pathways involving cysteine, methionine, and taurine displayed activation, indicating a compensatory response to oxidative stress and liver dysfunction.</AbstractText>",
+        "<AbstractText Label='CONCLUSION' NlmCategory='CONCLUSIONS'>This study identifies distinct metabolic trajectories from normal liver function to CHB and ultimately to HBV-ACLF, contributing to understand the relationship between liver dysfunction and systemic inflammation. Our findings may facilitate the development of diagnostic biomarkers and tailored therapeutic strategies. Further research is needed to explore the mechanisms behind these metabolic changes and their relevance to managing patients with HBV-ACLF.</AbstractText>"
+      ],
+      "ids": [
+        "<ArticleId IdType='pubmed'>42301606</ArticleId>",
+        "<ArticleId IdType='pmc'>PMC13272236</ArticleId>",
+        "<ArticleId IdType='doi'>10.1007/s11306-026-02462-0</ArticleId>",
+        "<ArticleId IdType='pii'>10.1007/s11306-026-02462-0</ArticleId>"
+      ]
+    },
+    {
+      "title": "<ArticleTitle>Suppression of Indoleamine 2,3-Dioxygenase Enhances Immune Responses to the Therapeutic Vaccine for Chronic Hepatitis B.</ArticleTitle>",
+      "abstract": [
+        "<AbstractText Label='AIM' NlmCategory='OBJECTIVE'>Chronic hepatitis B virus (HBV) infection remains a major cause of liver cirrhosis and hepatocellular carcinoma. NASVAC is a therapeutic vaccine containing hepatitis B surface antigen (HBsAg) and hepatitis B core antigen (HBcAg), which has shown clinical potential to induce loss of HBsAg and acquisition of anti-HBs antibodies. Indoleamine 2,3-dioxygenase (IDO), an enzyme that degrades tryptophan into kynurenine, plays a key role in viral persistence by suppressing effector T cell activity and promoting immunoregulatory pathways. This study aimed to elucidate the role of IDO in modulating immune responses to NASVAC.</AbstractText>",
+        "<AbstractText Label='METHODS' NlmCategory='METHODS'>Wild-type and IDO knockout (KO) mice were immunized with NASVAC, and some wild-type mice received an IDO inhibitor. Serum amino acids and anti-HBc and anti-HBs titers, cellular immune responses, splenic CD4/CD8 T cell ratios, and IL-2 production from splenocytes were assessed. Additionally, pretreatment and posttreatment serum samples from NASVAC clinical trial were analyzed for tryptophan and kynurenine levels to assess their association with the efficacy of vaccination.</AbstractText>",
+        "<AbstractText Label='RESULTS' NlmCategory='RESULTS'>Genetic deletion of IDO markedly enhanced NASVAC-induced humoral and cellular immune responses in mice, whereas pharmacological inhibition partially increased cellular responses. NASVAC treatment modulated the splenic CD4/CD8 ratio, with more pronounced effects in IDO-KO mice. In human participants, lower pretreatment serum kynurenine level was associated with successful acquisition of anti-HBs following NASVAC administration.</AbstractText>",
+        "<AbstractText Label='CONCLUSIONS' NlmCategory='CONCLUSIONS'>These findings suggest that IDO activity negatively regulates both humoral and cellular immune responses to NASVAC. Modulation or suppression of IDO may potentially enhance the therapeutic efficacy of NASVAC, and serum kynurenine may represent a predictive biomarker for treatment outcomes in chronic HBV infection. REGISTRY AND THE REGISTRATION NO.</AbstractText>",
+        "<AbstractText Label='OF THE STUDY/TRIAL' NlmCategory='UNASSIGNED'>The clinical trial was registered in the UMIN Clinical Trials Registry (no. UMIN000027442) and the Japan Registry of Clinical Trials (no. jRCTs061180100).</AbstractText>"
+      ],
+      "ids": [
+        "<ArticleId IdType='pubmed'>41863789</ArticleId>",
+        "<ArticleId IdType='doi'>10.1111/hepr.70165</ArticleId>"
+      ]
+    }
+  ]
+}
